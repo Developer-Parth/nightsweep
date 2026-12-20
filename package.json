@@ -1,0 +1,19 @@
+{
+  "name": "nightsweep",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An overnight issue-triage crew: Omega agents that triage new GitHub issues while you sleep and leave a morning report.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "shift": "node src/shift.mjs",
+    "dry-run": "NIGHTSWEEP_DRY_RUN=1 SHIFT_SECONDS=20 SWEEP_SECONDS=5 node src/shift.mjs",
+    "report": "node src/report.mjs",
+    "test": "node --test tests/triage.test.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.8.1"
+  }
+}
