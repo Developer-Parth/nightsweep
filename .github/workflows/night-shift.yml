@@ -1,0 +1,106 @@
+# Night Shift: a six-hour-plus unattended run, in four chained chunks.
+#
+# Why chunks: a GitHub-hosted runner kills a job at 6 hours, and the event asks
+# for at least 6 hours of uninterrupted running. Four 95-minute jobs chained with
+# `needs:` give 6h20m of unattended work. Between jobs the crew resumes from the
+# committed state file, which is the same resume path the pull-the-plug test uses.
+#
+# The log, the state and the report are committed every 15 minutes inside each
+# job, so nothing is lost if a runner dies.
+name: Night Shift
+
+on:
+  workflow_dispatch:
+    inputs:
+      shift_seconds:
+        description: Total shift length in seconds
+        default: "23400"
+  schedule:
+    - cron: "0 18 * * *" # 23:30 IST
+
+permissions:
+  contents: write
+  issues: read
+
+env:
+  NIGHTSWEEP_REPO: ${{ github.repository }}
+  NIGHTSWEEP_MODEL: ${{ vars.NIGHTSWEEP_MODEL || 'gemini:gemini-2.5-flash' }}
+  SHIFT_SECONDS: ${{ github.event.inputs.shift_seconds || '23400' }}
+  SWEEP_SECONDS: "600"
+  CHUNK_SECONDS: "5700"
+  MAX_PER_SWEEP: "20"
+
+jobs:
+  shift-1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps: &shift-steps
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.18.0"
+      - run: npm install --no-audit --no-fund
+      - name: Run the chunk and commit every 15 minutes
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "nightsweep"
+          git config user.email "nightsweep@users.noreply.github.com"
+          mkdir -p runs
+          node src/shift.mjs > runs/job.log 2>&1 &
+          PID=$!
+          for i in 1 2 3 4 5 6; do
+            sleep 900
+            git add -A runs state reports proposals replies
+            git commit -m "night shift: $(date -u +%FT%TZ)" || true
+            git pull --rebase --autostash || true
+            git push || echo "push skipped"
+            kill -0 $PID 2>/dev/null || break
+          done
+          wait $PID || true
+      - name: Final commit for this chunk
+        if: always()
+        run: |
+          git add -A runs state reports proposals replies || true
+          git commit -m "night shift chunk end: $(date -u +%FT%TZ)" || true
+          git pull --rebase --autostash || true
+          git push || echo "push skipped"
+
+  shift-2:
+    needs: shift-1
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps: *shift-steps
+
+  shift-3:
+    needs: shift-2
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps: *shift-steps
+
+  shift-4:
+    needs: shift-3
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps: *shift-steps
+
+  report:
+    needs: shift-4
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.18.0"
+      - run: npm install --no-audit --no-fund
+      - run: npm run report
+      - name: Commit the morning report
+        run: |
+          git config user.name "nightsweep"
+          git config user.email "nightsweep@users.noreply.github.com"
+          git add -A reports proposals replies state
+          git commit -m "morning report" || echo "nothing to commit"
+          git push || echo "push skipped"
