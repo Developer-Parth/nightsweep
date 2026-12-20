@@ -175,7 +175,9 @@ async function main() {
     await sleep(SWEEP_SECONDS * 1000);
   }
 
-  const finished = Date.now() >= shiftDeadline;
+  // The loop also stops when the next sweep would not fit inside the shift, so
+  // that counts as the shift ending too.
+  const finished = Date.now() >= shiftDeadline || shiftDeadline - Date.now() < SWEEP_SECONDS * 1000;
   state.status = finished ? "completed" : "chunk-complete";
   saveState(state);
   if (finished) {
