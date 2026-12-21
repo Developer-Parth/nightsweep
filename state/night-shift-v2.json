@@ -1,11 +1,11 @@
 {
   "version": 1,
   "repo": "ollama/ollama",
-  "status": "running",
+  "status": "chunk-complete",
   "startedAt": "2026-12-21T18:02:53.645Z",
-  "updatedAt": "2026-12-21T19:32:00.901Z",
+  "updatedAt": "2026-12-21T19:38:46.723Z",
   "sweep": 1,
-  "cursorUpdatedAt": null,
+  "cursorUpdatedAt": "2026-12-21T17:30:16Z",
   "triaged": {
     "162": {
       "number": 162,
@@ -100,6 +100,30 @@
       ],
       "at": "2026-12-21T19:11:45.520Z",
       "ms": 22609
+    },
+    "10993": {
+      "number": 10993,
+      "title": "crash on Radeon 8060S Graphics, gfx1151 on windows",
+      "url": "https://github.com/ollama/ollama/issues/10993",
+      "author": "FAIpang",
+      "labels": [
+        "bug",
+        "amd",
+        "windows"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": 16462,
+      "needs_repro": false,
+      "reply_draft": "This issue seems similar to another one. Please check if your steps to reproduce match the details provided in that issue.",
+      "confidence": 0.8,
+      "reason": "The issue title and body mention a Radeon 8060S Graphics and crash, matching a similar open issue.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T19:33:46.677Z",
+      "ms": 105775
     },
     "11772": {
       "number": 11772,
@@ -407,6 +431,27 @@
       "tools": [],
       "at": "2026-12-21T19:11:22.910Z",
       "ms": 56924
+    },
+    "17131": {
+      "number": 17131,
+      "title": "Streaming handlers (generate/chat/push) leak goroutines and runner semaphore slots on client disconnect",
+      "url": "https://github.com/ollama/ollama/issues/17131",
+      "author": "ErenAta16",
+      "labels": [
+        "bug",
+        "api"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "This issue looks like a known issue. Have you checked out #15876 to see if it covers your scenario?",
+      "confidence": 0.9,
+      "reason": "The issue describes a known issue that has a related open PR.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:36:36.794Z",
+      "ms": 41018
     },
     "17251": {
       "number": 17251,
@@ -819,6 +864,30 @@
       "at": "2026-12-21T19:23:21.785Z",
       "ms": 30584
     },
+    "20212": {
+      "number": 20212,
+      "title": "not working in terminal with qwen3.8:27b installed",
+      "url": "https://github.com/ollama/ollama/issues/20212",
+      "author": "ickslick-bbc",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed this issue might be related to another one that has already been reported. Could you please try reproducing the issue and providing more details so we can investigate further?",
+      "confidence": 0.7,
+      "reason": "The issue body contains a stack trace but lacks steps to reproduce, version details, and expected vs. actual behavior, which makes it hard to reproduce the issue.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T19:35:55.775Z",
+      "ms": 58070
+    },
     "20219": {
       "number": 20219,
       "title": "Cold model load ~2x slower on 0.40.21 vs 0.40.19 (direct-IO loader, DGX Spark, 81 GB MoE model)",
@@ -863,6 +932,26 @@
       "at": "2026-12-21T19:18:33.317Z",
       "ms": 31355
     },
+    "20349": {
+      "number": 20349,
+      "title": "[Bug] Loading a model never verifies its blobs: a corrupted blob serves wrong output silently",
+      "url": "https://github.com/ollama/ollama/issues/20349",
+      "author": "enfancy",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "I see this issue is related to loading corrupted model blobs. Please confirm if the model still produces incorrect output after the fix.",
+      "confidence": 0.9,
+      "reason": "The issue describes a bug related to model loading and suggests steps to reproduce, but lacks specific details on the expected and actual behaviors.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:37:21.847Z",
+      "ms": 45052
+    },
     "20435": {
       "number": 20435,
       "title": "Does Ollama support an enforceable combined physical memory budget on AMD APUs?",
@@ -883,6 +972,26 @@
       "tools": [],
       "at": "2026-12-21T18:35:13.277Z",
       "ms": 29720
+    },
+    "20468": {
+      "number": 20468,
+      "title": "Cloud usage API: add per-API-key breakdown (`group_by=key`)",
+      "url": "https://github.com/ollama/ollama/issues/20468",
+      "author": "amnesia106",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your proposal sounds like a good feature to improve the usage tracking. I'll review it and let you know if there are any additional details needed.",
+      "confidence": 0.9,
+      "reason": "The issue is clear and presents a well-defined feature request with detailed proposal and acceptance criteria.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:38:46.720Z",
+      "ms": 53092
     },
     "20469": {
       "number": 20469,
@@ -905,6 +1014,70 @@
       ],
       "at": "2026-12-21T18:58:38.111Z",
       "ms": 46658
+    },
+    "20470": {
+      "number": 20470,
+      "title": "EOL/unsupported dependency pins (found with eolaudit)",
+      "url": "https://github.com/ollama/ollama/issues/20470",
+      "author": "amirparsadd",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like there are some outdated dependencies. Could you please update them to the latest supported versions?",
+      "confidence": 0.8,
+      "reason": "The issue provides a clear problem and suggested fix, but no need for further investigation or reproduction steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:37:53.626Z",
+      "ms": 31778
+    },
+    "20474": {
+      "number": 20474,
+      "title": "ci: test.yaml caches are only saved on PR refs, so PRs cannot share them",
+      "url": "https://github.com/ollama/ollama/issues/20474",
+      "author": "seunggabi",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue appears to be related to caching behavior in Actions workflows. Please provide more details about the steps you took and the expected results to help resolve the issue.",
+      "confidence": 0.7,
+      "reason": "The issue describes a problem with caching behavior in a GitHub Actions workflow, which is a CLI-related issue.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:34:57.704Z",
+      "ms": 30101
+    },
+    "20475": {
+      "number": 20475,
+      "title": "Add an \"About\" section to the desktop app showing the current build and a \"Check for updates\" button",
+      "url": "https://github.com/ollama/ollama/issues/20475",
+      "author": "PredestinatoNew",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Hi PredestinatoNew, your suggestion for adding an 'About' section to the app sounds like a useful feature. We don't have a clear label for this, so I've added 'features' as a temporary label. Let me know if you prefer another area or if you have any additions or changes in mind.",
+      "confidence": 0.7,
+      "reason": "The issue is about adding a new feature that improves the user experience, which aligns with the 'features' label.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T19:34:27.601Z",
+      "ms": 40923
     },
     "20481": {
       "number": 20481,
@@ -2133,5 +2306,5 @@
       "ms": 91619
     }
   },
-  "completedSteps": 90
+  "completedSteps": 98
 }
