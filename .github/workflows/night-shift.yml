@@ -1,12 +1,13 @@
 # Night Shift: a six-hour-plus unattended run, in four chained chunks.
 #
+# The model runs on the runner itself: Ollama serving qwen2.5:3b, CPU only, no
+# account, no key, no card. The repo being triaged is a busy public repository,
+# read-only; the crew never writes to it.
+#
 # Why chunks: a GitHub-hosted runner kills a job at 6 hours, and the event asks
 # for at least 6 hours of uninterrupted running. Four 95-minute jobs chained with
-# `needs:` give 6h20m of unattended work. Between jobs the crew resumes from the
-# committed state file, which is the same resume path the pull-the-plug test uses.
-#
-# The log, the state and the report are committed every 15 minutes inside each
-# job, so nothing is lost if a runner dies.
+# `needs:` give 6h20m. Between jobs the crew resumes from the committed state
+# file, which is the same resume path the pull-the-plug test uses.
 name: Night Shift
 
 on:
@@ -15,16 +16,14 @@ on:
       shift_seconds:
         description: Total shift length in seconds
         default: "23400"
-  schedule:
-    - cron: "0 18 * * *" # 23:30 IST
 
 permissions:
   contents: write
   issues: read
 
 env:
-  NIGHTSWEEP_REPO: ${{ github.repository }}
-  NIGHTSWEEP_MODEL: ${{ vars.NIGHTSWEEP_MODEL || 'gemini:gemini-2.5-flash' }}
+  NIGHTSWEEP_REPO: ollama/ollama
+  NIGHTSWEEP_MODEL: ollama:qwen2.5:3b
   SHIFT_SECONDS: ${{ github.event.inputs.shift_seconds || '23400' }}
   SWEEP_SECONDS: "600"
   CHUNK_SECONDS: "5700"
@@ -44,18 +43,24 @@ jobs:
       - run: npm install --no-audit --no-fund
       - name: Tests
         run: npm test
-      - name: Check the model key is present
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Cache the model
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama/models
+          key: ollama-qwen2.5-3b
+      - name: Install Ollama and serve it
         run: |
-          if [ -z "$GEMINI_API_KEY" ]; then
-            echo "::error::GEMINI_API_KEY is not set. Add it under Settings > Secrets and variables > Actions, then re-run."
-            exit 1
-          fi
+          curl -fsSL https://ollama.com/install.sh | sh
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do
+            curl -sf http://localhost:11434/api/tags > /dev/null && break
+            sleep 2
+          done
+          ollama pull qwen2.5:3b
       - name: Run the chunk and commit every 15 minutes
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OLLAMA_HOST: http://localhost:11434
         run: |
           set +e
           git config user.name "nightsweep"
