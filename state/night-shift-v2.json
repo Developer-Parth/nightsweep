@@ -3,7 +3,7 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-21T18:02:53.645Z",
-  "updatedAt": "2026-12-21T20:55:15.652Z",
+  "updatedAt": "2026-12-21T21:09:57.169Z",
   "sweep": 2,
   "cursorUpdatedAt": "2026-12-21T17:30:16Z",
   "triaged": {
@@ -101,6 +101,50 @@
       ],
       "at": "2026-12-21T20:32:08.567Z",
       "ms": 19400
+    },
+    "3733": {
+      "number": 3733,
+      "title": "I wrote an uninstallation script.",
+      "url": "https://github.com/ollama/ollama/issues/3733",
+      "author": "TikaFlow",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "tools",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your script is related to the tools used. Please provide more details if you think it could be useful for others.",
+      "confidence": 0.8,
+      "reason": "The issue is about an uninstallation script and doesn't contain steps to reproduce or expected/actual behavior.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T20:58:02.486Z",
+      "ms": 19122
+    },
+    "4373": {
+      "number": 4373,
+      "title": "Feature request: support for OpenCL",
+      "url": "https://github.com/ollama/ollama/issues/4373",
+      "author": "alnoses",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "tools",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your request has been covered in another issue. Would you mind providing more details or opening a new issue if you need something specific?",
+      "confidence": 0.8,
+      "reason": "The issue describes a feature request and the labels match the ones that exist in the repository.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T21:06:16.465Z",
+      "ms": 18543
     },
     "5245": {
       "number": 5245,
@@ -242,6 +286,28 @@
       ],
       "at": "2026-12-21T19:33:46.677Z",
       "ms": 105775
+    },
+    "11304": {
+      "number": 11304,
+      "title": "Add ollama uninstall via command line (Linux/MacOS/Windows)",
+      "url": "https://github.com/ollama/ollama/issues/11304",
+      "author": "yashwanth2706",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to adding support for signed TLS certificates and API key authentication. Could you provide more details on the specific problem you're facing?",
+      "confidence": 0.8,
+      "reason": "The title and body suggest the issue is about adding support for signed TLS certificates and API key authentication, which is a feature request that is already marked as a feature request.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T20:56:43.976Z",
+      "ms": 22501
     },
     "11772": {
       "number": 11772,
@@ -730,6 +796,73 @@
       "at": "2026-12-21T20:26:06.242Z",
       "ms": 51626
     },
+    "16561": {
+      "number": 16561,
+      "title": "Bring Back Support for OLLAMA_MAX_VRAM",
+      "url": "https://github.com/ollama/ollama/issues/16561",
+      "author": "geoffsym",
+      "labels": [
+        "feature request",
+        "good first issue"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is similar to a few existing ones. Please provide more details to help with the review.",
+      "confidence": 0.7,
+      "reason": "The issue is related to feature requests and similar issues already exist in the repository.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T21:04:29.923Z",
+      "ms": 41998
+    },
+    "16582": {
+      "number": 16582,
+      "title": "macOS 0.30.6: /api/embed with qwen3-embedding:0.6b crashes llama-server on long inputs (regression from 0.24.0)",
+      "url": "https://github.com/ollama/ollama/issues/16582",
+      "author": "dshushin",
+      "labels": [
+        "bug",
+        "0.30"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to a recent update. Please try downgrading to a previous version if possible to reproduce the bug.",
+      "confidence": 0.9,
+      "reason": "Issue clearly describes a regression in API functionality related to a recent version upgrade, with detailed logs and environment details.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:09:03.909Z",
+      "ms": 96461
+    },
+    "16599": {
+      "number": 16599,
+      "title": "0.30.6 spreading model across GPUs even though one GPU has enough VRAM",
+      "url": "https://github.com/ollama/ollama/issues/16599",
+      "author": "mta102",
+      "labels": [
+        "bug",
+        "amd"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": 17523,
+      "needs_repro": false,
+      "reply_draft": "This issue seems similar to another issue we've seen before. Please check if disabling OLLAMA_SCHED_SPREAD resolves the problem.",
+      "confidence": 0.7,
+      "reason": "The issue is about multi-GPU allocation anomalies and has a high similarity score with existing issues in the repository.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T21:03:47.923Z",
+      "ms": 154982
+    },
     "17131": {
       "number": 17131,
       "title": "Streaming handlers (generate/chat/push) leak goroutines and runner semaphore slots on client disconnect",
@@ -859,6 +992,26 @@
       "at": "2026-12-21T19:24:09.938Z",
       "ms": 48152
     },
+    "17596": {
+      "number": 17596,
+      "title": "CUDA illegal memory access in ggml_cuda_flash_attn_ext_mma_f16_case<256, 256, 8, 8> on DGX Spark (GB10) during large prefill — head-size-256 model, deterministic",
+      "url": "https://github.com/ollama/ollama/issues/17596",
+      "author": "NoelBaron",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like you're encountering an issue with large prefill requests on a specific model. Please ensure you're providing the necessary steps, version information, and expected vs. actual behavior details for further assistance.",
+      "confidence": 0.7,
+      "reason": "The issue describes a CUDA illegal memory access error and provides a clear reproduction scenario and environment details.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:07:27.446Z",
+      "ms": 70979
+    },
     "17638": {
       "number": 17638,
       "title": "gpt-oss: HTTP 500 \"error parsing tool call\" — ollama rejects a tool call its own model generated",
@@ -968,6 +1121,26 @@
       "at": "2026-12-21T20:41:09.752Z",
       "ms": 30371
     },
+    "18349": {
+      "number": 18349,
+      "title": "Multi-GPU VRAM accounting uses discovery device names instead of child's log names",
+      "url": "https://github.com/ollama/ollama/issues/18349",
+      "author": "Alimar777",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to involve the scheduler's VRAM accounting. Please check that the second model is being loaded onto the second GPU. If it's not, let us know so we can look into why.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly stated and reproducible based on the provided information.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:01:12.940Z",
+      "ms": 62628
+    },
     "18419": {
       "number": 18419,
       "title": "/api/codex/v1/responses silently returns empty completion for previous_response_id tool follow-up",
@@ -1055,6 +1228,47 @@
       "tools": [],
       "at": "2026-12-21T19:28:25.501Z",
       "ms": 59854
+    },
+    "18679": {
+      "number": 18679,
+      "title": "OLLAMA_GPU_OVERHEAD is ignored by the llama-server backend (layer placement via --fit)",
+      "url": "https://github.com/ollama/ollama/issues/18679",
+      "author": "Cerlancism",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be about a configuration problem in the Ollama server. Please check the workaround provided and see if it resolves the issue.",
+      "confidence": 0.9,
+      "reason": "The issue is clearly described and detailed, along with potential workarounds.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:05:57.920Z",
+      "ms": 87995
+    },
+    "18756": {
+      "number": 18756,
+      "title": "Rocm GPU VRAM ignored when evicting models",
+      "url": "https://github.com/ollama/ollama/issues/18756",
+      "author": "sammyf",
+      "labels": [
+        "bug",
+        "thinking"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be about memory management when loading models. I found a similar issue at #16462 which might be related. Please check the log for more details if necessary.",
+      "confidence": 0.8,
+      "reason": "The issue description is clear and provides relevant logs, indicating the problem with memory management.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:00:10.310Z",
+      "ms": 127823
     },
     "18772": {
       "number": 18772,
@@ -1552,6 +1766,29 @@
       "at": "2026-12-21T19:23:21.785Z",
       "ms": 30584
     },
+    "20180": {
+      "number": 20180,
+      "title": "Test every OpenAI- and Anthropic-compatible endpoint with the same model outputs",
+      "url": "https://github.com/ollama/ollama/issues/20180",
+      "author": "milennalim",
+      "labels": [
+        "bug",
+        "api",
+        "cli",
+        "code-reviewed"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue looks complete. No need for additional steps to reproduce. I'll proceed with triaging the problem.",
+      "confidence": 0.8,
+      "reason": "The issue provides a clear proposal with a detailed plan and examples, and the body is well-written and understandable.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:09:57.169Z",
+      "ms": 53258
+    },
     "20181": {
       "number": 20181,
       "title": "openai: /v1/responses drops assistant text when the turn has tool calls",
@@ -1597,6 +1834,75 @@
       "tools": [],
       "at": "2026-12-21T20:08:50.851Z",
       "ms": 77598
+    },
+    "20191": {
+      "number": 20191,
+      "title": "qwen3-embedding: inputs that aren't NFC-normalized get different embeddings (Bengali, Hindi, Punjabi, accented Latin)",
+      "url": "https://github.com/ollama/ollama/issues/20191",
+      "author": "codewithcid",
+      "labels": [
+        "bug",
+        "amd",
+        "windows",
+        "gpu",
+        "ollama.com"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to text normalization and tokenization. NFC-normalizing the input before calling the API might help. Please try that and let us know if it resolves the problem.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about text normalization affecting embeddings, and the steps to reproduce are provided in the body.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:57:43.363Z",
+      "ms": 59385
+    },
+    "20194": {
+      "number": 20194,
+      "title": "launch: Codex /model loses reasoning levels after shared metadata timeout",
+      "url": "https://github.com/ollama/ollama/issues/20194",
+      "author": "rohankhanna",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to a bug in the way models are displayed in the Codex picker. Could you confirm if these steps reproduce the issue?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly related to the API's handling of model metadata in the Codex picker.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:56:21.474Z",
+      "ms": 31366
+    },
+    "20198": {
+      "number": 20198,
+      "title": "docs: development.md doesn't mention building the UI before go test on macOS/Windows",
+      "url": "https://github.com/ollama/ollama/issues/20198",
+      "author": "Guru-Prasaath",
+      "labels": [
+        "bug",
+        "cli",
+        "python"
+      ],
+      "severity": "low",
+      "area": "docs",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be about a step missing from the documentation. Could you please confirm that running `npm ci && npm run build` before running the tests resolves the issue?",
+      "confidence": 0.8,
+      "reason": "The issue is about missing steps in the documentation, which is a common issue that can be addressed by adding instructions. The current labels are appropriate for a documentation issue.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T20:55:50.106Z",
+      "ms": 34453
     },
     "20204": {
       "number": 20204,
@@ -4003,5 +4309,5 @@
       "ms": 37450
     }
   },
-  "completedSteps": 176
+  "completedSteps": 190
 }
