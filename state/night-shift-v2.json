@@ -1,11 +1,11 @@
 {
   "version": 1,
   "repo": "ollama/ollama",
-  "status": "running",
+  "status": "chunk-complete",
   "startedAt": "2026-12-21T18:02:53.645Z",
-  "updatedAt": "2026-12-21T21:09:57.169Z",
+  "updatedAt": "2026-12-21T21:16:30.936Z",
   "sweep": 2,
-  "cursorUpdatedAt": "2026-12-21T17:30:16Z",
+  "cursorUpdatedAt": "2026-12-21T19:26:44Z",
   "triaged": {
     "162": {
       "number": 162,
@@ -145,6 +145,31 @@
       ],
       "at": "2026-12-21T21:06:16.465Z",
       "ms": 18543
+    },
+    "5186": {
+      "number": 5186,
+      "title": "AMD Ryzen NPU support",
+      "url": "https://github.com/ollama/ollama/issues/5186",
+      "author": "ivanbrash",
+      "labels": [
+        "feature request",
+        "amd"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems this issue is about adding AMD Ryzen NPU support. I'm not sure if this is the right repository or if there are any open issues that cover this topic. I'll mark it as a feature request and keep it in the appropriate area.",
+      "confidence": 0.8,
+      "reason": "The body contains a request for support, but does not provide steps to reproduce, expected/actual behavior, or any relevant information.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T21:12:25.716Z",
+      "ms": 60895
     },
     "5245": {
       "number": 5245,
@@ -972,6 +997,29 @@
       "at": "2026-12-21T18:31:38.597Z",
       "ms": 59251
     },
+    "17549": {
+      "number": 17549,
+      "title": "Ollama docker image does not contain all of the pieces to make NVidia work with Vulkan",
+      "url": "https://github.com/ollama/ollama/issues/17549",
+      "author": "joequant",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to a previous one. Please provide more details if you can reproduce the issue.",
+      "confidence": 0.7,
+      "reason": "The issue is not clear and lacks steps to reproduce, version information, or expected vs actual behavior.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T21:14:51.592Z",
+      "ms": 72022
+    },
     "17557": {
       "number": 17557,
       "title": "Feature request: MoE experts in host RAM with on-demand GPU compute — run 16B/35B MoE on 8GB GPUs without OOM",
@@ -1585,6 +1633,27 @@
       "at": "2026-12-21T18:08:56.528Z",
       "ms": 101447
     },
+    "19918": {
+      "number": 19918,
+      "title": "0.40.18 regression (Windows, ROCm): json_schema requests fail mid-load with \"Unexpected empty grammar stack after accepting piece: @ (31)\" and return HTTP 200 with an empty body",
+      "url": "https://github.com/ollama/ollama/issues/19918",
+      "author": "tstager",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I need more information about the issue you're experiencing. Could you provide a minimal reproduction or more details about what you were doing when the problem occurred?",
+      "confidence": 0.7,
+      "reason": "The issue description is clear but lacks a clear reproduction step.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:11:24.819Z",
+      "ms": 87648
+    },
     "19952": {
       "number": 19952,
       "title": "mlxrunner: chat follow-ups on hybrid models re-read up to 8k tokens",
@@ -1698,6 +1767,32 @@
       "at": "2026-12-21T20:24:06.772Z",
       "ms": 80841
     },
+    "20153": {
+      "number": 20153,
+      "title": "Runner heap grows without bound under short text-only /api/chat requests (qwen3.5:2b with mmproj, macOS, 0.40.19)",
+      "url": "https://github.com/ollama/ollama/issues/20153",
+      "author": "qedpi",
+      "labels": [
+        "bug",
+        "memory",
+        "top"
+      ],
+      "severity": "high",
+      "area": "api",
+      "duplicate_of": 19886,
+      "needs_repro": false,
+      "reply_draft": "This issue seems related to another one. Could you please provide more details about the steps to reproduce this issue?",
+      "confidence": 0.7,
+      "reason": "The issue is about the runner heap growing without bound, which is similar to the previous reported issue with the same symptoms.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals",
+        "repo_labels"
+      ],
+      "at": "2026-12-21T21:16:30.932Z",
+      "ms": 99338
+    },
     "20166": {
       "number": 20166,
       "title": "inkling-2-mini fails to load on 16 GB GPU: memory fitting ignores DFlash draft model and vision projector (cudaMalloc OOM)",
@@ -1742,6 +1837,28 @@
       ],
       "at": "2026-12-21T19:41:47.688Z",
       "ms": 65649
+    },
+    "20175": {
+      "number": 20175,
+      "title": "MLX runner: intermittent panic in qwen4_exp PLE lookup — \"Qwen PLE row ID -1081590231 outside [0,160003584)\"",
+      "url": "https://github.com/ollama/ollama/issues/20175",
+      "author": "Capachon",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": 20177,
+      "needs_repro": false,
+      "reply_draft": "This issue seems similar to another one reported. Please provide any additional information you can to help us investigate further.",
+      "confidence": 0.6,
+      "reason": "The issue appears to be related to an MLX runner panic, and there is a similar issue reported that may cover the same problem.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T21:13:39.569Z",
+      "ms": 73851
     },
     "20177": {
       "number": 20177,
@@ -4309,5 +4426,5 @@
       "ms": 37450
     }
   },
-  "completedSteps": 190
+  "completedSteps": 195
 }
