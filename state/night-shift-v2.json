@@ -3,7 +3,7 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-21T18:02:53.645Z",
-  "updatedAt": "2026-12-21T19:54:46.920Z",
+  "updatedAt": "2026-12-21T20:09:51.495Z",
   "sweep": 2,
   "cursorUpdatedAt": "2026-12-21T17:30:16Z",
   "triaged": {
@@ -654,6 +654,30 @@
       "at": "2026-12-21T18:43:21.918Z",
       "ms": 64719
     },
+    "18544": {
+      "number": 18544,
+      "title": "Support CLAUDE_CODE_AUTO_MODE_SERVER=1",
+      "url": "https://github.com/ollama/ollama/issues/18544",
+      "author": "tanvp112",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're looking into a feature. Have you considered if this aligns with the current API design? If so, please open a PR.",
+      "confidence": 0.9,
+      "reason": "The issue describes a request for a feature and doesn't need further reproduction steps.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T20:03:06.741Z",
+      "ms": 60398
+    },
     "18632": {
       "number": 18632,
       "title": "qwen3.8: `think: \"high\"` / `\"max\"` silently run the default (`medium`); the model's top level `xhigh` is reachable only by a string outside the documented `think` values",
@@ -674,6 +698,28 @@
       "tools": [],
       "at": "2026-12-21T19:28:25.501Z",
       "ms": 59854
+    },
+    "18772": {
+      "number": 18772,
+      "title": "device index is incremented for filtered pseudo-devices",
+      "url": "https://github.com/ollama/ollama/issues/18772",
+      "author": "Pierre-A3i",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I'm not sure if this is a bug or not. Can you provide more information about the issue you're experiencing?",
+      "confidence": 0.7,
+      "reason": "The issue seems related to a known bug, but the symptoms described are different enough to warrant further investigation.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T20:00:29.072Z",
+      "ms": 89055
     },
     "18810": {
       "number": 18810,
@@ -819,6 +865,26 @@
       "at": "2026-12-21T18:56:30.796Z",
       "ms": 35937
     },
+    "19840": {
+      "number": 19840,
+      "title": "Windows auto-update: taskkill.exe/cmd.exe fail with 0xc0000142 and app is not relaunched (Restart Manager leaves installer attached to a dead console)",
+      "url": "https://github.com/ollama/ollama/issues/19840",
+      "author": "aliforever",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "This issue sounds like it involves the Restart Manager and might be related to running applications that are already in a job object. Please provide more details on how to reproduce the issue.",
+      "confidence": 0.8,
+      "reason": "The issue appears to be related to the Restart Manager's handling of console applications that are already in a job object, which is a known issue in the Ollama setup process.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:58:06.461Z",
+      "ms": 86040
+    },
     "19857": {
       "number": 19857,
       "title": "MLX runner: support KV-cache quantization (OLLAMA_KV_CACHE_TYPE is ignored); qwen3.8:27b-mlx OOMs at 16K on 24 GB Macs",
@@ -906,6 +972,29 @@
       "at": "2026-12-21T18:28:23.742Z",
       "ms": 110782
     },
+    "20114": {
+      "number": 20114,
+      "title": "Default --fit free-VRAM target (1024 MiB) puts layers on the CPU on 4 GB GPUs even when the model fits (1.6× slower)",
+      "url": "https://github.com/ollama/ollama/issues/20114",
+      "author": "PalomoAn",
+      "labels": [
+        "bug",
+        "cli",
+        "gpu",
+        "memory"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue. It seems to be about a default setting that impacts how models are loaded. I'll investigate and provide feedback if needed.",
+      "confidence": 0.7,
+      "reason": "The issue describes a specific behavior and provides logs and context, matching common API issues.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:09:51.495Z",
+      "ms": 60643
+    },
     "20170": {
       "number": 20170,
       "title": "Unable to pull MLX models from huggingface",
@@ -950,6 +1039,28 @@
       "tools": [],
       "at": "2026-12-21T19:23:21.785Z",
       "ms": 30584
+    },
+    "20187": {
+      "number": 20187,
+      "title": "qwen4:35b-a3b on a 16 GB CUDA card with experts spilled to RAM: `draft_num_predict 2` decodes 27% (code) / 13% (chat) faster than MTP off; the packaged 4 ties off on code, is 17% slower on chat and up to 32% slower on first-seen prompts",
+      "url": "https://github.com/ollama/ollama/issues/20187",
+      "author": "jds1-ai",
+      "labels": [
+        "performance",
+        "build",
+        "api"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems like your issue is related to performance differences between different draft settings. I'll leave the labels as they are and mark it as low severity.",
+      "confidence": 0.8,
+      "reason": "The issue discusses performance differences and possible improvements, without needing any reproduction steps or further investigation.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:08:50.851Z",
+      "ms": 77598
     },
     "20204": {
       "number": 20204,
@@ -997,6 +1108,28 @@
       ],
       "at": "2026-12-21T19:45:21.138Z",
       "ms": 40650
+    },
+    "20209": {
+      "number": 20209,
+      "title": "inkling-2-mini (MLX): prompt cache never reused between turns; think=false leaks hidden tokens into output",
+      "url": "https://github.com/ollama/ollama/issues/20209",
+      "author": "jjmrocha",
+      "labels": [
+        "build",
+        "bug",
+        "mlx"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue seems related to an MLX runner problem. Could you double-check if setting `nothink` before the first message causes hidden tokens to be generated?",
+      "confidence": 0.8,
+      "reason": "The issue description, steps to reproduce, and logs provided indicate a reproducible problem with the MLX runner and `nothink` setting.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:05:04.352Z",
+      "ms": 54956
     },
     "20212": {
       "number": 20212,
@@ -1046,6 +1179,29 @@
       "at": "2026-12-21T18:36:47.275Z",
       "ms": 93997
     },
+    "20292": {
+      "number": 20292,
+      "title": "Windows + ROCm (gfx1151): GPU hang / TDR and BSOD with speculative decoding (draft/MTP) and num_ctx >= 128k; runner dies with 0xc0000409",
+      "url": "https://github.com/ollama/ollama/issues/20292",
+      "author": "LUDA-TM",
+      "labels": [
+        "bug",
+        "windows",
+        "gpu",
+        "amd"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue involves potential instability with high context sizes on ROCm GPUs. Could you provide more details about your environment and the steps you took to reproduce the problem?",
+      "confidence": 0.8,
+      "reason": "The issue is specific to a Windows environment using the ROCm backend on a gfx1151 GPU, which is known to have issues with speculative decoding and high context sizes.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:07:33.251Z",
+      "ms": 67194
+    },
     "20319": {
       "number": 20319,
       "title": "Qwen tool call parsing fails on NUL (U+0000) in arguments — entire response rejected",
@@ -1085,6 +1241,151 @@
       "tools": [],
       "at": "2026-12-21T19:37:21.847Z",
       "ms": 45052
+    },
+    "20357": {
+      "number": 20357,
+      "title": "Codex compaction with inkling-2-mini often fails with HTTP 500 after Ollama's internal retry",
+      "url": "https://github.com/ollama/ollama/issues/20357",
+      "author": "trevorgithub",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "This issue seems related to the compaction step of the built-in model. I'll review the logs and the model behavior to see if there are any additional steps or settings that can be checked. If you have any other context or information that might help, please share it.",
+      "confidence": 0.8,
+      "reason": "The issue describes specific problems with the compaction step and provides detailed steps to reproduce, expected and actual behavior.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:06:26.055Z",
+      "ms": 81701
+    },
+    "20378": {
+      "number": 20378,
+      "title": "macOS app hangs on launch: main thread blocked mounting an SMB login item (LSSharedFileListItemResolve → NetFSMountURLSync)",
+      "url": "https://github.com/ollama/ollama/issues/20378",
+      "author": "TheFou",
+      "labels": [
+        "cli",
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue sounds like it's related to a login item check in the macOS app. Please try the steps to reproduce and let us know if the issue persists.",
+      "confidence": 0.9,
+      "reason": "The issue is clearly a bug related to the macOS app's behavior, and the steps to reproduce are provided in the body.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:04:09.395Z",
+      "ms": 32980
+    },
+    "20379": {
+      "number": 20379,
+      "title": "macOS app silently falls back to empty default models dir when OLLAMA_MODELS volume mounts after login",
+      "url": "https://github.com/ollama/ollama/issues/20379",
+      "author": "TheFou",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "medium",
+      "area": "app",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Thanks for reporting this issue. It seems like the app isn't handling volume mounts correctly after login. I've noted this down for review.",
+      "confidence": 0.8,
+      "reason": "The issue is described clearly with repro steps, expected behavior, and the current behavior. No need to ask for more details.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:03:36.414Z",
+      "ms": 29671
+    },
+    "20398": {
+      "number": 20398,
+      "title": "Decode throughput drops ~43% with 3+ concurrent requests when slots are non-contiguous; consider enabling --kv-unified by default when OLLAMA_NUM_PARALLEL > 1",
+      "url": "https://github.com/ollama/ollama/issues/20398",
+      "author": "maktabati-ai",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": 20425,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue is related to another one (#20425). Could you check if the problem persists in the latest version?",
+      "confidence": 0.8,
+      "reason": "The issue is marked as a duplicate of another bug report with similar symptoms.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T20:02:06.341Z",
+      "ms": 97267
+    },
+    "20402": {
+      "number": 20402,
+      "title": "MLX runner: concurrent requests to qwen4:35b-a3b-nvfp4 (OLLAMA_NUM_PARALLEL=4) see garbled context; a single request is fine",
+      "url": "https://github.com/ollama/ollama/issues/20402",
+      "author": "shmonoff",
+      "labels": [
+        "bug",
+        "thinking"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is related to a problem with the MLX runner. Could you please confirm if this issue still occurs with the latest version of Ollama?",
+      "confidence": 0.7,
+      "reason": "The issue described is specific to the MLX runner and does not appear to be related to the Ollama server or other factors.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:59:00.016Z",
+      "ms": 53554
+    },
+    "20412": {
+      "number": 20412,
+      "title": "Try the last successful GPU backend first on daemon restart",
+      "url": "https://github.com/ollama/ollama/issues/20412",
+      "author": "bherald",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is about performance improvements for GPU backend discovery. Could you provide more details on how to reproduce this issue?",
+      "confidence": 0.8,
+      "reason": "The issue describes a performance issue and proposes a solution, indicating it's a bug.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:56:40.419Z",
+      "ms": 20333
+    },
+    "20425": {
+      "number": 20425,
+      "title": "mlxrunner: DFlash2 confidence cut barely trims drafts at low non-zero temperature (qwen4 dflash2 slower than plain qwen4 at temperature 0.2)",
+      "url": "https://github.com/ollama/ollama/issues/20425",
+      "author": "01mashbookish",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue but it seems like it might be related to a known problem. Could you try running the code in a clean environment and see if the issue persists?",
+      "confidence": 0.8,
+      "reason": "The issue described is about a difference in performance between different temperature settings and suggests looking at how the temperature affects the draft selection in the code.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:56:20.085Z",
+      "ms": 34619
     },
     "20431": {
       "number": 20431,
@@ -1127,6 +1428,26 @@
       "tools": [],
       "at": "2026-12-21T18:35:13.277Z",
       "ms": 29720
+    },
+    "20440": {
+      "number": 20440,
+      "title": "Qwen4-35B-A3B: thinking/content split at first </think> when model writes the marker mid-reasoning",
+      "url": "https://github.com/ollama/ollama/issues/20440",
+      "author": "jakep316",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be a consistent behavior with the current implementation. Please provide any additional logs or details that might help further.",
+      "confidence": 0.8,
+      "reason": "The issue description and repro steps are clear and specific, matching known behavior and existing issues.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:55:45.465Z",
+      "ms": 58544
     },
     "20444": {
       "number": 20444,
@@ -2695,5 +3016,5 @@
       "ms": 37450
     }
   },
-  "completedSteps": 116
+  "completedSteps": 131
 }
