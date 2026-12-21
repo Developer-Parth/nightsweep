@@ -3,7 +3,7 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-21T18:02:53.645Z",
-  "updatedAt": "2026-12-21T19:17:10.935Z",
+  "updatedAt": "2026-12-21T19:32:00.901Z",
   "sweep": 1,
   "cursorUpdatedAt": null,
   "triaged": {
@@ -100,6 +100,29 @@
       ],
       "at": "2026-12-21T19:11:45.520Z",
       "ms": 22609
+    },
+    "11772": {
+      "number": 11772,
+      "title": "use cpu to offload moe weights to reduce the VRAM usage.",
+      "url": "https://github.com/ollama/ollama/issues/11772",
+      "author": "Readon",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems there are other issues related to CPU offloading for models. Could you check if the problem is related to a known limitation or a specific version?",
+      "confidence": 0.6,
+      "reason": "The issue body does not contain steps to reproduce, version information, or expected vs actual behavior, but there are similar issues that may be related to the problem.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T19:25:01.072Z",
+      "ms": 51133
     },
     "11937": {
       "number": 11937,
@@ -452,6 +475,26 @@
       "at": "2026-12-21T18:31:38.597Z",
       "ms": 59251
     },
+    "17557": {
+      "number": 17557,
+      "title": "Feature request: MoE experts in host RAM with on-demand GPU compute — run 16B/35B MoE on 8GB GPUs without OOM",
+      "url": "https://github.com/ollama/ollama/issues/17557",
+      "author": "yalun753",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your feature request is noted. I will review it and consider adding it to the roadmap. Thanks for your suggestion.",
+      "confidence": 0.8,
+      "reason": "The issue describes a specific feature request that is related to the API and how it handles MoE models.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:24:09.938Z",
+      "ms": 48152
+    },
     "18085": {
       "number": 18085,
       "title": "\"Vulkan + R7 M440, full offload → gibberish\"",
@@ -500,6 +543,27 @@
       ],
       "at": "2026-12-21T18:43:21.918Z",
       "ms": 64719
+    },
+    "18632": {
+      "number": 18632,
+      "title": "qwen3.8: `think: \"high\"` / `\"max\"` silently run the default (`medium`); the model's top level `xhigh` is reachable only by a string outside the documented `think` values",
+      "url": "https://github.com/ollama/ollama/issues/18632",
+      "author": "zermus",
+      "labels": [
+        "bug",
+        "api"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is related to the `think` parameter not correctly mapping to the model's thinking levels. I'll look into resolving this.",
+      "confidence": 0.8,
+      "reason": "The issue describes a bug in how `think` levels are handled and matches common API issues found in the repository.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:28:25.501Z",
+      "ms": 59854
     },
     "18810": {
       "number": 18810,
@@ -581,6 +645,27 @@
       "tools": [],
       "at": "2026-12-21T18:34:43.556Z",
       "ms": 28402
+    },
+    "19463": {
+      "number": 19463,
+      "title": "VRAM prediction over-counts KV cache 4-8x for hybrid models (recurrent/SSM blocks, OLLAMA_KV_CACHE_TYPE ignored), evicting runners loaded with keep_alive=-1",
+      "url": "https://github.com/ollama/ollama/issues/19463",
+      "author": "kn1ghtc",
+      "labels": [
+        "bug",
+        "build"
+      ],
+      "severity": "medium",
+      "area": "build",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your reproduction steps are clear. Please provide more details about your environment and the model you are using.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly a build-related bug that impacts the model's memory usage.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:22:05.312Z",
+      "ms": 88441
     },
     "19623": {
       "number": 19623,
@@ -711,6 +796,29 @@
       "at": "2026-12-21T18:28:23.742Z",
       "ms": 110782
     },
+    "20177": {
+      "number": 20177,
+      "title": "mlxrunner: load check counts host-backed Qwen 4 PLE tables, so qwen4:35b-a3b-nvfp4 is refused on 32 GB Macs",
+      "url": "https://github.com/ollama/ollama/issues/20177",
+      "author": "fischer-jan",
+      "labels": [
+        "bug",
+        "amd",
+        "docker",
+        "linux"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to loading model layers on a limited system. Could you confirm if the problem persists with the latest Ollama version?",
+      "confidence": 0.8,
+      "reason": "The issue involves limitations on a specific hardware and macOS version, which are relevant to the repository's focus areas.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:23:21.785Z",
+      "ms": 30584
+    },
     "20219": {
       "number": 20219,
       "title": "Cold model load ~2x slower on 0.40.21 vs 0.40.19 (direct-IO loader, DGX Spark, 81 GB MoE model)",
@@ -734,6 +842,26 @@
       ],
       "at": "2026-12-21T18:36:47.275Z",
       "ms": 93997
+    },
+    "20319": {
+      "number": 20319,
+      "title": "Qwen tool call parsing fails on NUL (U+0000) in arguments — entire response rejected",
+      "url": "https://github.com/ollama/ollama/issues/20319",
+      "author": "codeM1K",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to match existing reports. Please check that you are using the latest version and try again. If the problem persists, feel free to provide more details or report it as a bug.",
+      "confidence": 0.9,
+      "reason": "The issue is described in detail and appears to be a regression or bug related to parsing XML with illegal characters.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:18:33.317Z",
+      "ms": 31355
     },
     "20435": {
       "number": 20435,
@@ -778,6 +906,209 @@
       "at": "2026-12-21T18:58:38.111Z",
       "ms": 46658
     },
+    "20481": {
+      "number": 20481,
+      "title": "Falling Back To CPU",
+      "url": "https://github.com/ollama/ollama/issues/20481",
+      "author": "jerrydai728",
+      "labels": [
+        "bug",
+        "amd",
+        "gpu"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to GPU usage. Please ensure you are using the latest version of Ollama and check if the GPU is properly enabled.",
+      "confidence": 0.9,
+      "reason": "The issue describes a problem with GPU usage and provides relevant logs and OS details.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:31:36.958Z",
+      "ms": 108013
+    },
+    "20482": {
+      "number": 20482,
+      "title": "Default landing page change.",
+      "url": "https://github.com/ollama/ollama/issues/20482",
+      "author": "geron74784",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to a feature request. Could you please provide more details or elaborate on what you'd like to see changed in the default landing page?",
+      "confidence": 0.8,
+      "reason": "The title and body suggest a request for a change in the default landing page, which is often a feature request. There are no indications that the issue requires further investigation or reproducible steps.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T19:32:00.901Z",
+      "ms": 23942
+    },
+    "20487": {
+      "number": 20487,
+      "title": "What is the latest Ollama version compatible with unmodified Windows 7 SP1 x64?",
+      "url": "https://github.com/ollama/ollama/issues/20487",
+      "author": "Alan-Cyber-Best",
+      "labels": [
+        "0.30",
+        "amd",
+        "api",
+        "app",
+        "bug",
+        "build",
+        "cli",
+        "cloud",
+        "code-reviewed",
+        "codex",
+        "compatibility",
+        "context-length",
+        "create",
+        "docker",
+        "documentation",
+        "embeddings",
+        "feature request",
+        "feedback wanted",
+        "good first issue",
+        "gpt-oss",
+        "gpu",
+        "harmony",
+        "help wanted",
+        "image",
+        "install",
+        "intel",
+        "js",
+        "launch",
+        "linux",
+        "macos",
+        "memory",
+        "mlx",
+        "model",
+        "needs more info",
+        "networking",
+        "nvidia",
+        "ollama.com",
+        "performance",
+        "pr full build",
+        "python",
+        "question",
+        "registry",
+        "rendering",
+        "responses",
+        "thinking",
+        "tools",
+        "top",
+        "vulkan",
+        "websearch",
+        "windows",
+        "wsl"
+      ],
+      "severity": "medium",
+      "area": "windows",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue might be related to a compatibility problem with your operating system version. Please provide more details if you think this could be a duplicate issue.",
+      "confidence": 0.6,
+      "reason": "The issue is about the compatibility of Ollama with Windows 7, which is a common and specific request.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T19:29:03.984Z",
+      "ms": 38482
+    },
+    "20495": {
+      "number": 20495,
+      "title": "Record the upstream source of library models",
+      "url": "https://github.com/ollama/ollama/issues/20495",
+      "author": "lsmith77",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue might be related to #20004. Please check if your problem aligns with the description.",
+      "confidence": 0.6,
+      "reason": "The issue title and body suggest a compatibility or performance issue with Ollama, aligning with #20004.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T19:29:48.944Z",
+      "ms": 44959
+    },
+    "20509": {
+      "number": 20509,
+      "title": "OpenAI streaming usage reports zero throughput for sub-millisecond evaluations",
+      "url": "https://github.com/ollama/ollama/issues/20509",
+      "author": "xinjian-Yi",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like your issue is related to timing precision and how usage metrics are reported. Could you please provide more details about the expected tokens per second for the generation phase?",
+      "confidence": 0.8,
+      "reason": "The issue appears to be related to precision in timing measurements, which is detailed in the reproduction steps provided.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:27:25.646Z",
+      "ms": 36382
+    },
+    "20517": {
+      "number": 20517,
+      "title": "MLX runner: DFlash2 models drop the whole prefix cache on any small rewind once the prompt passes the draft's sliding window (qwen4:35b-a3b-dflash2-nvfp4)",
+      "url": "https://github.com/ollama/ollama/issues/20517",
+      "author": "jmitz5",
+      "labels": [
+        "build",
+        "thinking",
+        "performance"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be related to the handling of cache restoration in the DFlash2 model. I've noted it down for further investigation. Please let me know if you have any additional information that could help with reproducing or understanding the issue.",
+      "confidence": 0.8,
+      "reason": "The issue is related to cache restoration and is reproducible with the provided steps, making it a low severity issue.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:26:49.263Z",
+      "ms": 69381
+    },
+    "20522": {
+      "number": 20522,
+      "title": "cloud API Responses API returns `function_call` for a `custom` tool instead of `custom_tool_call`",
+      "url": "https://github.com/ollama/ollama/issues/20522",
+      "author": "fatebugs",
+      "labels": [
+        "bug",
+        "api"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to the `/v1/responses` endpoint. It would help if you could confirm if custom tools are supported on this endpoint and if not, if an explicit error message would be clearer.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly described with reproducible steps and expected vs actual behavior.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:25:39.881Z",
+      "ms": 38808
+    },
     "20528": {
       "number": 20528,
       "title": "Model request: Terminus 1 (1.7B multilingual, spark2_5)",
@@ -797,6 +1128,71 @@
       "tools": [],
       "at": "2026-12-21T18:33:48.050Z",
       "ms": 30511
+    },
+    "20529": {
+      "number": 20529,
+      "title": "Claude Desktop: Connect never succeeds when cloud models are off, so the model picker never appears",
+      "url": "https://github.com/ollama/ollama/issues/20529",
+      "author": "miles-mcmullan-armstrong-duffel",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": 18188,
+      "needs_repro": false,
+      "reply_draft": "I've found an issue with a similar title. It might be helpful to address the problem. Would you be able to test and provide feedback?",
+      "confidence": 0.7,
+      "reason": "The issue is related to the 'Restart Claude Desktop' functionality and has a similar title to the current issue.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T19:22:51.200Z",
+      "ms": 45887
+    },
+    "20531": {
+      "number": 20531,
+      "title": "Combining response_format with tools prevents tool calls and forces a final answer",
+      "url": "https://github.com/ollama/ollama/issues/20531",
+      "author": "eriktews",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like there's an issue with handling both `tools` and a structured `response_format` together. Could you try providing more detail on the steps you're taking to reproduce this issue?",
+      "confidence": 0.7,
+      "reason": "The issue involves a complex interaction with `response_format` and `tools`, and the provided body does not include enough steps to reproduce the problem.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:20:36.870Z",
+      "ms": 70463
+    },
+    "20532": {
+      "number": 20532,
+      "title": "Answer Claude Code's auto-mode safety check (safeguards / safeguard_results) with a local model",
+      "url": "https://github.com/ollama/ollama/issues/20532",
+      "author": "ajaykumarmandapati",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to similar issues but please provide more details to help us understand the problem better.",
+      "confidence": 0.75,
+      "reason": "The issue title and body are about a different API endpoint and do not seem to be a duplicate of the similar open issues.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T19:18:01.961Z",
+      "ms": 51025
     },
     "20535": {
       "number": 20535,
@@ -819,6 +1215,26 @@
       ],
       "at": "2026-12-21T18:44:02.202Z",
       "ms": 40283
+    },
+    "20541": {
+      "number": 20541,
+      "title": "ollama launch shows a raw HEAD EOF when the local connection drops at startup",
+      "url": "https://github.com/ollama/ollama/issues/20541",
+      "author": "hoyyeva",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to connectivity problems during Ollama launch. Could you please confirm if the same happens with the latest version of Ollama?",
+      "confidence": 0.8,
+      "reason": "The issue description is clear and provides relevant details, confirming it's a connectivity problem similar to other bug reports.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:19:26.406Z",
+      "ms": 53088
     },
     "20548": {
       "number": 20548,
@@ -1717,5 +2133,5 @@
       "ms": 91619
     }
   },
-  "completedSteps": 73
+  "completedSteps": 90
 }

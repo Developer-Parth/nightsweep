@@ -85,3 +85,22 @@
 2026-12-22T00:46:01+05:30 triaged sweep=1 step=72 number=14237 severity=low labels=0.30,amd,api,app,bug,build,cli,cloud,code-reviewed,codex,compatibility,context-length,create,docker,documentation,embeddings,feature_request,feedback_wanted,good_first_issue,gpt-oss,gpu,harmony,help_wanted,image,install,intel,js,launch,linux,macos,memory,mlx,model,needs_more_info,networking,nvidia,ollama.com,performance,pr_full_build,python,question,registry,rendering,responses,thinking,tools,top,vulkan,websearch,windows,wsl dup=null needs_repro=false conf=0.8 tools=repo_labels ms=35103
 2026-12-22T00:47:10+05:30 triaged sweep=1 step=73 number=17374 severity=medium labels=bug,app,windows dup=9722 needs_repro=false conf=0.7 tools=similar_issues ms=69065
 2026-12-22T00:47:59+05:30 chunk heartbeat cycle=5 pid=2788
+2026-12-22T00:48:01+05:30 dropped unknown labels number=20532 labels=needstesting
+2026-12-22T00:48:01+05:30 triaged sweep=1 step=74 number=20532 severity=medium labels=bug dup=null needs_repro=false conf=0.75 tools=similar_issues ms=51026
+2026-12-22T00:48:33+05:30 triaged sweep=1 step=75 number=20319 severity=low labels=bug dup=null needs_repro=false conf=0.9 tools=none ms=31356
+2026-12-22T00:49:26+05:30 triaged sweep=1 step=76 number=20541 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=53088
+2026-12-22T00:50:36+05:30 triaged sweep=1 step=77 number=20531 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=70464
+2026-12-22T00:52:05+05:30 triaged sweep=1 step=78 number=19463 severity=medium labels=bug,build dup=null needs_repro=false conf=0.8 tools=none ms=88442
+2026-12-22T00:52:51+05:30 triaged sweep=1 step=79 number=20529 severity=medium labels=bug dup=18188 needs_repro=false conf=0.7 tools=similar_issues ms=45888
+2026-12-22T00:53:21+05:30 triaged sweep=1 step=80 number=20177 severity=medium labels=bug,amd,docker,linux dup=null needs_repro=false conf=0.8 tools=none ms=30585
+2026-12-22T00:54:09+05:30 triaged sweep=1 step=81 number=17557 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=none ms=48153
+2026-12-22T00:55:01+05:30 triaged sweep=1 step=82 number=11772 severity=low labels=feature_request dup=null needs_repro=false conf=0.6 tools=similar_issues,repro_signals ms=51134
+2026-12-22T00:55:39+05:30 triaged sweep=1 step=83 number=20522 severity=low labels=bug,api dup=null needs_repro=false conf=0.8 tools=none ms=38809
+2026-12-22T00:56:49+05:30 triaged sweep=1 step=84 number=20517 severity=low labels=build,thinking,performance dup=null needs_repro=false conf=0.8 tools=none ms=69382
+2026-12-22T00:57:25+05:30 triaged sweep=1 step=85 number=20509 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=36383
+2026-12-22T00:58:25+05:30 triaged sweep=1 step=86 number=18632 severity=medium labels=bug,api dup=null needs_repro=false conf=0.8 tools=none ms=59855
+2026-12-22T00:59:03+05:30 triaged sweep=1 step=87 number=20487 severity=medium labels=0.30,amd,api,app,bug,build,cli,cloud,code-reviewed,codex,compatibility,context-length,create,docker,documentation,embeddings,feature_request,feedback_wanted,good_first_issue,gpt-oss,gpu,harmony,help_wanted,image,install,intel,js,launch,linux,macos,memory,mlx,model,needs_more_info,networking,nvidia,ollama.com,performance,pr_full_build,python,question,registry,rendering,responses,thinking,tools,top,vulkan,websearch,windows,wsl dup=null needs_repro=false conf=0.6 tools=repo_labels ms=38483
+2026-12-22T00:59:48+05:30 triaged sweep=1 step=88 number=20495 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.6 tools=similar_issues ms=44960
+2026-12-22T01:01:36+05:30 triaged sweep=1 step=89 number=20481 severity=low labels=bug,amd,gpu dup=null needs_repro=false conf=0.9 tools=none ms=108014
+2026-12-22T01:02:00+05:30 triaged sweep=1 step=90 number=20482 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=similar_issues ms=23943
+2026-12-22T01:03:01+05:30 chunk heartbeat cycle=6 pid=2788
