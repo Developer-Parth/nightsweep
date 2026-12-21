@@ -1,0 +1,70 @@
+[
+  {
+    "number": 20655,
+    "title": "Intermittent CUDA crash in `fattn-mma-f16.cuh` on RTX 5060 Laptop; `OLLAMA_FLASH_ATTENTION=0` does not reliably disable flash attention",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": 17596,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20719,
+    "title": "Embedding normalization silently returns zeros when finite values overflow the float32 sum",
+    "add_labels": [],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.8
+  },
+  {
+    "number": 20721,
+    "title": "Audio transcription adds a space before punctuation at clip boundaries",
+    "add_labels": [],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.2
+  },
+  {
+    "number": 20738,
+    "title": "Support Strands Decider v2 (Gemma 4 token readout) on the MLX engine",
+    "add_labels": [
+      "api"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.75
+  },
+  {
+    "number": 20740,
+    "title": "App: renaming a chat erases the contents of its attached files and images",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.8
+  },
+  {
+    "number": 20743,
+    "title": "harmony: parser keeps an unused copy of the whole streamed output",
+    "add_labels": [
+      "api"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  }
+]

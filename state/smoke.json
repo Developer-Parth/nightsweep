@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "repo": "ollama/ollama",
+  "status": "completed",
+  "startedAt": "2026-12-21T08:59:40.967Z",
+  "updatedAt": "2026-12-21T09:07:43.138Z",
+  "sweep": 1,
+  "cursorUpdatedAt": "2026-12-21T08:53:32Z",
+  "triaged": {
+    "20655": {
+      "number": 20655,
+      "title": "Intermittent CUDA crash in `fattn-mma-f16.cuh` on RTX 5060 Laptop; `OLLAMA_FLASH_ATTENTION=0` does not reliably disable flash attention",
+      "url": "https://github.com/ollama/ollama/issues/20655",
+      "author": "longlong354",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": 17596,
+      "needs_repro": false,
+      "reply_draft": "This issue seems similar to another one I found. It might be caused by a CUDA memory access issue. Please try the provided steps in the similar issue to see if it reproduces.",
+      "confidence": 0.7,
+      "reason": "The title and body of the issue are quite similar to another issue in the repository.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T09:05:47.217Z",
+      "ms": 193386
+    },
+    "20719": {
+      "number": 20719,
+      "title": "Embedding normalization silently returns zeros when finite values overflow the float32 sum",
+      "url": "https://github.com/ollama/ollama/issues/20719",
+      "author": "DisturbedCrow",
+      "labels": [],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "It seems there might be an issue with the `/api/embed` normalization helper. Could you please add a server test with specific values to reproduce this issue?",
+      "confidence": 0.8,
+      "reason": "The body lacks clear steps to reproduce and expected/actual behavior.",
+      "parsed": true,
+      "tools": [
+        "repro_signals"
+      ],
+      "at": "2026-12-21T09:07:43.136Z",
+      "ms": 54697
+    },
+    "20721": {
+      "number": 20721,
+      "title": "Audio transcription adds a space before punctuation at clip boundaries",
+      "url": "https://github.com/ollama/ollama/issues/20721",
+      "author": "DisturbedCrow",
+      "labels": [],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "I'm unable to reproduce the issue with the information provided. Could you please include steps to reproduce the problem, the expected behavior, and the actual behavior?",
+      "confidence": 0.2,
+      "reason": "The issue description lacks details to reproduce the problem.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T09:06:48.438Z",
+      "ms": 61221
+    },
+    "20738": {
+      "number": 20738,
+      "title": "Support Strands Decider v2 (Gemma 4 token readout) on the MLX engine",
+      "url": "https://github.com/ollama/ollama/issues/20738",
+      "author": "nonatofabio",
+      "labels": [
+        "api"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "Your issue seems to be about improving the API for a new version of the Strands Decider model. Could you provide more details on how to reproduce the problem?",
+      "confidence": 0.75,
+      "reason": "The issue describes a complex architecture change and provides example commands, indicating a potential API or configuration issue.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:02:33.831Z",
+      "ms": 62054
+    },
+    "20740": {
+      "number": 20740,
+      "title": "App: renaming a chat erases the contents of its attached files and images",
+      "url": "https://github.com/ollama/ollama/issues/20740",
+      "author": "arnavsharma93",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "It seems you're experiencing an issue with renaming chats. I need more information about the steps you're taking to reproduce this issue. Please provide detailed steps so we can investigate further.",
+      "confidence": 0.8,
+      "reason": "The issue description is clear and reproducible based on the provided steps, but it lacks specific steps to reproduce the issue.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:01:31.777Z",
+      "ms": 40081
+    },
+    "20743": {
+      "number": 20743,
+      "title": "harmony: parser keeps an unused copy of the whole streamed output",
+      "url": "https://github.com/ollama/ollama/issues/20743",
+      "author": "romainhedouin",
+      "labels": [
+        "api"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue is related to how HarmonyParser handles streamed output. A similar issue was reported previously. Please check if the steps to reproduce your problem have been added.",
+      "confidence": 0.7,
+      "reason": "The issue involves a known problem and the lack of reproducible steps and details make it low priority.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repo_labels"
+      ],
+      "at": "2026-12-21T09:00:51.695Z",
+      "ms": 66502
+    }
+  },
+  "completedSteps": 6
+}

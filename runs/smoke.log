@@ -1,0 +1,15 @@
+2026-12-21T14:29:40+05:30 shift started repo=ollama/ollama model=ollama:qwen2.5:3b shift_hours=0.08 sweep_minutes=1.00
+2026-12-21T14:29:43+05:30 index loaded open_issues=300 labels=51
+2026-12-21T14:29:45+05:30 sweep start sweep=1 candidates=200
+2026-12-21T14:30:51+05:30 triaged sweep=1 step=1 number=20743 severity=low labels=api dup=null needs_repro=false conf=0.7 tools=similar_issues,repo_labels ms=66502
+2026-12-21T14:31:31+05:30 dropped unknown labels number=20740 labels=needs-repro
+2026-12-21T14:31:31+05:30 triaged sweep=1 step=2 number=20740 severity=medium labels=bug dup=null needs_repro=true conf=0.8 tools=none ms=40081
+2026-12-21T14:32:33+05:30 dropped unknown labels number=20738 labels=needs-repro
+2026-12-21T14:32:33+05:30 triaged sweep=1 step=3 number=20738 severity=low labels=api dup=null needs_repro=true conf=0.75 tools=none ms=62054
+2026-12-21T14:35:47+05:30 triaged sweep=1 step=4 number=20655 severity=medium labels=bug dup=17596 needs_repro=false conf=0.7 tools=similar_issues,repro_signals ms=193386
+2026-12-21T14:36:48+05:30 dropped unknown labels number=20721 labels=needs-triage
+2026-12-21T14:36:48+05:30 triaged sweep=1 step=5 number=20721 severity=low labels=none dup=null needs_repro=true conf=0.2 tools=similar_issues,repro_signals ms=61222
+2026-12-21T14:37:43+05:30 dropped unknown labels number=20719 labels=needs-repro
+2026-12-21T14:37:43+05:30 triaged sweep=1 step=6 number=20719 severity=low labels=none dup=null needs_repro=true conf=0.8 tools=repro_signals ms=54698
+2026-12-21T14:37:43+05:30 sweep done sweep=1 triaged_this_sweep=6 total_steps=6
+2026-12-21T14:37:43+05:30 shift complete steps=6 issues=6 report=reports/morning-report.md
