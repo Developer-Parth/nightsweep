@@ -258,3 +258,13 @@
 2026-12-22T03:02:34+05:30 triaged sweep=3 step=216 number=20071 severity=low labels=documentation dup=null needs_repro=false conf=0.8 tools=repo_labels ms=16435
 2026-12-22T03:02:53+05:30 triaged sweep=3 step=217 number=8607 severity=low labels=feature_request dup=null needs_repro=false conf=0.7 tools=similar_issues ms=19329
 2026-12-22T03:04:11+05:30 chunk heartbeat cycle=1 pid=2741
+2026-12-22T03:04:12+05:30 triaged sweep=3 step=218 number=3369 severity=low labels=feature_request,docker dup=null needs_repro=false conf=0.7 tools=similar_issues,repro_signals,repo_labels ms=78899
+2026-12-22T03:04:53+05:30 triaged sweep=3 step=219 number=19899 severity=low labels=bug,amd dup=null needs_repro=false conf=0.8 tools=none ms=40471
+2026-12-22T03:05:43+05:30 triaged sweep=3 step=220 number=19866 severity=medium labels=bug dup=null needs_repro=false conf=0.7 tools=similar_issues ms=50153
+2026-12-22T03:06:09+05:30 triaged sweep=3 step=221 number=19818 severity=low labels=bug,cli,thinking dup=null needs_repro=false conf=0.9 tools=none ms=26681
+2026-12-22T03:06:41+05:30 triaged sweep=3 step=222 number=18530 severity=medium labels=needs-triage dup=null needs_repro=true conf=0 tools=none ms=31916
+2026-12-22T03:06:41+05:30 verdict unparsed number=18530
+2026-12-22T03:06:59+05:30 triaged sweep=3 step=223 number=20047 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=repo_labels ms=17786
+2026-12-22T03:07:23+05:30 triaged sweep=3 step=224 number=19279 severity=medium labels=bug,performance dup=null needs_repro=false conf=0.9 tools=none ms=24413
+2026-12-22T03:08:06+05:30 triaged sweep=3 step=225 number=20065 severity=low labels=needs_more_info dup=null needs_repro=true conf=0.3 tools=none ms=42530
+2026-12-22T03:19:13+05:30 chunk heartbeat cycle=2 pid=2741

@@ -3,7 +3,7 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-21T18:02:53.645Z",
-  "updatedAt": "2026-12-21T21:32:53.634Z",
+  "updatedAt": "2026-12-21T21:38:06.485Z",
   "sweep": 3,
   "cursorUpdatedAt": "2026-12-21T19:26:44Z",
   "triaged": {
@@ -101,6 +101,31 @@
       ],
       "at": "2026-12-21T20:32:08.567Z",
       "ms": 19400
+    },
+    "3369": {
+      "number": 3369,
+      "title": "Pull a model on start or without requiring serve",
+      "url": "https://github.com/ollama/ollama/issues/3369",
+      "author": "0x77dev",
+      "labels": [
+        "feature request",
+        "docker"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems like your issue is related to making a model available at start. However, I need more details to fully understand and address your request. Please provide the steps to reproduce the issue and the expected behavior.",
+      "confidence": 0.7,
+      "reason": "The issue is a feature request and does not contain steps to reproduce, version, or expected/actual behavior.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals",
+        "repo_labels"
+      ],
+      "at": "2026-12-21T21:34:12.532Z",
+      "ms": 78897
     },
     "3733": {
       "number": 3733,
@@ -1362,6 +1387,26 @@
       "at": "2026-12-21T20:52:57.573Z",
       "ms": 39631
     },
+    "18530": {
+      "number": 18530,
+      "title": "qwen3-coder: tool call silently lost when the model puts reasoning before it (model omits <tool_call> opener; parser only keys on the literal tag)",
+      "url": "https://github.com/ollama/ollama/issues/18530",
+      "author": "moodboom",
+      "labels": [
+        "needs-triage"
+      ],
+      "severity": "medium",
+      "area": "unknown",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "",
+      "confidence": 0,
+      "reason": "model reply was not valid JSON",
+      "parsed": false,
+      "tools": [],
+      "at": "2026-12-21T21:36:41.755Z",
+      "ms": 31915
+    },
     "18544": {
       "number": 18544,
       "title": "Support CLAUDE_CODE_AUTO_MODE_SERVER=1",
@@ -1597,6 +1642,27 @@
       "at": "2026-12-21T20:31:49.166Z",
       "ms": 24646
     },
+    "19279": {
+      "number": 19279,
+      "title": "Free-memory refresh (3 s deadline) times out on a 6-GPU host around model loads → stale VRAM → spurious eviction (incl. a CPU-only model)",
+      "url": "https://github.com/ollama/ollama/issues/19279",
+      "author": "kjfso",
+      "labels": [
+        "bug",
+        "performance"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "This issue seems to be related to memory refresh timing and evictions. Could you try increasing the timeout or providing more details about the environment?",
+      "confidence": 0.9,
+      "reason": "The issue description provides detailed information about the problem and its effects, along with measurements and logs. The labels 'bug' and 'performance' are appropriate given the nature of the problem and the performance implications.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:37:23.954Z",
+      "ms": 24411
+    },
     "19439": {
       "number": 19439,
       "title": "Windows RTX 5090 — Ollama runner disconnects during tool calling, HTTP 500 /tokenize",
@@ -1720,6 +1786,28 @@
       "at": "2026-12-21T18:56:30.796Z",
       "ms": 35937
     },
+    "19818": {
+      "number": 19818,
+      "title": "Inkling 2: prefix cache recomputes up to 2k tokens per turn because restores must match the cold prefill batch split",
+      "url": "https://github.com/ollama/ollama/issues/19818",
+      "author": "yagop",
+      "labels": [
+        "bug",
+        "cli",
+        "thinking"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is related to the caching mechanism in the CLI. Could you confirm if this is a concern in the current version or if it's fixed in a newer release?",
+      "confidence": 0.9,
+      "reason": "The issue described is related to caching behavior and reproducible with the provided log output, suggesting it's a known bug.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:36:09.838Z",
+      "ms": 26679
+    },
     "19836": {
       "number": 19836,
       "title": "Claude Code button still says “Connect” after restart, and Settings has no Claude model selector.",
@@ -1785,6 +1873,28 @@
       "at": "2026-12-21T19:02:49.151Z",
       "ms": 57145
     },
+    "19866": {
+      "number": 19866,
+      "title": "0.40.17 major performance regression (macOS M4 Pro MLX Qwen 3.8 27b)",
+      "url": "https://github.com/ollama/ollama/issues/19866",
+      "author": "xmddmx",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I'm unable to reproduce the issue with the details you've provided. Could you please provide more logs or steps to reproduce?",
+      "confidence": 0.7,
+      "reason": "The issue seems related to performance regression, but the provided logs are not clear enough to confirm it's a duplicate or need additional investigation.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T21:35:43.158Z",
+      "ms": 50152
+    },
     "19886": {
       "number": 19886,
       "title": "MLX runner: saved history grows past physical RAM once macOS starts swapping (0.40.17, 64 GB Mac: 23 GB to 70 GB in 13 minutes)",
@@ -1826,6 +1936,27 @@
       "tools": [],
       "at": "2026-12-21T18:08:56.528Z",
       "ms": 101447
+    },
+    "19899": {
+      "number": 19899,
+      "title": "[Windows][ROCm][RX 7800 XT] High host RAM usage from mapped model pages after 100% GPU offload (Ollama 0.40.18)",
+      "url": "https://github.com/ollama/ollama/issues/19899",
+      "author": "qq2657171760-jpg",
+      "labels": [
+        "bug",
+        "amd"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "This issue seems to be related to memory management on Windows with the AMD ROCm backend. I'll need more information to determine the exact issue and possible solutions.",
+      "confidence": 0.8,
+      "reason": "The issue describes a high host RAM usage after GPU offload, which is a known problem with the ROCm backend on Windows.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:34:53.004Z",
+      "ms": 40470
     },
     "19918": {
       "number": 19918,
@@ -1930,6 +2061,48 @@
       "tools": [],
       "at": "2026-12-21T20:28:23.124Z",
       "ms": 39913
+    },
+    "20047": {
+      "number": 20047,
+      "title": "glm-4.7-flash:latest  errror on Ollama 4.19",
+      "url": "https://github.com/ollama/ollama/issues/20047",
+      "author": "delfireinoso",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems like you're experiencing an issue with the Ollama 4.19 version. Could you provide more details on the steps you took before encountering this error?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly described in the body and the labels match the repository labels.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T21:36:59.541Z",
+      "ms": 17784
+    },
+    "20065": {
+      "number": 20065,
+      "title": "LFM2 tool-list rendering copies the growing system prompt once per tool",
+      "url": "https://github.com/ollama/ollama/issues/20065",
+      "author": "guesswhoami-ship-it",
+      "labels": [
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "It seems like your issue is about a rendering problem in the Ollama tool list. To help us better, could you please provide more details or steps to reproduce the issue?",
+      "confidence": 0.3,
+      "reason": "The body lacks steps to reproduce and contains only general information about the issue without specifics or steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:38:06.485Z",
+      "ms": 42529
     },
     "20071": {
       "number": 20071,
@@ -4899,5 +5072,5 @@
       "ms": 44881
     }
   },
-  "completedSteps": 217
+  "completedSteps": 225
 }
