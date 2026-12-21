@@ -106,6 +106,9 @@ async function main() {
     let done = 0;
     for (const issue of issues) {
       if (done >= MAX_PER_SWEEP) break;
+      // Stop inside the sweep too, so a chunk ends near its deadline instead of
+      // running until the current sweep happens to finish.
+      if (Date.now() >= deadline) break;
       if (state.triaged[issue.number]) continue;
       const started = Date.now();
       let result;
