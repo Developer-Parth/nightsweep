@@ -25,9 +25,9 @@ env:
   NIGHTSWEEP_REPO: ollama/ollama
   NIGHTSWEEP_MODEL: ollama:qwen2.5:3b
   SHIFT_SECONDS: ${{ github.event.inputs.shift_seconds || '23400' }}
-  SWEEP_SECONDS: "600"
+  SWEEP_SECONDS: "300"
   CHUNK_SECONDS: "5700"
-  MAX_PER_SWEEP: "20"
+  MAX_PER_SWEEP: "200"
 
 jobs:
   shift-1:
