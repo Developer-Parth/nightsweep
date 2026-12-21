@@ -111,6 +111,7 @@ export function buildCrew({ modelSpec, dryRun = false, provider: injected = null
 
       const input = [
         `Repo: ${ctx.repo}`,
+        `Labels that exist in this repo (use only these): ${(ctx.labels || []).join(", ")}`,
         `Issue #${issue.number}`,
         `Title: ${issue.title}`,
         `Author: ${issue.author}`,
