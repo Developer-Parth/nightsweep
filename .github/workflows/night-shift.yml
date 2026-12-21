@@ -15,7 +15,7 @@ on:
     inputs:
       shift_seconds:
         description: Total shift length in seconds
-        default: "23400"
+        default: "21900"
 
 permissions:
   contents: write
@@ -23,8 +23,12 @@ permissions:
 
 env:
   NIGHTSWEEP_REPO: ollama/ollama
+  # The clean block writes its own log and state, so the earlier interrupted run
+  # stays in runs/night-shift.log as the crash-resume evidence.
+  NIGHTSWEEP_LOG: runs/night-shift-clean.log
+  NIGHTSWEEP_STATE: state/night-shift-clean.json
   NIGHTSWEEP_MODEL: ollama:qwen2.5:3b
-  SHIFT_SECONDS: ${{ github.event.inputs.shift_seconds || '23400' }}
+  SHIFT_SECONDS: ${{ github.event.inputs.shift_seconds || '21900' }}
   SWEEP_SECONDS: "300"
   CHUNK_SECONDS: "5700"
   MAX_PER_SWEEP: "200"
@@ -109,6 +113,8 @@ jobs:
   report:
     needs: shift-4
     runs-on: ubuntu-latest
+    env:
+      NIGHTSWEEP_STATE: state/night-shift-clean.json
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
