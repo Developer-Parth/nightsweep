@@ -42,29 +42,43 @@ jobs:
         with:
           node-version: "22.18.0"
       - run: npm install --no-audit --no-fund
+      - name: Tests
+        run: npm test
+      - name: Check the model key is present
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::error::GEMINI_API_KEY is not set. Add it under Settings > Secrets and variables > Actions, then re-run."
+            exit 1
+          fi
       - name: Run the chunk and commit every 15 minutes
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set +e
           git config user.name "nightsweep"
           git config user.email "nightsweep@users.noreply.github.com"
-          mkdir -p runs
+          mkdir -p runs state reports proposals replies
           node src/shift.mjs > runs/job.log 2>&1 &
           PID=$!
           for i in 1 2 3 4 5 6; do
             sleep 900
-            git add -A runs state reports proposals replies
+            git add -A
             git commit -m "night shift: $(date -u +%FT%TZ)" || true
             git pull --rebase --autostash || true
             git push || echo "push skipped"
             kill -0 $PID 2>/dev/null || break
           done
-          wait $PID || true
+          wait $PID
+          echo "shift exit code: $?"
       - name: Final commit for this chunk
         if: always()
         run: |
-          git add -A runs state reports proposals replies || true
+          set +e
+          mkdir -p runs state reports proposals replies
+          git add -A
           git commit -m "night shift chunk end: $(date -u +%FT%TZ)" || true
           git pull --rebase --autostash || true
           git push || echo "push skipped"
@@ -99,8 +113,9 @@ jobs:
       - run: npm run report
       - name: Commit the morning report
         run: |
+          set +e
           git config user.name "nightsweep"
           git config user.email "nightsweep@users.noreply.github.com"
-          git add -A reports proposals replies state
+          git add -A
           git commit -m "morning report" || echo "nothing to commit"
           git push || echo "push skipped"
