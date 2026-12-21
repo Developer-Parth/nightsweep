@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "repo": "ollama/ollama",
+  "status": "running",
+  "startedAt": "2026-12-21T09:13:00.036Z",
+  "updatedAt": "2026-12-21T09:22:35.091Z",
+  "sweep": 1,
+  "cursorUpdatedAt": null,
+  "triaged": {
+    "8297": {
+      "number": 8297,
+      "title": "ollama should use `/usr/local` to store models in Linux",
+      "url": "https://github.com/ollama/ollama/issues/8297",
+      "author": "renich",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is about storing models. Can you please provide more details on the problem you're experiencing?",
+      "confidence": 0.7,
+      "reason": "The issue lacks detailed steps to reproduce, version information, and expected/actual behaviour, so it's unclear if it's a real issue.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T09:20:21.748Z",
+      "ms": 88109
+    },
+    "12268": {
+      "number": 12268,
+      "title": "Explore ways to optimize installation size",
+      "url": "https://github.com/ollama/ollama/issues/12268",
+      "author": "dhiltgen",
+      "labels": [
+        "install",
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "build",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're requesting ways to optimize the installation size. Could you please provide more details about the current size and the target size you're aiming for?",
+      "confidence": 0.9,
+      "reason": "The issue is a feature request for optimization, and no specific steps to reproduce are mentioned.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T09:21:14.492Z",
+      "ms": 22893
+    },
+    "19439": {
+      "number": 19439,
+      "title": "Windows RTX 5090 — Ollama runner disconnects during tool calling, HTTP 500 /tokenize",
+      "url": "https://github.com/ollama/ollama/issues/19439",
+      "author": "paulgryan52",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I've noted your issue. Could you provide any additional context or logs that might help us understand the problem better?",
+      "confidence": 0.7,
+      "reason": "The issue described is a known intermittent connection problem with the Ollama runner on Windows, which is consistent with other reported issues.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:20:51.598Z",
+      "ms": 29849
+    },
+    "20628": {
+      "number": 20628,
+      "title": "Intermittent CUDA failure running nemotron-3-nano:4b on DGX Spark",
+      "url": "https://github.com/ollama/ollama/issues/20628",
+      "author": "philrinaldi",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is similar to another one we have open. Could you check if the steps to reproduce are the same as in that issue?",
+      "confidence": 0.6,
+      "reason": "The issue is about a CUDA failure, which is somewhat similar to the ones mentioned in the similar issues.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T09:22:01.283Z",
+      "ms": 46791
+    },
+    "20655": {
+      "number": 20655,
+      "title": "Intermittent CUDA crash in `fattn-mma-f16.cuh` on RTX 5060 Laptop; `OLLAMA_FLASH_ATTENTION=0` does not reliably disable flash attention",
+      "url": "https://github.com/ollama/ollama/issues/20655",
+      "author": "longlong354",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like your issue is related to the `OLLAMA_FLASH_ATTENTION` environment variable not working as expected. I'll check if this is already a known issue or if it needs further investigation.",
+      "confidence": 0.8,
+      "reason": "The body contains detailed information about the intermittent CUDA crash and reproduction steps, making it clear that this is a bug related to the API.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:17:17.614Z",
+      "ms": 80286
+    },
+    "20717": {
+      "number": 20717,
+      "title": "Feature request: Native text-to-image support via an integrated sdcpp backend (mirroring the llamacpp design)",
+      "url": "https://github.com/ollama/ollama/issues/20717",
+      "author": "ParisNeo",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is a feature request for integrating text-to-image support. Could you provide more details on how this feature would enhance Ollama's functionality?",
+      "confidence": 0.9,
+      "reason": "The issue is clearly a feature request for a new functionality, and the body provides a detailed description of the requested features and the benefits.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:22:35.091Z",
+      "ms": 33807
+    },
+    "20719": {
+      "number": 20719,
+      "title": "Embedding normalization silently returns zeros when finite values overflow the float32 sum",
+      "url": "https://github.com/ollama/ollama/issues/20719",
+      "author": "DisturbedCrow",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue provides a detailed explanation and repro steps. It seems like a known issue. Would you like to add this to our existing record?",
+      "confidence": 0.8,
+      "reason": "The issue clearly describes a bug affecting the `/api/embed` endpoint and includes reproducible steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:18:53.638Z",
+      "ms": 19911
+    },
+    "20721": {
+      "number": 20721,
+      "title": "Audio transcription adds a space before punctuation at clip boundaries",
+      "url": "https://github.com/ollama/ollama/issues/20721",
+      "author": "DisturbedCrow",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems there might be an issue with the CLI speech streaming functionality. Can you try reproducing this with the latest version of the software?",
+      "confidence": 0.7,
+      "reason": "The issue description and reproduction steps are clear and do not require further investigation.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T09:18:33.726Z",
+      "ms": 76111
+    },
+    "20738": {
+      "number": 20738,
+      "title": "Support Strands Decider v2 (Gemma 4 token readout) on the MLX engine",
+      "url": "https://github.com/ollama/ollama/issues/20738",
+      "author": "nonatofabio",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Hi, thanks for reaching out. I've reviewed your issue. It seems like a new feature request rather than a bug. I would recommend opening a separate issue for any design changes or implementation details. For now, we can look into the functionality and see if it can be tested and verified. Please let me know if you'd like to proceed with this as a feature request or if you need any further assistance.",
+      "confidence": 0.8,
+      "reason": "The issue describes a new feature request and potential implementation details, not a bug in the existing codebase.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:15:57.327Z",
+      "ms": 57284
+    },
+    "20740": {
+      "number": 20740,
+      "title": "App: renaming a chat erases the contents of its attached files and images",
+      "url": "https://github.com/ollama/ollama/issues/20740",
+      "author": "arnavsharma93",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems there are no similar issues that describe your problem, but it sounds like a bug in the API. Can you try reproducing the issue with a simple test case?",
+      "confidence": 0.8,
+      "reason": "The issue has a clear title and body that describe a specific bug in the API related to chat renames.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T09:15:00.042Z",
+      "ms": 59141
+    },
+    "20743": {
+      "number": 20743,
+      "title": "harmony: parser keeps an unused copy of the whole streamed output",
+      "url": "https://github.com/ollama/ollama/issues/20743",
+      "author": "romainhedouin",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "thinking",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "It seems you're having trouble with the Harmony parser. Could you please provide more details? What steps can we take to reproduce this issue?",
+      "confidence": 0.7,
+      "reason": "The issue description is minimal and lacks details to reproduce the problem.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T09:14:00.900Z",
+      "ms": 56358
+    }
+  },
+  "completedSteps": 11
+}
