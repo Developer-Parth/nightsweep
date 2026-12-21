@@ -3,9 +3,9 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-21T09:13:00.036Z",
-  "updatedAt": "2026-12-21T09:22:35.091Z",
+  "updatedAt": "2026-12-21T09:37:09.825Z",
   "sweep": 1,
-  "cursorUpdatedAt": null,
+  "cursorUpdatedAt": "2026-12-21T08:53:32Z",
   "triaged": {
     "8297": {
       "number": 8297,
@@ -54,6 +54,26 @@
       "at": "2026-12-21T09:21:14.492Z",
       "ms": 22893
     },
+    "17520": {
+      "number": 17520,
+      "title": "Corrupted blob is not detected or repaired by restart or re-pull, and `pull` reports success",
+      "url": "https://github.com/ollama/ollama/issues/17520",
+      "author": "Yeriahz",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue has been noted. The described behavior is not immediately critical, but it does not seem to be a known issue either. Please ensure you provide any additional details if you encounter the issue again.",
+      "confidence": 0.8,
+      "reason": "The issue appears to be related to corrupted blobs not being detected or repaired, which is a known bug in the system.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:37:09.823Z",
+      "ms": 49911
+    },
     "19439": {
       "number": 19439,
       "title": "Windows RTX 5090 — Ollama runner disconnects during tool calling, HTTP 500 /tokenize",
@@ -73,6 +93,72 @@
       "tools": [],
       "at": "2026-12-21T09:20:51.598Z",
       "ms": 29849
+    },
+    "19623": {
+      "number": 19623,
+      "title": "Repeated compaction can retain a summary result without its matching call",
+      "url": "https://github.com/ollama/ollama/issues/19623",
+      "author": "jdelcaribe",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Could you please provide more details about the intermittent issue you're experiencing? It would help to understand the context and environment better.",
+      "confidence": 0.7,
+      "reason": "The issue description provides a clear example of the problem and suggests possible areas for investigation.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:33:05.628Z",
+      "ms": 27129
+    },
+    "20078": {
+      "number": 20078,
+      "title": "[Ollama Cloud] gemma4:31b often reports zero cached tokens after a transient suffix is removed, despite a long shared prefix",
+      "url": "https://github.com/ollama/ollama/issues/20078",
+      "author": "Catfish872",
+      "labels": [
+        "bug",
+        "cloud"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": 16599,
+      "needs_repro": false,
+      "reply_draft": "It seems this issue is related to a previous report. Please provide more details if you can reproduce the issue.",
+      "confidence": 0.8,
+      "reason": "The issue is similar to an existing issue, indicating it might be a known problem.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T09:34:48.209Z",
+      "ms": 68007
+    },
+    "20619": {
+      "number": 20619,
+      "title": "0.40.23: qwen3:32b fails to load on GTX 1060 (Pascal, sm_61) with \"CUDA error: too many resources requested for launch\"; 0.40.22 works",
+      "url": "https://github.com/ollama/ollama/issues/20619",
+      "author": "jamesbond379",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": 19857,
+      "needs_repro": false,
+      "reply_draft": "It seems this issue is similar to another one that has already been reported. Please provide more details if the steps to reproduce the issue are not clear.",
+      "confidence": 0.8,
+      "reason": "The issue title and body indicate a crash with a CUDA error, which is consistent with the other reported issue.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T09:31:54.950Z",
+      "ms": 76999
     },
     "20628": {
       "number": 20628,
@@ -115,6 +201,119 @@
       "tools": [],
       "at": "2026-12-21T09:17:17.614Z",
       "ms": 80286
+    },
+    "20671": {
+      "number": 20671,
+      "title": "Unquoted autostart path on Windows (CWE-428) causes \"How do you want to open this file?\" at login",
+      "url": "https://github.com/ollama/ollama/issues/20671",
+      "author": "Nefahl",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is a known issue. No further action is needed on your end. If you want more information or guidance, let me know!",
+      "confidence": 0.8,
+      "reason": "The issue is clearly described and needs no further reproduction steps or information.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:35:13.830Z",
+      "ms": 25620
+    },
+    "20691": {
+      "number": 20691,
+      "title": "gemma4:31b: llama-server segfaults (signal 139) during generation on Radeon 890M (gfx1150, ROCm), text-only prompts",
+      "url": "https://github.com/ollama/ollama/issues/20691",
+      "author": "DFelux",
+      "labels": [
+        "bug",
+        "amd",
+        "gpu",
+        "linux",
+        "windows"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue and it seems related to GPU crashes on AMD hardware. I'll keep this open for now and see if we can find a solution.",
+      "confidence": 0.8,
+      "reason": "The issue describes a GPU crash on an AMD hardware, which is relevant to the `gpu` and `amd` labels.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:32:38.498Z",
+      "ms": 43547
+    },
+    "20704": {
+      "number": 20704,
+      "title": "Blob and manifest writes lack fsync before rename, leaving 0-byte files after power loss that break delete and GC",
+      "url": "https://github.com/ollama/ollama/issues/20704",
+      "author": "SaiStyles",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like your issue involves the API handling corrupted blobs and manifests. Please provide more details on what exactly you are trying to do and what happens when you attempt it.",
+      "confidence": 0.7,
+      "reason": "The issue is clear and reproducible with the provided body, but more context is needed for a clear solution.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:36:19.911Z",
+      "ms": 66080
+    },
+    "20712": {
+      "number": 20712,
+      "title": "muse-glimmer-1.5 image requests fail with HTTP 500 or token repetition on RTX 4090 (Windows 11, Ollama 0.40.25)",
+      "url": "https://github.com/ollama/ollama/issues/20712",
+      "author": "kfarestv",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "It looks like there might be an issue with the model and GPU settings. I'll need more details about the steps you're taking to reproduce the problem.",
+      "confidence": 0.7,
+      "reason": "The issue seems to be related to GPU settings and model behavior, which requires more details to reproduce and understand fully.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T09:33:40.200Z",
+      "ms": 34571
+    },
+    "20715": {
+      "number": 20715,
+      "title": "Windows installer launches Ollama after silent updates (missing skipifsilent in app/ollama.iss)",
+      "url": "https://github.com/ollama/ollama/issues/20715",
+      "author": "saintnick",
+      "labels": [
+        "bug",
+        "cli",
+        "windows"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems like you're experiencing an issue with Ollama on Windows. It looks like other issues related to updates and installations don't quite match your problem. Could you try to reproduce the issue and let us know if it still happens?",
+      "confidence": 0.7,
+      "reason": "The issue appears to be about Windows installation and updates, not a general API or feature request.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "repro_signals",
+        "similar_issues",
+        "repo_labels",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T09:30:37.950Z",
+      "ms": 482858
     },
     "20717": {
       "number": 20717,
@@ -247,5 +446,5 @@
       "ms": 56358
     }
   },
-  "completedSteps": 11
+  "completedSteps": 20
 }

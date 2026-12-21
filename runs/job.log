@@ -12,3 +12,13 @@
 2026-12-21T14:51:14+05:30 triaged sweep=1 step=9 number=12268 severity=low labels=install,feature_request dup=null needs_repro=false conf=0.9 tools=repo_labels ms=22893
 2026-12-21T14:52:01+05:30 triaged sweep=1 step=10 number=20628 severity=low labels=bug dup=null needs_repro=false conf=0.6 tools=similar_issues ms=46791
 2026-12-21T14:52:35+05:30 triaged sweep=1 step=11 number=20717 severity=low labels=feature_request dup=null needs_repro=false conf=0.9 tools=none ms=33808
+2026-12-21T15:00:37+05:30 triaged sweep=1 step=12 number=20715 severity=low labels=bug,cli,windows dup=null needs_repro=false conf=0.7 tools=repo_labels,repro_signals,similar_issues,repo_labels,repro_signals ms=482859
+2026-12-21T15:01:54+05:30 triaged sweep=1 step=13 number=20619 severity=low labels=bug dup=19857 needs_repro=false conf=0.8 tools=similar_issues,repro_signals ms=77000
+2026-12-21T15:02:38+05:30 triaged sweep=1 step=14 number=20691 severity=medium labels=bug,amd,gpu,linux,windows dup=null needs_repro=false conf=0.8 tools=none ms=43548
+2026-12-21T15:03:05+05:30 triaged sweep=1 step=15 number=19623 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=27130
+2026-12-21T15:03:40+05:30 triaged sweep=1 step=16 number=20712 severity=low labels=bug dup=null needs_repro=true conf=0.7 tools=none ms=34572
+2026-12-21T15:04:48+05:30 triaged sweep=1 step=17 number=20078 severity=low labels=bug,cloud dup=16599 needs_repro=false conf=0.8 tools=similar_issues ms=68008
+2026-12-21T15:05:13+05:30 triaged sweep=1 step=18 number=20671 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=25621
+2026-12-21T15:06:19+05:30 triaged sweep=1 step=19 number=20704 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=66081
+2026-12-21T15:07:09+05:30 triaged sweep=1 step=20 number=17520 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=49912
+2026-12-21T15:07:09+05:30 sweep done sweep=1 triaged_this_sweep=20 total_steps=20
