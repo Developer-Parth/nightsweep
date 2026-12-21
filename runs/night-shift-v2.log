@@ -68,3 +68,20 @@
 2026-12-22T00:31:52+05:30 triaged sweep=1 step=56 number=20580 severity=medium labels=bug,thinking dup=null needs_repro=false conf=0.8 tools=none ms=54375
 2026-12-22T00:32:49+05:30 triaged sweep=1 step=57 number=19857 severity=medium labels=bug,top dup=null needs_repro=false conf=0.9 tools=none ms=57146
 2026-12-22T00:32:57+05:30 chunk heartbeat cycle=4 pid=2788
+2026-12-22T00:33:17+05:30 triaged sweep=1 step=58 number=20578 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=28538
+2026-12-22T00:34:57+05:30 triaged sweep=1 step=59 number=20576 severity=medium labels=bug dup=19886 needs_repro=false conf=0.75 tools=similar_issues ms=100208
+2026-12-22T00:35:18+05:30 triaged sweep=1 step=60 number=11937 severity=low labels=feature_request,app dup=null needs_repro=false conf=0.9 tools=repo_labels ms=20604
+2026-12-22T00:36:48+05:30 triaged sweep=1 step=61 number=16281 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=similar_issues,repro_signals ms=89942
+2026-12-22T00:37:28+05:30 triaged sweep=1 step=62 number=20555 severity=medium labels=bug,cli dup=20740 needs_repro=false conf=0.7 tools=similar_issues ms=40173
+2026-12-22T00:38:06+05:30 triaged sweep=1 step=63 number=20554 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=similar_issues ms=37513
+2026-12-22T00:39:24+05:30 triaged sweep=1 step=64 number=18085 severity=medium labels=bug,vulkan,windows,wsl dup=16685 needs_repro=false conf=0.6 tools=similar_issues,repro_signals,repo_labels ms=78497
+2026-12-22T00:40:25+05:30 triaged sweep=1 step=65 number=15574 severity=medium labels=bug dup=16383 needs_repro=false conf=0.7 tools=similar_issues ms=61356
+2026-12-22T00:41:22+05:30 triaged sweep=1 step=66 number=16383 severity=low labels=bug,tools,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=56925
+2026-12-22T00:41:45+05:30 triaged sweep=1 step=67 number=9774 severity=low labels=feature_request,ollama.com dup=null needs_repro=false conf=0.7 tools=repo_labels ms=22610
+2026-12-22T00:42:46+05:30 triaged sweep=1 step=68 number=13812 severity=low labels=feature_request,ollama.com dup=null needs_repro=false conf=0.9 tools=similar_issues,repro_signals ms=60736
+2026-12-22T00:43:38+05:30 triaged sweep=1 step=69 number=2819 severity=low labels=feature_request,ollama.com dup=null needs_repro=false conf=0.7 tools=similar_issues,repro_signals ms=52661
+2026-12-22T00:44:20+05:30 triaged sweep=1 step=70 number=20548 severity=low labels=bug dup=19294 needs_repro=false conf=0.7 tools=similar_issues ms=41993
+2026-12-22T00:45:26+05:30 triaged sweep=1 step=71 number=14375 severity=low labels=feature_request,bug dup=null needs_repro=false conf=0.8 tools=similar_issues,repro_signals ms=65856
+2026-12-22T00:46:01+05:30 triaged sweep=1 step=72 number=14237 severity=low labels=0.30,amd,api,app,bug,build,cli,cloud,code-reviewed,codex,compatibility,context-length,create,docker,documentation,embeddings,feature_request,feedback_wanted,good_first_issue,gpt-oss,gpu,harmony,help_wanted,image,install,intel,js,launch,linux,macos,memory,mlx,model,needs_more_info,networking,nvidia,ollama.com,performance,pr_full_build,python,question,registry,rendering,responses,thinking,tools,top,vulkan,websearch,windows,wsl dup=null needs_repro=false conf=0.8 tools=repo_labels ms=35103
+2026-12-22T00:47:10+05:30 triaged sweep=1 step=73 number=17374 severity=medium labels=bug,app,windows dup=9722 needs_repro=false conf=0.7 tools=similar_issues ms=69065
+2026-12-22T00:47:59+05:30 chunk heartbeat cycle=5 pid=2788
