@@ -3,9 +3,9 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-21T11:31:02.393Z",
-  "updatedAt": "2026-12-21T12:45:51.627Z",
-  "sweep": 1,
-  "cursorUpdatedAt": null,
+  "updatedAt": "2026-12-21T12:58:08.623Z",
+  "sweep": 3,
+  "cursorUpdatedAt": "2026-12-21T09:13:16Z",
   "triaged": {
     "162": {
       "number": 162,
@@ -874,6 +874,29 @@
       "at": "2026-12-21T12:37:32.447Z",
       "ms": 46086
     },
+    "16826": {
+      "number": 16826,
+      "title": "first download then clean up old version",
+      "url": "https://github.com/ollama/ollama/issues/16826",
+      "author": "nanderer",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems similar to other feature requests. Please provide more details or consider a different issue.",
+      "confidence": 0.7,
+      "reason": "The issue is about a slow download and a proposed solution, indicating it's a feature request rather than a bug.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T12:46:31.041Z",
+      "ms": 39413
+    },
     "17131": {
       "number": 17131,
       "title": "Streaming handlers (generate/chat/push) leak goroutines and runner semaphore slots on client disconnect",
@@ -1651,6 +1674,27 @@
       "at": "2026-12-21T12:40:58.260Z",
       "ms": 34378
     },
+    "19927": {
+      "number": 19927,
+      "title": "DGX Spark: upgrading Ollama 0.34.4 → 0.40.18 makes multiple models unstable and eventually freezes the entire system",
+      "url": "https://github.com/ollama/ollama/issues/19927",
+      "author": "SorceryAdmin",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like your issue is related to an upgrade from Ollama 0.34.4 to 0.40.18. I've noted the details you provided. I'll review this and get back to you shortly with further information or next steps.",
+      "confidence": 0.8,
+      "reason": "The issue description is clear and detailed, matching the symptoms described in the title and body.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T12:48:07.366Z",
+      "ms": 28746
+    },
     "19952": {
       "number": 19952,
       "title": "mlxrunner: chat follow-ups on hybrid models re-read up to 8k tokens",
@@ -1671,6 +1715,28 @@
       "tools": [],
       "at": "2026-12-21T12:31:34.215Z",
       "ms": 14676
+    },
+    "19996": {
+      "number": 19996,
+      "title": "`ollama ps` / `/api/ps` under-reports model SIZE and shows \"100% GPU\" for a model that doesn't fit in VRAM (Windows, RTX 5070 Ti)",
+      "url": "https://github.com/ollama/ollama/issues/19996",
+      "author": "Maag78",
+      "labels": [
+        "bug",
+        "amd",
+        "gpu"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "This issue seems to be about incorrect size reporting for models that don't fit in VRAM. Could you check if the issue persists with different models and GPU settings?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about the API returning incorrect information about model sizes, which is a known bug.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T12:47:38.618Z",
+      "ms": 15402
     },
     "19997": {
       "number": 19997,
@@ -1753,6 +1819,47 @@
       "tools": [],
       "at": "2026-12-21T12:22:21.969Z",
       "ms": 17807
+    },
+    "20130": {
+      "number": 20130,
+      "title": "MLX runner stopped by the scheduler never exits; untracked process holds 99–145 GB until macOS kills it (0.40.19)",
+      "url": "https://github.com/ollama/ollama/issues/20130",
+      "author": "musicalengineer",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I need more details about the environment and steps to reproduce this issue. Could you please provide more context?",
+      "confidence": 0.8,
+      "reason": "The issue describes a memory leak that should be fixed, but lacks the necessary details to investigate further.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T12:47:23.215Z",
+      "ms": 21254
+    },
+    "20141": {
+      "number": 20141,
+      "title": "Qwen2.5-Coder 7B warm-up crashes with bundled CUDA 13 but passes with CUDA 12.8 on RTX 3080 Ti Laptop (WSL2, Ollama 0.40.19)",
+      "url": "https://github.com/ollama/ollama/issues/20141",
+      "author": "amjadmajid",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to the model warm-up process in Ollama 0.40.19. Could you provide more details about the steps you followed to reproduce this issue?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly a bug related to the CLI version of Ollama, as indicated by the bug label.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T12:47:01.959Z",
+      "ms": 30917
     },
     "20153": {
       "number": 20153,
@@ -4288,5 +4395,5 @@
       "ms": 16487
     }
   },
-  "completedSteps": 195
+  "completedSteps": 200
 }
