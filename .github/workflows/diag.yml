@@ -1,0 +1,67 @@
+# Diagnostic for the two dead chunks in the first Night Shift block. shift-2 and
+# shift-3 ran ~99 minutes each, went green, and left the repo untouched. This
+# job reproduces one chunk's write path in about a minute, without the model, and
+# prints every step of it: the checkout state, the shift's own log, the commit,
+# the rebase and the push.
+name: Diag
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: read
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.18.0"
+      - run: npm install --no-audit --no-fund
+      - name: Environment and write path
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set +e
+          echo "== who and where"
+          date -u
+          node --version
+          git log --oneline -1
+          git branch -vv
+          git remote -v
+          git status --porcelain | head -20
+          echo "== dry shift, 45 seconds, fixture issues, no model"
+          NIGHTSWEEP_STATE=state/diag.json \
+          NIGHTSWEEP_LOG=runs/diag.log \
+          NIGHTSWEEP_DRY_RUN=1 \
+          SHIFT_SECONDS=60 \
+          CHUNK_SECONDS=45 \
+          SWEEP_SECONDS=20 \
+          MAX_PER_SWEEP=3 \
+          node src/shift.mjs
+          echo "shift exit=$?"
+          echo "== shift log"
+          cat runs/diag.log
+          echo "== status after the shift"
+          git status --porcelain
+          git config user.name "nightsweep"
+          git config user.email "nightsweep@users.noreply.github.com"
+          git add -A
+          git commit -m "diag: $(date -u +%FT%TZ)"
+          echo "commit exit=$?"
+          git pull --rebase --autostash
+          echo "pull exit=$?"
+          for t in 1 2 3; do
+            if git push; then echo "push ok on attempt $t"; break; fi
+            echo "push attempt $t failed"
+            git pull --rebase --autostash
+            sleep 5
+          done
+          echo "== head now"
+          git log --oneline -2
