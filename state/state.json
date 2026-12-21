@@ -3,8 +3,8 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-21T09:13:00.036Z",
-  "updatedAt": "2026-12-21T10:07:52.748Z",
-  "sweep": 4,
+  "updatedAt": "2026-12-21T10:27:53.865Z",
+  "sweep": 6,
   "cursorUpdatedAt": "2026-12-21T09:13:16Z",
   "triaged": {
     "8297": {
