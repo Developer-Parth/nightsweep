@@ -38,3 +38,7 @@
 2026-12-21T16:17:54+05:30 sweep start sweep=8 candidates=1
 2026-12-21T16:17:54+05:30 sweep done sweep=8 triaged_this_sweep=0 total_steps=21
 2026-12-21T16:17:54+05:30 chunk complete steps=21 issues=21 next=resume_in_the_next_chunk
+2026-12-21T16:57:06+05:30 shift resumed from_step=21 sweep=8 triaged_so_far=21
+2026-12-21T16:57:09+05:30 index loaded open_issues=300 labels=51
+2026-12-21T16:57:09+05:30 sweep start sweep=9 candidates=1
+2026-12-21T16:57:09+05:30 sweep done sweep=9 triaged_this_sweep=0 total_steps=21
