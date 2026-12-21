@@ -3,7 +3,7 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-21T18:02:53.645Z",
-  "updatedAt": "2026-12-21T20:40:06.347Z",
+  "updatedAt": "2026-12-21T20:55:15.652Z",
   "sweep": 2,
   "cursorUpdatedAt": "2026-12-21T17:30:16Z",
   "triaged": {
@@ -289,6 +289,29 @@
       "at": "2026-12-21T19:05:18.502Z",
       "ms": 20603
     },
+    "11972": {
+      "number": 11972,
+      "title": "\"Restart to update\" doesn't on Mac",
+      "url": "https://github.com/ollama/ollama/issues/11972",
+      "author": "obushnell",
+      "labels": [
+        "bug",
+        "app"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Thank you for reporting this issue. We will review the details and look into it. Meanwhile, if you encounter any other problems, feel free to open a new issue.",
+      "confidence": 0.75,
+      "reason": "The issue is about the update process not completing as expected, and the provided logs suggest it's a known issue. No steps to reproduce were found in the body.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T20:52:17.941Z",
+      "ms": 57274
+    },
     "12268": {
       "number": 12268,
       "title": "Explore ways to optimize installation size",
@@ -337,6 +360,30 @@
       ],
       "at": "2026-12-21T19:00:57.629Z",
       "ms": 89298
+    },
+    "13556": {
+      "number": 13556,
+      "title": "Successfully run `llama3.3` only for the first time. Subsequent run hits `ollama._types.ResponseError: model requires more system memory (39.4 GiB) than is available (30.0 GiB) (status code: 500)`",
+      "url": "https://github.com/ollama/ollama/issues/13556",
+      "author": "khteh",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is related to memory usage and crashes. Please provide more details or try to reproduce the issue.",
+      "confidence": 0.7,
+      "reason": "The issue appears to be related to memory management and crashes, with no clear steps to reproduce or expected/actual details.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T20:46:13.769Z",
+      "ms": 123214
     },
     "13581": {
       "number": 13581,
@@ -408,6 +455,30 @@
       ],
       "at": "2026-12-21T18:37:57.850Z",
       "ms": 29290
+    },
+    "14156": {
+      "number": 14156,
+      "title": "FP8 (F8_E4M3) tensor type support for text models",
+      "url": "https://github.com/ollama/ollama/issues/14156",
+      "author": "rjmalagon",
+      "labels": [
+        "feature request",
+        "thinking"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It sounds like your inquiry about FP8 support could be helpful. I'll leave this as a feature request for now. If you find any specific steps or details that can help us, feel free to add them to the issue.",
+      "confidence": 0.7,
+      "reason": "The issue body contains expected/actual behavior details but lacks steps to reproduce or version information.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T20:42:40.863Z",
+      "ms": 55243
     },
     "14237": {
       "number": 14237,
@@ -726,6 +797,27 @@
       "at": "2026-12-21T19:17:10.935Z",
       "ms": 69064
     },
+    "17375": {
+      "number": 17375,
+      "title": "Windows: bundled ggml-cuda.dll crashes with 0xc0000005 during GPU discovery on RTX 4060 Laptop",
+      "url": "https://github.com/ollama/ollama/issues/17375",
+      "author": "yftx293",
+      "labels": [
+        "bug",
+        "windows"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I'm sorry, but I need more information about what steps are causing this issue. Please provide details on the steps you used to reproduce the problem.",
+      "confidence": 0.9,
+      "reason": "The issue appears to be related to a CUDA initialization failure on Windows, which could be a known bug or a configuration issue.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:51:20.665Z",
+      "ms": 38692
+    },
     "17520": {
       "number": 17520,
       "title": "Corrupted blob is not detected or repaired by restart or re-pull, and `pull` reports success",
@@ -787,6 +879,47 @@
       "at": "2026-12-21T19:44:40.487Z",
       "ms": 52358
     },
+    "17847": {
+      "number": 17847,
+      "title": "ROCm backend on Strix Halo (gfx1151 iGPU) bleeds KV state across sequential requests — response describes the previous request's content",
+      "url": "https://github.com/ollama/ollama/issues/17847",
+      "author": "timames",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to the ROCm backend. Could you provide more details about the environment and any potential steps that might reproduce the issue?",
+      "confidence": 0.7,
+      "reason": "The issue description is clear and provides details about the problem, but the body lacks specific steps to reproduce and expected behavior.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:54:00.073Z",
+      "ms": 62498
+    },
+    "17895": {
+      "number": 17895,
+      "title": "ROCm backend returns wrong output for prompts above ~4k tokens on gfx1151 (Strix Halo); Vulkan and CPU are correct on the same machine",
+      "url": "https://github.com/ollama/ollama/issues/17895",
+      "author": "bassfader",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is related to an issue with the ROCm backend. Could you try running the test script on a different GPU or model to see if the problem persists?",
+      "confidence": 0.8,
+      "reason": "The issue appears to be reproducible and specific to the ROCm backend, requiring further testing to confirm.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:55:15.651Z",
+      "ms": 75576
+    },
     "18085": {
       "number": 18085,
       "title": "\"Vulkan + R7 M440, full offload → gibberish\"",
@@ -814,6 +947,27 @@
       "at": "2026-12-21T19:09:24.628Z",
       "ms": 78496
     },
+    "18229": {
+      "number": 18229,
+      "title": "Loaded context length: source not shown (default/env/Modelfile/request) – silent deviation from Modelfile num_ctx",
+      "url": "https://github.com/ollama/ollama/issues/18229",
+      "author": "zunami",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue has been logged. It seems related to the context length configuration. I'll look into it shortly.",
+      "confidence": 0.8,
+      "reason": "The issue describes a configuration issue and provides a detailed explanation of the observed behavior and potential changes needed.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:41:09.752Z",
+      "ms": 30371
+    },
     "18419": {
       "number": 18419,
       "title": "/api/codex/v1/responses silently returns empty completion for previous_response_id tool follow-up",
@@ -835,6 +989,27 @@
       ],
       "at": "2026-12-21T18:43:21.918Z",
       "ms": 64719
+    },
+    "18528": {
+      "number": 18528,
+      "title": "qwen3.5-family hybrid GDN models on ROCm: cross-request state leak in the bundled llama-server (0.32.14 and 0.34.1) — earlier prompts' text appears in later responses; tracking ggml-org/llama.cpp#29092",
+      "url": "https://github.com/ollama/ollama/issues/18528",
+      "author": "jgoellermaximus",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be related to a known problem. Would you be able to provide more details about the steps you took to reproduce the issue?",
+      "confidence": 0.8,
+      "reason": "The issue is about a known problem with the llama-server and requires more information to proceed.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:52:57.573Z",
+      "ms": 39631
     },
     "18544": {
       "number": 18544,
@@ -922,6 +1097,26 @@
       "tools": [],
       "at": "2026-12-21T18:34:15.154Z",
       "ms": 27103
+    },
+    "18916": {
+      "number": 18916,
+      "title": "Qwen3.5 4B returns thinking-only responses for a long conversation on Ollama 0.40.2",
+      "url": "https://github.com/ollama/ollama/issues/18916",
+      "author": "hardrich",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue and it seems to be related to how the Qwen3.5 model handles certain conversations. Could you please provide more details if you have any specific steps that consistently reproduce the issue?",
+      "confidence": 0.7,
+      "reason": "The issue describes specific behavior and environment details, indicating a potential bug in the API implementation.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:47:33.229Z",
+      "ms": 79458
     },
     "18954": {
       "number": 18954,
@@ -1176,6 +1371,27 @@
       "at": "2026-12-21T18:08:56.528Z",
       "ms": 101447
     },
+    "19952": {
+      "number": 19952,
+      "title": "mlxrunner: chat follow-ups on hybrid models re-read up to 8k tokens",
+      "url": "https://github.com/ollama/ollama/issues/19952",
+      "author": "madisonicus",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like you're experiencing an issue with MLX runner. Could you please provide more details or a minimal reproducible example?",
+      "confidence": 0.7,
+      "reason": "The issue description is clear but lacks steps to reproduce or specific details about the environment.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:48:49.517Z",
+      "ms": 38228
+    },
     "19997": {
       "number": 19997,
       "title": "`phi4-mini`: malformed JSON (missing closing `}` and `,`) when rendering multi-turn `tool_calls` history",
@@ -1429,6 +1645,27 @@
       "at": "2026-12-21T20:34:37.936Z",
       "ms": 37452
     },
+    "20206": {
+      "number": 20206,
+      "title": "qwen4: landscape images are misread on both the MLX and llama.cpp runners; square and portrait images work",
+      "url": "https://github.com/ollama/ollama/issues/20206",
+      "author": "m0nkspade",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I've reviewed your issue. Could you please provide more details on the specific conditions that cause the misread for landscape images?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly described with repro steps and log output, making it actionable without needing more info.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:50:41.972Z",
+      "ms": 88427
+    },
     "20208": {
       "number": 20208,
       "title": "Add an authentication warning to the FAQ’s proxy and tunnel examples",
@@ -1522,6 +1759,51 @@
       "at": "2026-12-21T18:36:47.275Z",
       "ms": 93997
     },
+    "20220": {
+      "number": 20220,
+      "title": "Request: Host qwen4 (qwen4:35b-a3b) on Ollama Cloud",
+      "url": "https://github.com/ollama/ollama/issues/20220",
+      "author": "edlane",
+      "labels": [
+        "bug",
+        "cloud",
+        "model"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue is related to cloud models and model hosting. Please provide more details about the problem you are facing.",
+      "confidence": 0.7,
+      "reason": "The issue is about hosting a model in the cloud, which is a known request and does not require further investigation or reproduction.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T20:49:13.544Z",
+      "ms": 24025
+    },
+    "20225": {
+      "number": 20225,
+      "title": "macOS Desktop Web Search exceeds local model context limit and returns HTTP 400",
+      "url": "https://github.com/ollama/ollama/issues/20225",
+      "author": "madasacoder",
+      "labels": [
+        "bug",
+        "thinking"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue with macOS Desktop. It seems like a known limitation. Please check out issue #18559 for more details and context.",
+      "confidence": 0.8,
+      "reason": "The issue is similar to #18559, suggesting the same problem and context.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:48:11.288Z",
+      "ms": 38057
+    },
     "20227": {
       "number": 20227,
       "title": "With OLLAMA_NUM_PARALLEL>1, a conversation moves between slots, and hybrid/SWA models re-process the whole prompt each time",
@@ -1541,6 +1823,91 @@
       "tools": [],
       "at": "2026-12-21T20:11:03.885Z",
       "ms": 72388
+    },
+    "20230": {
+      "number": 20230,
+      "title": "Qwen4: normal-EOS response without </think> is returned entirely as thinking",
+      "url": "https://github.com/ollama/ollama/issues/20230",
+      "author": "bsamba",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is about a specific behavior in the API. Please provide more context or steps if you can reproduce this issue.",
+      "confidence": 0.9,
+      "reason": "The issue is related to the API and a specific behavior that can be confirmed from the provided details.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:44:10.553Z",
+      "ms": 55051
+    },
+    "20232": {
+      "number": 20232,
+      "title": "MAcOS brew installer lacks support for not MLX models",
+      "url": "https://github.com/ollama/ollama/issues/20232",
+      "author": "delfireinoso",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is related to macOS installation issues. Could you provide more details or steps to reproduce the problem?",
+      "confidence": 0.8,
+      "reason": "The issue is categorized as a bug and is related to macOS installation, similar to other open issues.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T20:43:15.500Z",
+      "ms": 34635
+    },
+    "20234": {
+      "number": 20234,
+      "title": "MLX runner: JSON schema format allows unbounded whitespace (no max_whitespace_cnt)",
+      "url": "https://github.com/ollama/ollama/issues/20234",
+      "author": "ali-shabani",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue is related to another one I've seen before. Have you tried looking at the suggested duplicate issue for more information or guidance?",
+      "confidence": 0.6,
+      "reason": "The issue is about unbounded whitespace in MLX runner's JSON schema format, which is similar to the other issue where the main concern is also about whitespace issues.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T20:41:45.618Z",
+      "ms": 35864
+    },
+    "20244": {
+      "number": 20244,
+      "title": "ollama pull: a stalled part discards everything it downloaded in that attempt (HTTP/1.1 connections)",
+      "url": "https://github.com/ollama/ollama/issues/20244",
+      "author": "HakeemTheEmperor",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is a bug with how HTTP/1.1 downloads are handled. Can you provide a reproduction case or more details on your environment?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly a bug in the HTTP/1.1 download handling, but more details are needed for effective triage.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:40:39.379Z",
+      "ms": 33031
     },
     "20246": {
       "number": 20246,
@@ -3636,5 +4003,5 @@
       "ms": 37450
     }
   },
-  "completedSteps": 159
+  "completedSteps": 176
 }

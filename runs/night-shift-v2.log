@@ -189,3 +189,21 @@
 2026-12-22T02:09:45+05:30 triaged sweep=2 step=158 number=20250 severity=low labels=feature_request,needs_more_info dup=null needs_repro=true conf=0.7 tools=similar_issues,repro_signals ms=45045
 2026-12-22T02:10:06+05:30 triaged sweep=2 step=159 number=20246 severity=low labels=feature_request dup=null needs_repro=false conf=0.7 tools=repo_labels ms=20677
 2026-12-22T02:10:24+05:30 chunk heartbeat cycle=4 pid=2930
+2026-12-22T02:10:39+05:30 triaged sweep=2 step=160 number=20244 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=33033
+2026-12-22T02:11:09+05:30 triaged sweep=2 step=161 number=18229 severity=medium labels=bug,cli dup=null needs_repro=false conf=0.8 tools=none ms=30372
+2026-12-22T02:11:45+05:30 triaged sweep=2 step=162 number=20234 severity=medium labels=bug dup=null needs_repro=false conf=0.6 tools=similar_issues ms=35866
+2026-12-22T02:12:40+05:30 triaged sweep=2 step=163 number=14156 severity=low labels=feature_request,thinking dup=null needs_repro=false conf=0.7 tools=similar_issues,repro_signals ms=55244
+2026-12-22T02:13:15+05:30 triaged sweep=2 step=164 number=20232 severity=medium labels=bug dup=null needs_repro=false conf=0.8 tools=similar_issues ms=34637
+2026-12-22T02:14:10+05:30 triaged sweep=2 step=165 number=20230 severity=low labels=bug dup=null needs_repro=false conf=0.9 tools=none ms=55053
+2026-12-22T02:16:13+05:30 triaged sweep=2 step=166 number=13556 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=similar_issues,repro_signals ms=123216
+2026-12-22T02:17:33+05:30 triaged sweep=2 step=167 number=18916 severity=medium labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=79460
+2026-12-22T02:18:11+05:30 triaged sweep=2 step=168 number=20225 severity=medium labels=bug,thinking dup=null needs_repro=false conf=0.8 tools=none ms=38058
+2026-12-22T02:18:49+05:30 triaged sweep=2 step=169 number=19952 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=38230
+2026-12-22T02:19:13+05:30 triaged sweep=2 step=170 number=20220 severity=low labels=bug,cloud,model dup=null needs_repro=false conf=0.7 tools=repo_labels ms=24026
+2026-12-22T02:20:41+05:30 triaged sweep=2 step=171 number=20206 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=88428
+2026-12-22T02:21:20+05:30 triaged sweep=2 step=172 number=17375 severity=low labels=bug,windows dup=null needs_repro=false conf=0.9 tools=none ms=38694
+2026-12-22T02:22:17+05:30 triaged sweep=2 step=173 number=11972 severity=low labels=bug,app dup=null needs_repro=false conf=0.75 tools=similar_issues ms=57275
+2026-12-22T02:22:57+05:30 triaged sweep=2 step=174 number=18528 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=39633
+2026-12-22T02:24:00+05:30 triaged sweep=2 step=175 number=17847 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=62500
+2026-12-22T02:25:15+05:30 triaged sweep=2 step=176 number=17895 severity=medium labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=75578
+2026-12-22T02:25:26+05:30 chunk heartbeat cycle=5 pid=2930
