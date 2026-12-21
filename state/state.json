@@ -3,9 +3,9 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-21T09:13:00.036Z",
-  "updatedAt": "2026-12-21T09:37:09.825Z",
-  "sweep": 1,
-  "cursorUpdatedAt": "2026-12-21T08:53:32Z",
+  "updatedAt": "2026-12-21T09:57:52.271Z",
+  "sweep": 3,
+  "cursorUpdatedAt": "2026-12-21T09:13:16Z",
   "triaged": {
     "8297": {
       "number": 8297,
@@ -444,7 +444,29 @@
       ],
       "at": "2026-12-21T09:14:00.900Z",
       "ms": 56358
+    },
+    "20744": {
+      "number": 20744,
+      "title": "Prioritize open-source coding agents in the documentation",
+      "url": "https://github.com/ollama/ollama/issues/20744",
+      "author": "jpoehnelt-bot",
+      "labels": [
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "docs",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue doesn't provide enough details to understand what's needed. Could you please add steps to reproduce, version information, or explain what you expect to happen versus what actually happens?",
+      "confidence": 0.3,
+      "reason": "The issue is about a documentation topic and lacks specific details to determine next steps.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T09:47:51.735Z",
+      "ms": 41357
     }
   },
-  "completedSteps": 20
+  "completedSteps": 21
 }
