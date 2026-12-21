@@ -73,6 +73,12 @@ jobs:
           OLLAMA_HOST: http://localhost:11434
         run: |
           set +e
+          # checkout checks out the commit the workflow was dispatched from, not
+          # the branch tip. On the first block that left every later chunk
+          # rebasing against a stale base, so its commits conflicted and its
+          # push was rejected. Start every chunk on the real tip instead.
+          git fetch origin main
+          git reset --hard origin/main
           git config user.name "nightsweep"
           git config user.email "nightsweep@users.noreply.github.com"
           mkdir -p runs state reports proposals replies
