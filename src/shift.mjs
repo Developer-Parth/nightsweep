@@ -8,6 +8,9 @@ const REPO = process.env.NIGHTSWEEP_REPO || "";
 const SHIFT_SECONDS = Number(process.env.SHIFT_SECONDS || 6 * 3600);
 const SWEEP_SECONDS = Number(process.env.SWEEP_SECONDS || 600);
 const MAX_PER_SWEEP = Number(process.env.MAX_PER_SWEEP || 20);
+// How deep to page into the open-issue list. 100 issues per page, so 25 pages
+// is ~2500 open issues: enough supply that a six-hour shift never runs dry.
+const MAX_PAGES = Number(process.env.MAX_PAGES || 25);
 const MODEL = process.env.NIGHTSWEEP_MODEL || "gemini:gemini-2.5-flash";
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const DRY = process.env.NIGHTSWEEP_DRY_RUN === "1";
@@ -68,8 +71,8 @@ async function main() {
   if (!DRY || FETCH_LIVE) {
     try {
       labels = await repoLabels(REPO, { token: TOKEN });
-      index = await listOpenIssues(REPO, { token: TOKEN, maxPages: 3 });
-      log("index loaded", { open_issues: index.length, labels: labels.length });
+      index = await listOpenIssues(REPO, { token: TOKEN, maxPages: MAX_PAGES });
+      log("index loaded", { open_issues: index.length, labels: labels.length, untriaged: index.filter((i) => !state.triaged[i.number]).length });
     } catch (err) {
       log("index failed", { error: String(err.message).slice(0, 120) });
     }
@@ -92,10 +95,24 @@ async function main() {
   while (Date.now() < deadline) {
     state.sweep += 1;
     saveState(state);
+    // Work the queue in memory instead of re-listing with a `since` cursor.
+    // A cursor that moves to the newest updated_at starves the backlog: after
+    // the first sweep it only ever returns issues updated since the last one.
+    // The queue is refreshed only when it runs low, so the log keeps moving
+    // even when the freshest issues are all done.
     let issues = DRY && !FETCH_LIVE ? FIXTURE : [];
     if (!DRY || FETCH_LIVE) {
       try {
-        issues = await listOpenIssues(REPO, { token: TOKEN, since: state.cursorUpdatedAt || undefined, maxPages: 2 });
+        const untriaged = index.filter((i) => !state.triaged[i.number]);
+        if (untriaged.length < 50) {
+          index = await listOpenIssues(REPO, { token: TOKEN, maxPages: MAX_PAGES });
+          log("queue refreshed", {
+            sweep: state.sweep,
+            open_issues: index.length,
+            untriaged: index.filter((i) => !state.triaged[i.number]).length
+          });
+        }
+        issues = index.filter((i) => !state.triaged[i.number]);
       } catch (err) {
         log("sweep fetch failed", { sweep: state.sweep, error: String(err.message).slice(0, 120) });
         issues = [];
