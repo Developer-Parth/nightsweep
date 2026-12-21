@@ -1,0 +1,69 @@
+# Smoke test: a five-minute shift with the local model, to measure real per-issue
+# latency on the runner before committing six hours to it. Commits its log so the
+# measurement can be read without downloading job logs.
+name: Smoke
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: read
+
+env:
+  NIGHTSWEEP_REPO: ollama/ollama
+  NIGHTSWEEP_MODEL: ollama:qwen2.5:3b
+  NIGHTSWEEP_LOG: runs/smoke.log
+  NIGHTSWEEP_STATE: state/smoke.json
+  SHIFT_SECONDS: "300"
+  SWEEP_SECONDS: "60"
+  MAX_PER_SWEEP: "6"
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.18.0"
+      - run: npm install --no-audit --no-fund
+      - name: Cache the model
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama/models
+          key: ollama-qwen2.5-3b
+      - name: Install Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do
+            curl -sf http://localhost:11434/api/tags > /dev/null && break
+            sleep 2
+          done
+          curl -sf http://localhost:11434/api/tags | head -c 200
+      - name: Pull the model
+        run: ollama pull qwen2.5:3b
+      - name: Run a five-minute shift
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OLLAMA_HOST: http://localhost:11434
+        run: |
+          mkdir -p runs state
+          node src/shift.mjs || true
+          echo "----- log -----"
+          cat runs/smoke.log || echo "no log"
+          echo "----- timing -----"
+          grep -c "triaged" runs/smoke.log || true
+          grep -oE "ms=[0-9]+" runs/smoke.log | tr '\n' ' ' || true
+      - name: Commit the smoke log
+        if: always()
+        run: |
+          set +e
+          git config user.name "nightsweep"
+          git config user.email "nightsweep@users.noreply.github.com"
+          mkdir -p runs state
+          git add -A
+          git commit -m "smoke run: $(date -u +%FT%TZ)" || echo "nothing to commit"
+          git push || echo "push skipped"
