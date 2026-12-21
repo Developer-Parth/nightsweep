@@ -145,6 +145,8 @@ jobs:
           node-version: "22.18.0"
       - run: npm install --no-audit --no-fund
       - run: npm run report
+      - name: Fill the writeup with the run's own numbers
+        run: node scripts/fill-writeup.mjs
       - name: Commit the morning report
         run: |
           set +e
