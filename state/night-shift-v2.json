@@ -1,10 +1,10 @@
 {
   "version": 1,
   "repo": "ollama/ollama",
-  "status": "chunk-complete",
+  "status": "running",
   "startedAt": "2026-12-21T18:02:53.645Z",
-  "updatedAt": "2026-12-21T21:16:30.936Z",
-  "sweep": 2,
+  "updatedAt": "2026-12-21T21:32:53.634Z",
+  "sweep": 3,
   "cursorUpdatedAt": "2026-12-21T19:26:44Z",
   "triaged": {
     "162": {
@@ -194,6 +194,27 @@
       "at": "2026-12-21T19:46:48.969Z",
       "ms": 46972
     },
+    "5321": {
+      "number": 5321,
+      "title": "Llama3: Generated outputs inconsistent despite seed and temperature",
+      "url": "https://github.com/ollama/ollama/issues/5321",
+      "author": "d-kleine",
+      "labels": [
+        "bug",
+        "thinking"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue is related to the deterministic output of Llama 3. I'm not sure if this is a bug, so I'm flagging this for review. Please let me know if you have any more information or if you suspect this is related to a different issue.",
+      "confidence": 0.7,
+      "reason": "The issue describes reproducible and deterministic output differences across different environments and platforms, which could be related to a bug.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:30:57.246Z",
+      "ms": 33890
+    },
     "5386": {
       "number": 5386,
       "title": "Add environment variable for \"read only\" mode",
@@ -238,6 +259,28 @@
       ],
       "at": "2026-12-21T18:16:38.642Z",
       "ms": 65928
+    },
+    "8607": {
+      "number": 8607,
+      "title": "Add an ability to inject env variables to modelfile system message.",
+      "url": "https://github.com/ollama/ollama/issues/8607",
+      "author": "BotVasya",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is similar to other feature request issues. Do you have any specific questions or additional details about how you would like to use this feature?",
+      "confidence": 0.7,
+      "reason": "The issue is a feature request and is not a duplicate of another issue.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T21:32:53.634Z",
+      "ms": 19328
     },
     "9774": {
       "number": 9774,
@@ -451,6 +494,49 @@
       ],
       "at": "2026-12-21T19:00:57.629Z",
       "ms": 89298
+    },
+    "12559": {
+      "number": 12559,
+      "title": "Non-deterministic structured output with same seed",
+      "url": "https://github.com/ollama/ollama/issues/12559",
+      "author": "ndido98",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to a non-deterministic output. Could you please provide more details on the steps you took to reproduce the issue?",
+      "confidence": 0.7,
+      "reason": "The issue has some similarity to the provided open issues.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T21:30:23.355Z",
+      "ms": 31306
+    },
+    "12763": {
+      "number": 12763,
+      "title": "Gpt-Oss Template does not handle enum arrays correctly In Tools",
+      "url": "https://github.com/ollama/ollama/issues/12763",
+      "author": "sharan245",
+      "labels": [
+        "bug",
+        "tools"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue and I have a quick fix. Would you like to proceed with this fix or would you like to discuss further? If you do, please let me know and I can take the necessary steps.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly described and no additional information is needed.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:29:52.047Z",
+      "ms": 20991
     },
     "13556": {
       "number": 13556,
@@ -821,6 +907,28 @@
       "at": "2026-12-21T20:26:06.242Z",
       "ms": 51626
     },
+    "16532": {
+      "number": 16532,
+      "title": "gemma4 does not process images on windows",
+      "url": "https://github.com/ollama/ollama/issues/16532",
+      "author": "hp6393",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": 20655,
+      "needs_repro": false,
+      "reply_draft": "This issue seems related to a CUDA crash. Please try again later or ensure your setup is correct.",
+      "confidence": 0.6,
+      "reason": "The issue title and body mention problems with CUDA crashes, which is also mentioned in the similar issue.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T21:28:19.946Z",
+      "ms": 80672
+    },
     "16561": {
       "number": 16561,
       "title": "Bring Back Support for OLLAMA_MAX_VRAM",
@@ -887,6 +995,28 @@
       ],
       "at": "2026-12-21T21:03:47.923Z",
       "ms": 154982
+    },
+    "16826": {
+      "number": 16826,
+      "title": "first download then clean up old version",
+      "url": "https://github.com/ollama/ollama/issues/16826",
+      "author": "nanderer",
+      "labels": [],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be about a download speed problem and a change in the order of operations. Could you clarify if this is still an issue or if you have found a solution or workaround?",
+      "confidence": 0.7,
+      "reason": "The issue is about download speed and order of operations, but the tool analysis indicates no clear steps to reproduce, version, or expected/actual behavior details, suggesting it might not be a bug.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T21:24:46.896Z",
+      "ms": 75007
     },
     "17131": {
       "number": 17131,
@@ -1318,6 +1448,26 @@
       "at": "2026-12-21T21:00:10.310Z",
       "ms": 127823
     },
+    "18762": {
+      "number": 18762,
+      "title": "/v1/chat/completions: reordered tool results are associated by position instead of tool_call_id",
+      "url": "https://github.com/ollama/ollama/issues/18762",
+      "author": "LixinDu",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue appears to match a known bug. We will review it soon. Thanks for your patience.",
+      "confidence": 0.9,
+      "reason": "The issue is clearly a bug related to the `/v1/chat/completions` API endpoint as described in the title and body.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:21:27.619Z",
+      "ms": 27274
+    },
     "18772": {
       "number": 18772,
       "title": "device index is incremented for filtered pseudo-devices",
@@ -1339,6 +1489,29 @@
       ],
       "at": "2026-12-21T20:00:29.072Z",
       "ms": 89055
+    },
+    "18788": {
+      "number": 18788,
+      "title": "ChatGPT Desktop integration: native OpenAI models keep reconnecting when Ollama stops",
+      "url": "https://github.com/ollama/ollama/issues/18788",
+      "author": "BradCL",
+      "labels": [
+        "bug",
+        "api"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": 20121,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue is related to Ollama's integration with OpenAI models. Please provide any additional steps that can help us reproduce the issue.",
+      "confidence": 0.6,
+      "reason": "The issue is related to a similar open issue, so I am triaging this as a duplicate with a lower priority.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T21:29:04.712Z",
+      "ms": 44765
     },
     "18810": {
       "number": 18810,
@@ -1505,6 +1678,27 @@
       "at": "2026-12-21T18:25:23.318Z",
       "ms": 30956
     },
+    "19696": {
+      "number": 19696,
+      "title": "Windows: /api/chat intermittently returns 500 \"chat prompt error\" (wsarecv reset) after ~19 s on long prompts — runner client keep-alive disabled",
+      "url": "https://github.com/ollama/ollama/issues/19696",
+      "author": "elysoto",
+      "labels": [
+        "api",
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be related to a known problem. Could you try with a more recent version of Ollama?",
+      "confidence": 0.8,
+      "reason": "The issue describes a persistent problem with a high-probability known bug in the Ollama API.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:29:31.055Z",
+      "ms": 26342
+    },
     "19767": {
       "number": 19767,
       "title": "Qwen3.8 (qwen35): two agent sessions on the default single slot re-read every prompt from token 0; parallel slots lose part of the prompt cache",
@@ -1654,6 +1848,27 @@
       "at": "2026-12-21T21:11:24.819Z",
       "ms": 87648
     },
+    "19927": {
+      "number": 19927,
+      "title": "DGX Spark: upgrading Ollama 0.34.4 → 0.40.18 makes multiple models unstable and eventually freezes the entire system",
+      "url": "https://github.com/ollama/ollama/issues/19927",
+      "author": "SorceryAdmin",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue and will review it. Could you provide more information about your setup, such as the exact commands you used to upgrade Ollama and the logs from the failed attempt?",
+      "confidence": 0.7,
+      "reason": "The issue describes a system-wide freeze after upgrading Ollama, which is a significant problem and the title indicates the affected environment (NVIDIA DGX Spark). The body provides detailed steps and environment information, making it clear and actionable.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:26:59.272Z",
+      "ms": 39333
+    },
     "19952": {
       "number": 19952,
       "title": "mlxrunner: chat follow-ups on hybrid models re-read up to 8k tokens",
@@ -1675,6 +1890,26 @@
       "at": "2026-12-21T20:48:49.517Z",
       "ms": 38228
     },
+    "19996": {
+      "number": 19996,
+      "title": "`ollama ps` / `/api/ps` under-reports model SIZE and shows \"100% GPU\" for a model that doesn't fit in VRAM (Windows, RTX 5070 Ti)",
+      "url": "https://github.com/ollama/ollama/issues/19996",
+      "author": "Maag78",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue with `ollama ps` reporting incorrect model sizes. I'll check if this is already discussed or reported elsewhere.",
+      "confidence": 0.8,
+      "reason": "The issue describes a specific bug in the CLI tool `ollama ps` that results in incorrect size and GPU usage reporting.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:26:19.937Z",
+      "ms": 21603
+    },
     "19997": {
       "number": 19997,
       "title": "`phi4-mini`: malformed JSON (missing closing `}` and `,`) when rendering multi-turn `tool_calls` history",
@@ -1695,6 +1930,28 @@
       "tools": [],
       "at": "2026-12-21T20:28:23.124Z",
       "ms": 39913
+    },
+    "20071": {
+      "number": 20071,
+      "title": "README: Misplaced entries in Community Integrations",
+      "url": "https://github.com/ollama/ollama/issues/20071",
+      "author": "andreparreirasoares",
+      "labels": [
+        "documentation"
+      ],
+      "severity": "low",
+      "area": "docs",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed there are some misplacements in the README. Could you please check if this aligns with the expected changes?",
+      "confidence": 0.8,
+      "reason": "The issue is about misplacements in the README which fall under the documentation area.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T21:32:34.304Z",
+      "ms": 16433
     },
     "20078": {
       "number": 20078,
@@ -1719,6 +1976,51 @@
       ],
       "at": "2026-12-21T18:28:23.742Z",
       "ms": 110782
+    },
+    "20096": {
+      "number": 20096,
+      "title": "Desktop ModelPicker sends unmatched search queries and local model names to ollama.com before cloudDisabled filtering",
+      "url": "https://github.com/ollama/ollama/issues/20096",
+      "author": "huangpufan",
+      "labels": [
+        "bug",
+        "api"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like your issue is related to the API. Could you please provide more details about the steps you took to reproduce the issue?",
+      "confidence": 0.7,
+      "reason": "The issue is about the API, and the reproduction steps are clear and relevant.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T21:32:17.869Z",
+      "ms": 58711
+    },
+    "20097": {
+      "number": 20097,
+      "title": "CLI /set nohistory still buffers prompts in memory and persists them if history is re-enabled in the same session",
+      "url": "https://github.com/ollama/ollama/issues/20097",
+      "author": "huangpufan",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue has been noted. Please be assured that we will review the suggested fix and ensure it is applied. Thanks for your patience and contribution.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly a bug related to the CLI and lacks any steps to reproduce, so the current labels and area are appropriate.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:31:19.156Z",
+      "ms": 21909
     },
     "20114": {
       "number": 20114,
@@ -1767,6 +2069,47 @@
       "at": "2026-12-21T20:24:06.772Z",
       "ms": 80841
     },
+    "20130": {
+      "number": 20130,
+      "title": "MLX runner stopped by the scheduler never exits; untracked process holds 99–145 GB until macOS kills it (0.40.19)",
+      "url": "https://github.com/ollama/ollama/issues/20130",
+      "author": "musicalengineer",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It sounds like you're experiencing a memory leak issue. Could you confirm that this is happening with the latest version of ollama and also with a minimal example (e.g., just a `/api/chat` request)?",
+      "confidence": 0.7,
+      "reason": "The issue appears to be related to a memory leak in the MLX runner process. The current information is not enough to reproduce or diagnose the issue.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:25:58.333Z",
+      "ms": 32274
+    },
+    "20141": {
+      "number": 20141,
+      "title": "Qwen2.5-Coder 7B warm-up crashes with bundled CUDA 13 but passes with CUDA 12.8 on RTX 3080 Ti Laptop (WSL2, Ollama 0.40.19)",
+      "url": "https://github.com/ollama/ollama/issues/20141",
+      "author": "amjadmajid",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue sounds related to a known CUDA 13 incompatibility. Please try updating the CUDA runtime or using an earlier version of Ollama.",
+      "confidence": 0.7,
+      "reason": "The issue appears to be related to a known CUDA 13 incompatibility. The provided details and environment configuration suggest a similar problem reported before.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:25:26.058Z",
+      "ms": 39161
+    },
     "20153": {
       "number": 20153,
       "title": "Runner heap grows without bound under short text-only /api/chat requests (qwen3.5:2b with mmproj, macOS, 0.40.19)",
@@ -1793,6 +2136,49 @@
       "at": "2026-12-21T21:16:30.932Z",
       "ms": 99338
     },
+    "20161": {
+      "number": 20161,
+      "title": "Ollama Cloud: intermittent prompt cache drops with concurrent sessions",
+      "url": "https://github.com/ollama/ollama/issues/20161",
+      "author": "ECUST-guanglei",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cloud",
+      "duplicate_of": 17223,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue is similar to another one already reported. Please check if it covers your specific problem. If not, you can still report it.",
+      "confidence": 0.8,
+      "reason": "The issue is marked as a duplicate with high confidence, suggesting it is likely the same problem.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T21:23:31.887Z",
+      "ms": 64323
+    },
+    "20164": {
+      "number": 20164,
+      "title": "Add OMega (omega-harness) to `ollama launch`",
+      "url": "https://github.com/ollama/ollama/issues/20164",
+      "author": "code10",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your proposed changes look promising. Could you please check if the latest code builds and runs as expected?",
+      "confidence": 0.8,
+      "reason": "The issue description is clear and contains a proposed solution, no reproduction steps are needed.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:22:27.563Z",
+      "ms": 19217
+    },
     "20166": {
       "number": 20166,
       "title": "inkling-2-mini fails to load on 16 GB GPU: memory fitting ignores DFlash draft model and vision projector (cudaMalloc OOM)",
@@ -1815,6 +2201,48 @@
       ],
       "at": "2026-12-21T20:31:24.519Z",
       "ms": 181394
+    },
+    "20168": {
+      "number": 20168,
+      "title": "Request for Ollama LTR versions",
+      "url": "https://github.com/ollama/ollama/issues/20168",
+      "author": "byte1964",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "feature request",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is a request for a feature. Could you provide more details or context on what you envision for an LTR version of Ollama?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly a feature request and lacks specific details to proceed with further investigation.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T21:22:08.345Z",
+      "ms": 16733
+    },
+    "20169": {
+      "number": 20169,
+      "title": "Qwen 3.5 parser emits an extra tool call when thinking text spans chunks",
+      "url": "https://github.com/ollama/ollama/issues/20169",
+      "author": "ObscuraUmbra",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue has been identified as a known API behavior. It will be handled accordingly. If you experience any further issues, feel free to reach out again.",
+      "confidence": 0.8,
+      "reason": "The issue described is related to a known behavior of the Ollama API parser, specifically how it handles tool call examples in the `thinking` text.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T21:21:51.611Z",
+      "ms": 23991
     },
     "20170": {
       "number": 20170,
@@ -4424,7 +4852,52 @@
       "tools": [],
       "at": "2026-12-21T19:42:25.139Z",
       "ms": 37450
+    },
+    "20767": {
+      "number": 20767,
+      "title": "App: attached .docx files are never read; the model gets \"[Binary file]\"",
+      "url": "https://github.com/ollama/ollama/issues/20767",
+      "author": "arnavsharma93",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems there are similar issues with application security and server restarts. Please provide more details about your issue.",
+      "confidence": 0.8,
+      "reason": "The issue is about an app layer security problem, and there are existing issues with similar titles and labels.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T21:21:00.344Z",
+      "ms": 41249
+    },
+    "20769": {
+      "number": 20769,
+      "title": "mlxrunner/tokenizer: BPE encode spends most of its time hashing strings",
+      "url": "https://github.com/ollama/ollama/issues/20769",
+      "author": "JimmyChen02",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be related to API performance or stability. Could you provide more details on the steps to reproduce the issue?",
+      "confidence": 0.5,
+      "reason": "The issue title and body describe a performance problem that could be categorized as a bug in the API area.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T21:20:19.093Z",
+      "ms": 44881
     }
   },
-  "completedSteps": 195
+  "completedSteps": 217
 }
