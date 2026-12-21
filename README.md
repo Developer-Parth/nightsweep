@@ -29,10 +29,23 @@ It returns one JSON object: `labels`, `severity`, `area`, `duplicate_of`, `needs
 
 ```bash
 npm install
-cp .env.example .env      # set NIGHTSWEEP_REPO, GEMINI_API_KEY
+cp .env.example .env      # set NIGHTSWEEP_REPO
 set -a; . ./.env; set +a
 node src/shift.mjs
 ```
+
+The shift needs a model. The nightly run in this repository serves one on the
+machine itself with Ollama, so nothing is paid and no key is involved:
+
+```bash
+ollama serve &
+ollama pull qwen2.5:3b
+NIGHTSWEEP_MODEL=ollama:qwen2.5:3b node src/shift.mjs
+```
+
+That is a 3B model on four shared CPU cores. It triages roughly 23 seconds per
+issue, and the verdicts are good enough to sort a queue, not to replace a
+maintainer's judgement. This is built for a small model on a cheap box.
 
 No key, no network, just to watch the loop, the checkpointing and the report:
 
@@ -42,10 +55,11 @@ NIGHTSWEEP_DRY_RUN=1 SHIFT_SECONDS=20 SWEEP_SECONDS=5 node src/shift.mjs
 
 ## What a shift does, hour by hour
 
-1. Loads open issues once to build the duplicate index, and the repository's label list.
-2. Sweeps every `SWEEP_SECONDS` (default 10 minutes) for issues updated since the cursor.
-3. Triages up to `MAX_PER_SWEEP` untriaged issues per sweep, checkpointing after each one.
-4. Stops at `SHIFT_SECONDS` (default 6 hours), writes `reports/morning-report.md`, and exits.
+1. Loads the open issue list once (`MAX_PAGES` pages of 100) and the repository's label list.
+2. Keeps that queue in memory and triages every untriaged issue in it, in order, `MAX_PER_SWEEP` per sweep.
+3. Refreshes the list only when fewer than 50 untriaged issues remain, so a long shift never runs dry and never re-walks work it has done.
+4. Logs a sweep line every `SWEEP_SECONDS` (default 10 minutes, 5 in the nightly workflow) even when a sweep finds nothing new, so the log shows the shift was alive the whole time.
+5. Stops at `SHIFT_SECONDS` (default 6 hours), writes `reports/morning-report.md`, and exits.
 
 ## The pull-the-plug test
 
@@ -62,12 +76,24 @@ The log then shows `shift resumed from_step=N`, and the issues finished before t
 | Variable | Default | Meaning |
 |----------|---------|---------|
 | `NIGHTSWEEP_REPO` | required | `owner/name` of the repository to triage |
-| `NIGHTSWEEP_MODEL` | `gemini:gemini-2.5-flash` | Omega model spec |
-| `GEMINI_API_KEY` | | key for the model above |
+| `NIGHTSWEEP_MODEL` | `gemini:gemini-2.5-flash` | Omega model spec; the nightly run uses `ollama:qwen2.5:3b` |
+| `GEMINI_API_KEY` | | key for a hosted model, if you use one |
 | `GITHUB_TOKEN` | optional | raises the GitHub API limit from 60/h to 5000/h; read-only |
 | `SHIFT_SECONDS` | `21600` | shift length |
 | `SWEEP_SECONDS` | `600` | how often the crew wakes |
 | `MAX_PER_SWEEP` | `20` | issues triaged per sweep |
+| `MAX_PAGES` | `25` | pages of 100 open issues loaded into the queue |
+| `CHUNK_SECONDS` | `0` | length of one chunk of a chained shift; `0` means one job |
+
+## The six-hour run
+
+A GitHub-hosted runner stops a job at six hours, and the Night Shift event asks
+for at least six hours of unattended running. `.github/workflows/night-shift-v2.yml`
+runs the shift as four chained 95-minute jobs. Each one resumes from the
+committed state file, which is the same resume path the pull-the-plug test uses,
+so the chunk boundaries are also a live test of crash safety. The job appends a
+heartbeat line to the same log every 15 minutes, and a failed commit or push
+fails the job instead of disappearing.
 
 ## Licence
 
