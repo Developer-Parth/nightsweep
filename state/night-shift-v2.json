@@ -3,10 +3,34 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-21T18:02:53.645Z",
-  "updatedAt": "2026-12-21T18:47:48.475Z",
+  "updatedAt": "2026-12-21T19:02:49.151Z",
   "sweep": 1,
   "cursorUpdatedAt": null,
   "triaged": {
+    "162": {
+      "number": 162,
+      "title": "Don't automatically start on startup / have an option to disable this",
+      "url": "https://github.com/ollama/ollama/issues/162",
+      "author": "gregsadetsky",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": 14375,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be similar to another one that's already been proposed. You can check the PR linked in the original issue for more details.",
+      "confidence": 0.8,
+      "reason": "The issue is a feature request for an app setting, which has a related PR with discussion on GitHub.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals",
+        "repo_labels"
+      ],
+      "at": "2026-12-21T18:55:54.858Z",
+      "ms": 67648
+    },
     "8297": {
       "number": 8297,
       "title": "ollama should use `/usr/local` to store models in Linux",
@@ -52,6 +76,32 @@
       ],
       "at": "2026-12-21T18:17:35.414Z",
       "ms": 20942
+    },
+    "12362": {
+      "number": 12362,
+      "title": "JSON reply schema is ignored by Cloud model",
+      "url": "https://github.com/ollama/ollama/issues/12362",
+      "author": "scriptdealer",
+      "labels": [
+        "bug",
+        "cloud"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're having an issue with the Cloud model not following the reply schema as expected. Could you please provide more details or steps to reproduce this issue?",
+      "confidence": 0.8,
+      "reason": "The issue seems to be about the Cloud model not following the reply schema, which matches the problem described in the issue.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "repro_signals",
+        "similar_issues",
+        "repo_labels"
+      ],
+      "at": "2026-12-21T19:00:57.629Z",
+      "ms": 89298
     },
     "13890": {
       "number": 13890,
@@ -244,6 +294,48 @@
       "at": "2026-12-21T18:25:23.318Z",
       "ms": 30956
     },
+    "19767": {
+      "number": 19767,
+      "title": "Qwen3.8 (qwen35): two agent sessions on the default single slot re-read every prompt from token 0; parallel slots lose part of the prompt cache",
+      "url": "https://github.com/ollama/ollama/issues/19767",
+      "author": "adishik",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is a bug related to slot prompt similarity. Could you provide more details or repro steps?",
+      "confidence": 0.7,
+      "reason": "The issue description provides context and steps to reproduce, along with the relevant architecture details.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T18:56:30.796Z",
+      "ms": 35937
+    },
+    "19857": {
+      "number": 19857,
+      "title": "MLX runner: support KV-cache quantization (OLLAMA_KV_CACHE_TYPE is ignored); qwen3.8:27b-mlx OOMs at 16K on 24 GB Macs",
+      "url": "https://github.com/ollama/ollama/issues/19857",
+      "author": "bush",
+      "labels": [
+        "bug",
+        "top"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue is related to memory management. I'll add relevant labels and keep an eye on this issue. If you find more details or steps that can help reproduce the issue, please let me know!",
+      "confidence": 0.9,
+      "reason": "The issue appears to be related to memory usage and quantization in the MLX runner for a specific model.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:02:49.151Z",
+      "ms": 57145
+    },
     "19886": {
       "number": 19886,
       "title": "MLX runner: saved history grows past physical RAM once macOS starts swapping (0.40.17, 64 GB Mac: 23 GB to 70 GB in 13 minutes)",
@@ -354,6 +446,28 @@
       "tools": [],
       "at": "2026-12-21T18:35:13.277Z",
       "ms": 29720
+    },
+    "20469": {
+      "number": 20469,
+      "title": "Ollama unable to load model, it keep Loading ...",
+      "url": "https://github.com/ollama/ollama/issues/20469",
+      "author": "calvinwonghk",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": 16685,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue is similar to another one. Please check if the steps to reproduce match the other issue.",
+      "confidence": 0.8,
+      "reason": "The issue's body contains relevant log output and OS/GPU/CPU details, along with a clear problem description.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T18:58:38.111Z",
+      "ms": 46658
     },
     "20528": {
       "number": 20528,
@@ -470,6 +584,89 @@
       "at": "2026-12-21T18:38:48.468Z",
       "ms": 50617
     },
+    "20580": {
+      "number": 20580,
+      "title": "gemma4 renderer drops tool-schema `pattern` (all levels) and `enum`/`description` on properties inside array<object> items",
+      "url": "https://github.com/ollama/ollama/issues/20580",
+      "author": "sarge18",
+      "labels": [
+        "bug",
+        "thinking"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is related to how JSON schemas are applied in the `gemma4` renderer. Could you provide more details about the constraints you're trying to enforce, and how you expect them to be applied?",
+      "confidence": 0.8,
+      "reason": "The issue describes a specific problem with the gemma4 renderer and includes reproduction steps and expected behavior.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:01:52.005Z",
+      "ms": 54375
+    },
+    "20582": {
+      "number": 20582,
+      "title": "inkling-2-mini fails to start with CUDA out-of-memory error during KV cache allocation (8GB VRAM + 32GB RAM)",
+      "url": "https://github.com/ollama/ollama/issues/20582",
+      "author": "VictorRabotko",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue description is quite clear, but additional logs or a more detailed environment setup could help in understanding and resolving the issue. Please provide if possible.",
+      "confidence": 0.7,
+      "reason": "The issue is clearly described with relevant logs and environment details, warranting a medium severity label.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T18:57:06.495Z",
+      "ms": 35699
+    },
+    "20594": {
+      "number": 20594,
+      "title": "MLX: panic \"speculation: cache restore to N failed\" when prefilling large prompts (qwen4_moe)",
+      "url": "https://github.com/ollama/ollama/issues/20594",
+      "author": "alex-craddock",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue, it sounds like it's related to prompt prefilling. Could you try providing more context or details about how you encountered this issue?",
+      "confidence": 0.9,
+      "reason": "The issue description provides clear details and steps that would allow triage and potential investigation.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T18:54:47.209Z",
+      "ms": 32753
+    },
+    "20598": {
+      "number": 20598,
+      "title": "openai: reasoning_effort \"xhigh\" still rewritten to \"max\" (HTTP 500) on Qwen4 GGUFs when Go metadata read fails (v0.40.22)",
+      "url": "https://github.com/ollama/ollama/issues/20598",
+      "author": "FlueschPluesch",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed you're having trouble with a high reasoning effort setting. Could you try running a minimal reproduction script? If you can't, we might need to add some more details about your environment and setup.",
+      "confidence": 0.7,
+      "reason": "The issue appears to be related to a known edge case and requires further investigation with additional context.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T18:59:28.330Z",
+      "ms": 50218
+    },
     "20600": {
       "number": 20600,
       "title": "Model request: Add Clef 2 to Ollama Cloud",
@@ -492,6 +689,49 @@
       "at": "2026-12-21T18:39:14.326Z",
       "ms": 25857
     },
+    "20608": {
+      "number": 20608,
+      "title": "qwen3-coder: tool call written after text, without `<tool_call>`, is returned as content",
+      "url": "https://github.com/ollama/ollama/issues/20608",
+      "author": "bingxiao1",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to the way the model handles tool calls. Could you please provide more context or examples to help with the investigation?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about a bug in the CLI interaction with the model.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T18:57:51.452Z",
+      "ms": 44956
+    },
+    "20617": {
+      "number": 20617,
+      "title": "Support more types for d1-2B and d1-Omni-2B",
+      "url": "https://github.com/ollama/ollama/issues/20617",
+      "author": "oza6ut0ne",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems similar to another request for new tensor types. Have you checked if this is already addressed in the existing feature request or other issues?",
+      "confidence": 0.7,
+      "reason": "The issue is a feature request for adding more tensor types, which is already covered by other related issues.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T18:54:14.455Z",
+      "ms": 25354
+    },
     "20619": {
       "number": 20619,
       "title": "0.40.23: qwen3:32b fails to load on GTX 1060 (Pascal, sm_61) with \"CUDA error: too many resources requested for launch\"; 0.40.22 works",
@@ -513,6 +753,30 @@
       ],
       "at": "2026-12-21T18:21:15.768Z",
       "ms": 65607
+    },
+    "20624": {
+      "number": 20624,
+      "title": "CPU: Generic Haswell backend uses slow PDEP for IQ1 on AMD Zen 2",
+      "url": "https://github.com/ollama/ollama/issues/20624",
+      "author": "AshokMalhotra23",
+      "labels": [
+        "bug",
+        "amd",
+        "cli"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to AMD Zen 2 and CPU performance. Please provide detailed steps to reproduce the issue.",
+      "confidence": 0.8,
+      "reason": "The issue involves a specific CPU architecture and performance problem, which matches the labels and the provided information.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T18:53:49.100Z",
+      "ms": 360624
     },
     "20628": {
       "number": 20628,
@@ -1035,5 +1299,5 @@
       "ms": 91619
     }
   },
-  "completedSteps": 45
+  "completedSteps": 57
 }
