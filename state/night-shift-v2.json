@@ -1,10 +1,10 @@
 {
   "version": 1,
   "repo": "ollama/ollama",
-  "status": "chunk-complete",
+  "status": "running",
   "startedAt": "2026-12-21T18:02:53.645Z",
-  "updatedAt": "2026-12-21T19:38:46.723Z",
-  "sweep": 1,
+  "updatedAt": "2026-12-21T19:54:46.920Z",
+  "sweep": 2,
   "cursorUpdatedAt": "2026-12-21T17:30:16Z",
   "triaged": {
     "162": {
@@ -54,6 +54,51 @@
       ],
       "at": "2026-12-21T19:13:38.917Z",
       "ms": 52660
+    },
+    "5245": {
+      "number": 5245,
+      "title": "Allow importing multi-file GGUF models",
+      "url": "https://github.com/ollama/ollama/issues/5245",
+      "author": "jmorganca",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": 16189,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems similar to another issue that already has steps to reproduce. Could you provide more details about the steps that cause the problem?",
+      "confidence": 0.8,
+      "reason": "The issue body does not contain steps to reproduce or expected/actual behavior, and is related to another open issue.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T19:46:48.969Z",
+      "ms": 46972
+    },
+    "5386": {
+      "number": 5386,
+      "title": "Add environment variable for \"read only\" mode",
+      "url": "https://github.com/ollama/ollama/issues/5386",
+      "author": "steren",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "tools",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue has been categorized as a feature request. If you believe this is a bug, please provide more details about the steps to reproduce the issue.",
+      "confidence": 0.8,
+      "reason": "The issue describes a feature request for an environment variable to restrict API access, which is a common area for feature requests.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T19:45:42.106Z",
+      "ms": 20966
     },
     "8297": {
       "number": 8297,
@@ -540,6 +585,26 @@
       "at": "2026-12-21T19:24:09.938Z",
       "ms": 48152
     },
+    "17638": {
+      "number": 17638,
+      "title": "gpt-oss: HTTP 500 \"error parsing tool call\" — ollama rejects a tool call its own model generated",
+      "url": "https://github.com/ollama/ollama/issues/17638",
+      "author": "fabianclain",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue sounds like it might be related to an unexpected format for a model's output. Could you please provide more details about the tool description that leads to the error?",
+      "confidence": 0.8,
+      "reason": "The issue appears to be related to a specific model output format that causes an error in the API, which is a common API issue and fits the 'bug' label.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:44:40.487Z",
+      "ms": 52358
+    },
     "18085": {
       "number": 18085,
       "title": "\"Vulkan + R7 M440, full offload → gibberish\"",
@@ -841,6 +906,28 @@
       "at": "2026-12-21T18:28:23.742Z",
       "ms": 110782
     },
+    "20170": {
+      "number": 20170,
+      "title": "Unable to pull MLX models from huggingface",
+      "url": "https://github.com/ollama/ollama/issues/20170",
+      "author": "iloving",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like your issue is similar to another one that has been reported. Would you like to review that issue for more details or assistance? If not, I will close this one as a duplicate.",
+      "confidence": 0.7,
+      "reason": "The title and body of the issue suggest it's related to an issue with pulling mlx models from huggingface, which is a known bug.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T19:41:47.688Z",
+      "ms": 65649
+    },
     "20177": {
       "number": 20177,
       "title": "mlxrunner: load check counts host-backed Qwen 4 PLE tables, so qwen4:35b-a3b-nvfp4 is refused on 32 GB Macs",
@@ -863,6 +950,53 @@
       "tools": [],
       "at": "2026-12-21T19:23:21.785Z",
       "ms": 30584
+    },
+    "20204": {
+      "number": 20204,
+      "title": "Feature request: surface generation throughput (tokens/sec) in the desktop app chat UI",
+      "url": "https://github.com/ollama/ollama/issues/20204",
+      "author": "saroshwadia",
+      "labels": [
+        "feature request",
+        "app"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems like your request is related to improving the desktop app chat UI. I'm not sure if this issue has been reported before, but I couldn't find any duplicates based on the title and body. I'll keep the issue open for now.",
+      "confidence": 0.7,
+      "reason": "The issue doesn't contain steps to reproduce, version information, or expected/actual behavior. It's related to feature requests for the app area.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T19:43:48.128Z",
+      "ms": 82988
+    },
+    "20208": {
+      "number": 20208,
+      "title": "Add an authentication warning to the FAQ’s proxy and tunnel examples",
+      "url": "https://github.com/ollama/ollama/issues/20208",
+      "author": "NickWick13",
+      "labels": [
+        "documentation"
+      ],
+      "severity": "low",
+      "area": "docs",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be about adding a warning in the FAQ. Could you clarify if this is still a relevant request?",
+      "confidence": 0.7,
+      "reason": "The body does not contain steps to reproduce or a clear expected vs. actual behavior. It is about adding a warning in the FAQ, which is a documentation task.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T19:45:21.138Z",
+      "ms": 40650
     },
     "20212": {
       "number": 20212,
@@ -952,6 +1086,27 @@
       "at": "2026-12-21T19:37:21.847Z",
       "ms": 45052
     },
+    "20431": {
+      "number": 20431,
+      "title": "no me puedo instalar ollama de forma local",
+      "url": "https://github.com/ollama/ollama/issues/20431",
+      "author": "angelads349-pixel",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "install",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue seems related to downloading models. Could you try the steps I mentioned and share more details in the comments?",
+      "confidence": 0.9,
+      "reason": "The issue appears to be related to the Ollama version and environment configuration, not a general installation bug.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:46:01.996Z",
+      "ms": 19888
+    },
     "20435": {
       "number": 20435,
       "title": "Does Ollama support an enforceable combined physical memory budget on AMD APUs?",
@@ -972,6 +1127,220 @@
       "tools": [],
       "at": "2026-12-21T18:35:13.277Z",
       "ms": 29720
+    },
+    "20444": {
+      "number": 20444,
+      "title": "[Bug] [InferHunt] OLMo3 silently corrupts multibyte UTF-8 in tool-call arguments",
+      "url": "https://github.com/ollama/ollama/issues/20444",
+      "author": "Adeshen",
+      "labels": [
+        "bug",
+        "thinking"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like there might be a problem with how UTF-8 strings are being handled in the tool call arguments. Could you provide more details about the exact issue you're encountering?",
+      "confidence": 0.7,
+      "reason": "The issue describes a bug related to handling of multibyte UTF-8 characters in tool arguments.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:54:46.920Z",
+      "ms": 49047
+    },
+    "20445": {
+      "number": 20445,
+      "title": "[Bug] [InferHunt] Qwen3-VL thinking parser returns answers in the thinking field when think=false",
+      "url": "https://github.com/ollama/ollama/issues/20445",
+      "author": "Adeshen",
+      "labels": [
+        "bug",
+        "cli",
+        "thinking",
+        "needs more info"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be related to a potential bug in the Qwen3-VL parser. I'll need more details to proceed, such as steps to reproduce or a minimal reproduction case. Please provide these and I'll take a look.",
+      "confidence": 0.7,
+      "reason": "The issue describes a bug in the parser and provides a reproduction context with code examples.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:53:57.871Z",
+      "ms": 57107
+    },
+    "20447": {
+      "number": 20447,
+      "title": "[Bug] [InferHunt] FunctionGemma parser panics on multiline string arguments containing a closing brace before a newline",
+      "url": "https://github.com/ollama/ollama/issues/20447",
+      "author": "Adeshen",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "It seems your issue might be related to a parser bug. Please provide more details on how to reproduce the problem so we can investigate further.",
+      "confidence": 0.7,
+      "reason": "The issue appears to be about a parser function panicking on specific input, but detailed reproduction steps are missing.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:53:00.762Z",
+      "ms": 45886
+    },
+    "20448": {
+      "number": 20448,
+      "title": "[Bug] [InferHunt] DeepSeek3 parser misclassifies final answers as thinking after tool results",
+      "url": "https://github.com/ollama/ollama/issues/20448",
+      "author": "Adeshen",
+      "labels": [
+        "bug",
+        "cli",
+        "thinking"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is a bug with the CLI renderer. Please provide more details so we can investigate further.",
+      "confidence": 0.8,
+      "reason": "The issue describes a bug in the CLI renderer causing incorrect thinking detection.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:52:14.874Z",
+      "ms": 44977
+    },
+    "20449": {
+      "number": 20449,
+      "title": "[Bug] [InferHunt] OLMo3 tool parser panics on quoted dictionary keys beginning with a colon",
+      "url": "https://github.com/ollama/ollama/issues/20449",
+      "author": "Adeshen",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to the parser for the OLMo3 tool. Please provide more details about the input data that caused the panic, and if possible, a minimal example to reproduce the issue.",
+      "confidence": 0.8,
+      "reason": "The issue appears to be related to parsing quoted dictionary keys with colons, which is a potential bug.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:51:29.896Z",
+      "ms": 52625
+    },
+    "20451": {
+      "number": 20451,
+      "title": "[Bug] [InferHunt] Glimmer drops namespaced tool calls at implicit assistant message boundaries",
+      "url": "https://github.com/ollama/ollama/issues/20451",
+      "author": "Adeshen",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Thank you for reporting this issue. It seems related to a known problem. I've noted it for our triage team.",
+      "confidence": 0.8,
+      "reason": "The issue describes a clear bug with a reproduction steps and minimal differential diff provided.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:50:37.270Z",
+      "ms": 36527
+    },
+    "20452": {
+      "number": 20452,
+      "title": "[Bug] [InferHunt] DeepSeek V4.1 parser loses precision in large integer tool arguments",
+      "url": "https://github.com/ollama/ollama/issues/20452",
+      "author": "Adeshen",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue appears to be related to a precision loss in handling integer arguments. Could you please provide more information on the exact integer value that is losing precision, or a minimal example that demonstrates the issue?",
+      "confidence": 0.8,
+      "reason": "The issue describes a precision loss in handling integers, which is a known API-related problem.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:50:00.741Z",
+      "ms": 56498
+    },
+    "20454": {
+      "number": 20454,
+      "title": "[Bug] [InferHunt] FunctionGemma parser can corrupt the next tool name when prose and multiple calls share a chunk",
+      "url": "https://github.com/ollama/ollama/issues/20454",
+      "author": "Adeshen",
+      "labels": [
+        "bug",
+        "cli",
+        "api"
+      ],
+      "severity": "high",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "This issue seems to be related to the parser for a specific model. Please provide more details if you suspect this might affect other repositories or versions.",
+      "confidence": 0.8,
+      "reason": "The issue describes a bug in the parser functionGemma that corrupts tool names, which is a clear API-related problem.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:49:04.242Z",
+      "ms": 46321
+    },
+    "20456": {
+      "number": 20456,
+      "title": "[Bug] [InferHunt] Cohere parser misclassifies answers as thinking after an empty assistant prefill",
+      "url": "https://github.com/ollama/ollama/issues/20456",
+      "author": "Adeshen",
+      "labels": [
+        "bug",
+        "cli",
+        "wsl"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be about a parsing bug in the CLI renderer. I'll add the 'bug' label to help other maintainers see it quickly. Let me know if you need any further assistance.",
+      "confidence": 0.8,
+      "reason": "The issue describes a clear bug in the parser logic and provides a minimal reproduction scenario.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:48:17.919Z",
+      "ms": 47800
+    },
+    "20462": {
+      "number": 20462,
+      "title": "[Bug] [InferHunt] `template.collate()` drops `ToolCalls` from subsequent consecutive assistant messages",
+      "url": "https://github.com/ollama/ollama/issues/20462",
+      "author": "Adeshen",
+      "labels": [
+        "bug",
+        "api",
+        "cli"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to the API handling. Could you verify if the problem persists in the latest version?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about API behavior and has reproducible steps provided.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:47:30.117Z",
+      "ms": 41146
     },
     "20468": {
       "number": 20468,
@@ -2304,7 +2673,27 @@
       "tools": [],
       "at": "2026-12-21T18:04:47.461Z",
       "ms": 91619
+    },
+    "20764": {
+      "number": 20764,
+      "title": "App: editing a message replaces attachments that share a file name",
+      "url": "https://github.com/ollama/ollama/issues/20764",
+      "author": "arnavsharma93",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to involve file name collisions in the desktop app. I’ll leave the labels as is for now, but please feel free to add any relevant labels you think are missing.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about file name collisions and the code suggests a bug.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T19:42:25.139Z",
+      "ms": 37450
     }
   },
-  "completedSteps": 98
+  "completedSteps": 116
 }
