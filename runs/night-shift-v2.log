@@ -156,3 +156,17 @@
 2026-12-22T01:38:50+05:30 triaged sweep=2 step=130 number=20187 severity=low labels=performance,build,api dup=null needs_repro=false conf=0.8 tools=none ms=77599
 2026-12-22T01:39:51+05:30 triaged sweep=2 step=131 number=20114 severity=medium labels=bug,cli,gpu,memory dup=null needs_repro=false conf=0.7 tools=none ms=60644
 2026-12-22T01:40:21+05:30 chunk heartbeat cycle=2 pid=2930
+2026-12-22T01:41:03+05:30 triaged sweep=2 step=132 number=20227 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=72389
+2026-12-22T01:41:27+05:30 triaged sweep=2 step=133 number=20322 severity=low labels=api,bug,cli,needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=23530
+2026-12-22T01:41:57+05:30 triaged sweep=2 step=134 number=15880 severity=medium labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=30172
+2026-12-22T01:48:27+05:30 triaged sweep=2 step=135 number=20348 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=similar_issues ms=389456
+2026-12-22T01:49:38+05:30 triaged sweep=2 step=136 number=20334 severity=low labels=bug,cli dup=null needs_repro=false conf=0.7 tools=none ms=71057
+2026-12-22T01:50:44+05:30 dropped unknown labels number=20266 labels=needs-repro
+2026-12-22T01:50:44+05:30 triaged sweep=2 step=137 number=20266 severity=low labels=bug dup=null needs_repro=true conf=0.8 tools=none ms=65931
+2026-12-22T01:51:20+05:30 triaged sweep=2 step=138 number=19836 severity=low labels=bug,app,macos dup=null needs_repro=false conf=0.7 tools=similar_issues ms=36117
+2026-12-22T01:51:38+05:30 triaged sweep=2 step=139 number=20295 severity=low labels=feature_request dup=null needs_repro=false conf=0.9 tools=repo_labels ms=18279
+2026-12-22T01:52:45+05:30 triaged sweep=2 step=140 number=20288 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=67500
+2026-12-22T01:54:06+05:30 triaged sweep=2 step=141 number=20121 severity=medium labels=bug,api dup=18788 needs_repro=false conf=0.7 tools=similar_issues,repro_signals ms=80843
+2026-12-22T01:54:51+05:30 triaged sweep=2 step=142 number=2169 severity=low labels=feature_request,intel dup=null needs_repro=false conf=0.7 tools=similar_issues,repro_signals ms=44988
+2026-12-22T01:55:14+05:30 triaged sweep=2 step=143 number=16060 severity=medium labels=bug,ollama.com,cloud dup=null needs_repro=false conf=0.8 tools=none ms=22854
+2026-12-22T01:55:23+05:30 chunk heartbeat cycle=3 pid=2930

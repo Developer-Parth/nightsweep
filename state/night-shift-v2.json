@@ -3,7 +3,7 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-21T18:02:53.645Z",
-  "updatedAt": "2026-12-21T20:09:51.495Z",
+  "updatedAt": "2026-12-21T20:25:14.615Z",
   "sweep": 2,
   "cursorUpdatedAt": "2026-12-21T17:30:16Z",
   "triaged": {
@@ -30,6 +30,30 @@
       ],
       "at": "2026-12-21T18:55:54.858Z",
       "ms": 67648
+    },
+    "2169": {
+      "number": 2169,
+      "title": "Inference with OpenVINO on Intel",
+      "url": "https://github.com/ollama/ollama/issues/2169",
+      "author": "ddpasa",
+      "labels": [
+        "feature request",
+        "intel"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue is related to OpenVINO support. However, it seems similar issues have been discussed. Please check if you can reproduce the issue or provide more details.",
+      "confidence": 0.7,
+      "reason": "The issue body does not contain clear steps to reproduce, version information, or expected vs actual details, but it is related to a feature request for OpenVINO support.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T20:24:51.761Z",
+      "ms": 44987
     },
     "2819": {
       "number": 2819,
@@ -430,6 +454,48 @@
       ],
       "at": "2026-12-21T19:10:25.984Z",
       "ms": 61355
+    },
+    "15880": {
+      "number": 15880,
+      "title": "qwen3.6:35b-a3b-nvfp4 1b50c6fdc2d4 gets stuck in thinking loop",
+      "url": "https://github.com/ollama/ollama/issues/15880",
+      "author": "xmddmx",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're having trouble with the qwen3.6:35b-a3b-nvfp4 model. It seems to get stuck in a thinking loop. Could you try running a different prompt or provide more details about the issue?",
+      "confidence": 0.8,
+      "reason": "The issue appears to be specific to the qwen3.6:35b-a3b-nvfp4 model and is related to its behavior in a particular puzzle game prompt.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:11:57.588Z",
+      "ms": 30171
+    },
+    "16060": {
+      "number": 16060,
+      "title": "Phone number verification does not accept non‑US numbers (Germany) – cannot register for paid plan",
+      "url": "https://github.com/ollama/ollama/issues/16060",
+      "author": "jw45665",
+      "labels": [
+        "bug",
+        "ollama.com",
+        "cloud"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is related to the issue with international phone number validation. Could you please provide more details about the expected behavior and how the current implementation differs from this expectation?",
+      "confidence": 0.8,
+      "reason": "The issue clearly describes problems with international phone number validation and specifies the expected and actual behavior.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:25:14.615Z",
+      "ms": 22853
     },
     "16281": {
       "number": 16281,
@@ -865,6 +931,30 @@
       "at": "2026-12-21T18:56:30.796Z",
       "ms": 35937
     },
+    "19836": {
+      "number": 19836,
+      "title": "Claude Code button still says “Connect” after restart, and Settings has no Claude model selector.",
+      "url": "https://github.com/ollama/ollama/issues/19836",
+      "author": "Virtualnico1979",
+      "labels": [
+        "bug",
+        "app",
+        "macos"
+      ],
+      "severity": "low",
+      "area": "app",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is related to macOS and the app, but I need more information to proceed. Could you please provide details on the steps you took leading to this issue?",
+      "confidence": 0.7,
+      "reason": "The issue is similar to other open issues in the repository, but not clearly a duplicate.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T20:21:20.151Z",
+      "ms": 36116
+    },
     "19840": {
       "number": 19840,
       "title": "Windows auto-update: taskkill.exe/cmd.exe fail with 0xc0000142 and app is not relaunched (Restart Manager leaves installer attached to a dead console)",
@@ -994,6 +1084,30 @@
       "tools": [],
       "at": "2026-12-21T20:09:51.495Z",
       "ms": 60643
+    },
+    "20121": {
+      "number": 20121,
+      "title": "`ollama launch chatgpt` leaves openai_base_url in ~/.codex/config.toml permanently; Codex app hangs on \"Reconnecting… waiting for network\" whenever Ollama is not running",
+      "url": "https://github.com/ollama/ollama/issues/20121",
+      "author": "soumen02",
+      "labels": [
+        "bug",
+        "api"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": 18788,
+      "needs_repro": false,
+      "reply_draft": "I've found a similar issue that may be related. Please provide more details if you can reproduce the problem.",
+      "confidence": 0.7,
+      "reason": "The issue has a similar title and body, and is already reported as issue #18788",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-21T20:24:06.772Z",
+      "ms": 80841
     },
     "20170": {
       "number": 20170,
@@ -1179,6 +1293,66 @@
       "at": "2026-12-21T18:36:47.275Z",
       "ms": 93997
     },
+    "20227": {
+      "number": 20227,
+      "title": "With OLLAMA_NUM_PARALLEL>1, a conversation moves between slots, and hybrid/SWA models re-process the whole prompt each time",
+      "url": "https://github.com/ollama/ollama/issues/20227",
+      "author": "sjwoodr",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "This issue seems to be about how conversations handle multiple slots. I suggest looking at related issues or checking if your setup matches known workarounds. Let me know if you need more information.",
+      "confidence": 0.7,
+      "reason": "The issue describes a specific problem with how conversations are handled when using multiple slots, along with a proposed fix.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:11:03.885Z",
+      "ms": 72388
+    },
+    "20266": {
+      "number": 20266,
+      "title": "ministral-3:3b tool parser returns HTTP 500 (\"invalid character '\\t' in string literal\") on tab-indented code edits",
+      "url": "https://github.com/ollama/ollama/issues/20266",
+      "author": "varun-krishnamurthy",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "It seems your issue might be related to how tab-indented code is handled. Please check if your code includes any JSON string literals that use tabs. If so, ensure they are correctly escaped or sanitized. Otherwise, can you provide more context or a minimal reproduction step?",
+      "confidence": 0.8,
+      "reason": "The issue describes a HTTP 500 error due to tab characters in JSON string literals, which indicates a code execution issue related to the CLI tool.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:20:44.033Z",
+      "ms": 65930
+    },
+    "20288": {
+      "number": 20288,
+      "title": "Successive Ollama Launch Hermes runs hang trying to restart gateway which stays in foreground",
+      "url": "https://github.com/ollama/ollama/issues/20288",
+      "author": "HariSekhon",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like you are experiencing an issue with the gateway restart. Please provide any relevant log output or details about the steps you are taking to reproduce the issue.",
+      "confidence": 0.7,
+      "reason": "The issue description does not contain clear steps to reproduce or expected vs actual behavior.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:22:45.929Z",
+      "ms": 67498
+    },
     "20292": {
       "number": 20292,
       "title": "Windows + ROCm (gfx1151): GPU hang / TDR and BSOD with speculative decoding (draft/MTP) and num_ctx >= 128k; runner dies with 0xc0000409",
@@ -1202,6 +1376,28 @@
       "at": "2026-12-21T20:07:33.251Z",
       "ms": 67194
     },
+    "20295": {
+      "number": 20295,
+      "title": "Qwen 4 : 512.0 MiB overhead on 36 gb Mac",
+      "url": "https://github.com/ollama/ollama/issues/20295",
+      "author": "idark7",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be about a server error rather than a bug. Please ensure you're using the correct API call and try again.",
+      "confidence": 0.9,
+      "reason": "The issue is about a server error and not a clear bug or feature request.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-21T20:21:38.430Z",
+      "ms": 18278
+    },
     "20319": {
       "number": 20319,
       "title": "Qwen tool call parsing fails on NUL (U+0000) in arguments — entire response rejected",
@@ -1221,6 +1417,72 @@
       "tools": [],
       "at": "2026-12-21T19:18:33.317Z",
       "ms": 31355
+    },
+    "20322": {
+      "number": 20322,
+      "title": "app/tools & auth: add behavioral unit tests for web fetch, web search, and auth paths",
+      "url": "https://github.com/ollama/ollama/issues/20322",
+      "author": "ABiswasDev",
+      "labels": [
+        "api",
+        "bug",
+        "cli",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're working on adding unit tests for your code. I'll review the details and let you know if you need to provide more information.",
+      "confidence": 0.8,
+      "reason": "The issue is clear and actionable with the provided details.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:11:27.415Z",
+      "ms": 23529
+    },
+    "20334": {
+      "number": 20334,
+      "title": "Scheduler over-predicts a second model and evicts a fitting resident model on Strix Halo (gfx1151), even though `system_limited=false`",
+      "url": "https://github.com/ollama/ollama/issues/20334",
+      "author": "cdimic",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue sounds related to model loading and prediction. It seems to be a specific configuration issue with your environment. Can you provide more details on your setup and any recent changes you've made?",
+      "confidence": 0.7,
+      "reason": "The issue describes a specific problem with model prediction and eviction, which is related to the API and CLI of Ollama.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T20:19:38.102Z",
+      "ms": 71056
+    },
+    "20348": {
+      "number": 20348,
+      "title": "Document DRAFT Modelfile instruction and allow model references (e.g. hf.co/...)",
+      "url": "https://github.com/ollama/ollama/issues/20348",
+      "author": "emi-dm",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is about documenting and allowing model references. I will review and handle this as a feature request.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about documentation and model reference support, fitting the feature request label and area.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-21T20:18:27.044Z",
+      "ms": 389455
     },
     "20349": {
       "number": 20349,
@@ -3016,5 +3278,5 @@
       "ms": 37450
     }
   },
-  "completedSteps": 131
+  "completedSteps": 143
 }
