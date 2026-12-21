@@ -1,0 +1,21 @@
+2026-12-21T23:32:53+05:30 shift started repo=ollama/ollama model=ollama:qwen2.5:3b shift_hours=6.08 sweep_minutes=5.00
+2026-12-21T23:33:15+05:30 index loaded open_issues=2500 labels=51 untriaged=2500
+2026-12-21T23:33:15+05:30 sweep start sweep=1 candidates=2500
+2026-12-21T23:34:47+05:30 dropped unknown labels number=20761 labels=needs-repro
+2026-12-21T23:34:47+05:30 triaged sweep=1 step=1 number=20761 severity=medium labels=bug dup=null needs_repro=true conf=0.7 tools=none ms=91619
+2026-12-21T23:36:19+05:30 triaged sweep=1 step=2 number=20755 severity=medium labels=bug dup=20655 needs_repro=false conf=0.6 tools=similar_issues ms=92336
+2026-12-21T23:37:15+05:30 triaged sweep=1 step=3 number=20753 severity=low labels=bug dup=null needs_repro=false conf=0.5 tools=similar_issues,repro_signals ms=55283
+2026-12-21T23:38:56+05:30 triaged sweep=1 step=4 number=19891 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=101447
+2026-12-21T23:39:56+05:30 triaged sweep=1 step=5 number=20751 severity=medium labels=bug,amd dup=null needs_repro=false conf=0.7 tools=none ms=59530
+2026-12-21T23:40:10+05:30 triaged sweep=1 step=6 number=20744 severity=low labels=needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=14357
+2026-12-21T23:40:46+05:30 triaged sweep=1 step=7 number=20743 severity=low labels=bug,harmony,needs_more_info dup=null needs_repro=false conf=0.8 tools=repo_labels ms=35819
+2026-12-21T23:41:47+05:30 triaged sweep=1 step=8 number=20740 severity=medium labels=bug dup=20209 needs_repro=false conf=0.6 tools=similar_issues ms=61212
+2026-12-21T23:42:51+05:30 triaged sweep=1 step=9 number=20738 severity=low labels=api,bug dup=null needs_repro=false conf=0.8 tools=none ms=63639
+2026-12-21T23:44:36+05:30 triaged sweep=1 step=10 number=20655 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=105063
+2026-12-21T23:45:12+05:30 triaged sweep=1 step=11 number=20721 severity=medium labels=needs-triage dup=null needs_repro=true conf=0 tools=none ms=36383
+2026-12-21T23:45:12+05:30 verdict unparsed number=20721
+2026-12-21T23:45:32+05:30 triaged sweep=1 step=12 number=20719 severity=low labels=bug,top dup=null needs_repro=false conf=0.9 tools=none ms=20183
+2026-12-21T23:46:38+05:30 triaged sweep=1 step=13 number=8297 severity=low labels=bug dup=6843 needs_repro=false conf=0.7 tools=similar_issues,repro_signals ms=65928
+2026-12-21T23:47:14+05:30 triaged sweep=1 step=14 number=19439 severity=medium labels=bug,windows dup=null needs_repro=false conf=0.7 tools=none ms=35829
+2026-12-21T23:47:35+05:30 triaged sweep=1 step=15 number=12268 severity=low labels=feature_request,install dup=null needs_repro=false conf=0.9 tools=repo_labels ms=20942
+2026-12-21T23:47:52+05:30 chunk heartbeat cycle=1 pid=2788
