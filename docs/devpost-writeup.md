@@ -10,7 +10,7 @@ Every repository has a queue of issues nobody has time to read. Triage is the bo
 
 ## What Nightsweep does
 
-Point it at a public repository before you sleep. It sweeps every ten minutes, triages every new issue, and by morning writes:
+Point it at a public repository before you sleep. It sweeps every five minutes, triages every new issue, and by morning writes:
 
 - `reports/morning-report.md`: what happened, what needs a human, and every issue in a table
 - `proposals/labels.json`: the labels it would apply, with severity, area, duplicate and confidence
@@ -39,12 +39,13 @@ It returns one JSON object: `labels`, `severity`, `area`, `duplicate_of`, `needs
 
 ## How the six hours are spent
 
-{{SWEEP_COUNT}} sweeps, {{ISSUES_TRIAGED}} issues triaged, {{DUPLICATES}} duplicate candidates, {{NEEDS_REPRO}} issues that need more information, {{LOW_CONFIDENCE}} below 50% confidence. The log covers {{RUN_START}} to {{RUN_END}}.
+{{SWEEP_COUNT}} sweeps, {{ISSUES_TRIAGED}} issues triaged, {{DUPLICATES}} duplicate candidates, {{NEEDS_REPRO}} issues that need more information, {{LOW_CONFIDENCE}} below 50% confidence. The log covers {{RUN_START}} to {{RUN_END}}; the last issue was triaged at {{LAST_TRIAGE}}. After that the crew keeps sweeping every five minutes, which is the sweep line you can see in the log, and picks up anything new that arrives.
 
 ## Stack
 
 - Omega (`@future-agi/omega-core`) for the agent runtime and the tool contract
 - Node 22, no framework
+- The model runs on the runner itself (Ollama, qwen2.5:3b, CPU only): no key, no account, no card
 - GitHub REST API, read-only
 - SonarQube Cloud quality gate on `main`
 - Built with Tirion
