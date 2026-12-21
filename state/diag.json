@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "repo": "",
+  "status": "completed",
+  "startedAt": "2026-12-21T17:54:03.039Z",
+  "updatedAt": "2026-12-21T17:54:43.258Z",
+  "sweep": 3,
+  "cursorUpdatedAt": "2026-12-21T17:54:03.038Z",
+  "triaged": {
+    "901": {
+      "number": 901,
+      "title": "CLI crashes on empty config",
+      "url": "https://example.invalid/901",
+      "author": "dry-user",
+      "labels": [
+        "needs-triage"
+      ],
+      "severity": "medium",
+      "area": "unknown",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "Thanks for the report. Could you add the steps you took, the version you are on, and what you expected to see?",
+      "confidence": 0.3,
+      "reason": "dry run",
+      "parsed": true,
+      "tools": [
+        "repro_signals"
+      ],
+      "at": "2026-12-21T17:54:03.219Z",
+      "ms": 179
+    },
+    "902": {
+      "number": 902,
+      "title": "Docs: quickstart misses the token step",
+      "url": "https://example.invalid/902",
+      "author": "dry-user",
+      "labels": [
+        "needs-triage"
+      ],
+      "severity": "medium",
+      "area": "unknown",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "Thanks for the report. Could you add the steps you took, the version you are on, and what you expected to see?",
+      "confidence": 0.3,
+      "reason": "dry run",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T17:54:03.222Z",
+      "ms": 2
+    },
+    "903": {
+      "number": 903,
+      "title": "CLI crashes when config is empty",
+      "url": "https://example.invalid/903",
+      "author": "dry-user",
+      "labels": [
+        "needs-triage"
+      ],
+      "severity": "medium",
+      "area": "unknown",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "Thanks for the report. Could you add the steps you took, the version you are on, and what you expected to see?",
+      "confidence": 0.3,
+      "reason": "dry run",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-21T17:54:03.225Z",
+      "ms": 2
+    }
+  },
+  "completedSteps": 3
+}
