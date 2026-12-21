@@ -1,0 +1,78 @@
+# Pull-the-plug test, run for real on the runner: start a shift, kill -9 it in
+# the middle of a sweep, start it again, and commit both halves of the log. The
+# second half must resume at the first untriaged issue and never redo work.
+name: Pull the plug
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: read
+
+env:
+  NIGHTSWEEP_REPO: ollama/ollama
+  NIGHTSWEEP_MODEL: ollama:qwen2.5:3b
+  NIGHTSWEEP_LOG: runs/pull-the-plug.log
+  NIGHTSWEEP_STATE: state/pull-the-plug.json
+  SHIFT_SECONDS: "600"
+  SWEEP_SECONDS: "60"
+  MAX_PER_SWEEP: "50"
+
+jobs:
+  plug:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.18.0"
+      - run: npm install --no-audit --no-fund
+      - name: Cache the model
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama/models
+          key: ollama-qwen2.5-3b
+      - name: Install Ollama and serve it
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do
+            curl -sf http://localhost:11434/api/tags > /dev/null && break
+            sleep 2
+          done
+          ollama pull qwen2.5:3b
+      - name: Run, pull the plug, run again
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OLLAMA_HOST: http://localhost:11434
+        run: |
+          set +e
+          mkdir -p runs state
+          node src/shift.mjs > /dev/null 2>&1 &
+          PID=$!
+          sleep 90
+          kill -9 $PID
+          echo "killed the shift at $(date -u +%FT%TZ) while it was mid-sweep"
+          sleep 2
+          node src/shift.mjs > /dev/null 2>&1
+          echo "second run finished at $(date -u +%FT%TZ)"
+          echo "----- the log -----"
+          cat runs/pull-the-plug.log
+      - name: Show the evidence and keep it as an artifact
+        if: always()
+        run: |
+          set +e
+          echo "----- state after the resume -----"
+          cat state/pull-the-plug.json | head -40
+          echo "----- log line count -----"
+          wc -l runs/pull-the-plug.log
+      - name: Upload the evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pull-the-plug-evidence
+          path: |
+            runs/pull-the-plug.log
+            state/pull-the-plug.json
