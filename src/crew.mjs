@@ -3,6 +3,20 @@ import { functionModel } from "@future-agi/omega-core/testing";
 
 const SEVERITIES = new Set(["low", "medium", "high", "critical"]);
 
+// One stalled model call must not freeze the whole shift. In the second block a
+// single triage never returned, the shift sat inside it for over an hour, and
+// the job was killed by its own timeout with the work uncommitted. A call that
+// runs longer than this is treated as a failed triage and the sweep moves on.
+const TRIAGE_TIMEOUT_MS = Number(process.env.NIGHTSWEEP_TRIAGE_TIMEOUT_MS || 180000);
+
+function withTimeout(promise, ms, label) {
+  let timer;
+  const limit = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`timeout after ${ms}ms: ${label}`)), ms);
+  });
+  return Promise.race([promise, limit]).finally(() => clearTimeout(timer));
+}
+
 const INSTRUCTIONS = `You triage GitHub issues for a maintainer who is asleep.
 
 You get one issue: number, title, body, author, current labels, comment count.
@@ -121,15 +135,19 @@ export function buildCrew({ modelSpec, dryRun = false, provider: injected = null
         (issue.body || "(empty)").slice(0, 6000)
       ].join("\n");
 
-      const res = await runAgent(
-        {
-          name: "Issue triager",
-          instructions: INSTRUCTIONS,
-          model,
-          tools: [similar, repro, labels]
-        },
-        input,
-        providers ? { providers } : undefined
+      const res = await withTimeout(
+        runAgent(
+          {
+            name: "Issue triager",
+            instructions: INSTRUCTIONS,
+            model,
+            tools: [similar, repro, labels]
+          },
+          input,
+          providers ? { providers } : undefined
+        ),
+        TRIAGE_TIMEOUT_MS,
+        `triage #${issue.number}`
       );
 
       const verdict = parseVerdict(res.content);
