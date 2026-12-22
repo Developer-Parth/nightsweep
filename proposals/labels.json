@@ -1,7 +1,3435 @@
 [
   {
-    "number": 901,
-    "title": "CLI crashes on empty config",
+    "number": 156,
+    "title": "Fine-tuning support",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 162,
+    "title": "Don't automatically start on startup / have an option to disable this",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 786,
+    "title": "Image generation models",
+    "add_labels": [
+      "0.30",
+      "amd",
+      "api",
+      "app",
+      "bug",
+      "build",
+      "cli",
+      "cloud",
+      "code-reviewed",
+      "codex",
+      "compatibility",
+      "context-length",
+      "create",
+      "docker",
+      "documentation",
+      "embeddings",
+      "feature request",
+      "feedback wanted",
+      "good first issue",
+      "gpt-oss",
+      "gpu",
+      "harmony",
+      "help wanted",
+      "image",
+      "install",
+      "intel",
+      "js",
+      "launch",
+      "linux",
+      "macos",
+      "memory",
+      "mlx",
+      "model",
+      "needs more info",
+      "networking",
+      "nvidia",
+      "ollama.com",
+      "performance",
+      "pr full build",
+      "python",
+      "question",
+      "registry",
+      "rendering",
+      "responses",
+      "thinking",
+      "tools",
+      "top",
+      "vulkan",
+      "websearch",
+      "windows",
+      "wsl"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.75
+  },
+  {
+    "number": 1016,
+    "title": "Support AMD GPUs on Intel Macs",
+    "add_labels": [
+      "feature request",
+      "amd",
+      "macos"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 1155,
+    "title": "Support export/import models as Docker Images to integrate with existing platforms",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 1517,
+    "title": "How to set decode mode, e.g. greedy vs sampling?",
+    "add_labels": [
+      "0.30",
+      "amd",
+      "api",
+      "app",
+      "bug",
+      "build",
+      "cli",
+      "cloud",
+      "code-reviewed",
+      "codex",
+      "compatibility",
+      "context-length",
+      "create",
+      "docker",
+      "documentation",
+      "embeddings",
+      "feature request",
+      "feedback wanted",
+      "good first issue",
+      "gpt-oss",
+      "gpu",
+      "harmony",
+      "help wanted",
+      "image",
+      "install",
+      "intel",
+      "js",
+      "launch",
+      "linux",
+      "macos",
+      "memory",
+      "mlx",
+      "model",
+      "needs more info",
+      "networking",
+      "nvidia",
+      "ollama.com",
+      "performance",
+      "pr full build",
+      "python",
+      "question",
+      "registry",
+      "rendering",
+      "responses",
+      "thinking",
+      "tools",
+      "top",
+      "vulkan",
+      "websearch",
+      "windows",
+      "wsl"
+    ],
+    "severity": "low",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 1590,
+    "title": "Add support for Intel Arc GPUs",
+    "add_labels": [
+      "0.30",
+      "amd",
+      "api",
+      "app",
+      "bug",
+      "build",
+      "cli",
+      "cloud",
+      "code-reviewed",
+      "codex",
+      "compatibility",
+      "context-length",
+      "create",
+      "docker",
+      "documentation",
+      "embeddings",
+      "feature request",
+      "feedback wanted",
+      "good first issue",
+      "gpt-oss",
+      "gpu",
+      "harmony",
+      "help wanted",
+      "image",
+      "install",
+      "intel",
+      "js",
+      "launch",
+      "linux",
+      "macos",
+      "memory",
+      "mlx",
+      "model",
+      "needs more info",
+      "networking",
+      "nvidia",
+      "ollama.com",
+      "performance",
+      "pr full build",
+      "python",
+      "question",
+      "registry",
+      "rendering",
+      "responses",
+      "thinking",
+      "tools",
+      "top",
+      "vulkan",
+      "websearch",
+      "windows",
+      "wsl"
+    ],
+    "severity": "low",
+    "area": "gpu",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 1645,
+    "title": "Dark mode for ollama.com",
+    "add_labels": [
+      "feature request",
+      "ollama.com"
+    ],
+    "severity": "low",
+    "area": "websearch",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 2006,
+    "title": "Rate limit download speed on pulling new models",
+    "add_labels": [
+      "networking"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.75
+  },
+  {
+    "number": 2169,
+    "title": "Inference with OpenVINO on Intel",
+    "add_labels": [
+      "feature request",
+      "intel"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 2288,
+    "title": "Request official flatpak or SNAP",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 2588,
+    "title": "[Documentation request] API - <GenerateResponse> and other endpoints - options",
+    "add_labels": [
+      "documentation",
+      "api"
+    ],
+    "severity": "low",
+    "area": "docs",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 2819,
+    "title": "Add ability to sort Ollama library by size",
+    "add_labels": [
+      "feature request",
+      "ollama.com"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 3144,
+    "title": "add /metrics endpoint",
+    "add_labels": [
+      "api",
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 3368,
+    "title": "Reranking models",
+    "add_labels": [
+      "0.30",
+      "amd",
+      "api",
+      "app",
+      "bug",
+      "build",
+      "cli",
+      "cloud",
+      "code-reviewed",
+      "codex",
+      "compatibility",
+      "context-length",
+      "create",
+      "docker",
+      "documentation",
+      "embeddings",
+      "feature request",
+      "feedback wanted",
+      "good first issue",
+      "gpt-oss",
+      "gpu",
+      "harmony",
+      "help wanted",
+      "image",
+      "install",
+      "intel",
+      "js",
+      "launch",
+      "linux",
+      "macos",
+      "memory",
+      "mlx",
+      "model",
+      "needs more info",
+      "networking",
+      "nvidia",
+      "ollama.com",
+      "performance",
+      "pr full build",
+      "python",
+      "question",
+      "registry",
+      "rendering",
+      "responses",
+      "thinking",
+      "tools",
+      "top",
+      "vulkan",
+      "websearch",
+      "windows",
+      "wsl"
+    ],
+    "severity": "low",
+    "area": "feature request",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 3369,
+    "title": "Pull a model on start or without requiring serve",
+    "add_labels": [
+      "feature request",
+      "docker"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 3504,
+    "title": "I can't pull any models",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 3733,
+    "title": "I wrote an uninstallation script.",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 3822,
+    "title": "Add API endpoint to see GPU hardware available",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 4072,
+    "title": "Ollama should prevent sleep when working.",
+    "add_labels": [
+      "feature request",
+      "good first issue",
+      "windows"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 4204,
+    "title": "Support pull from habor registry in proxy mode an push to harbor",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.8
+  },
+  {
+    "number": 4296,
+    "title": "Feature Request: Generate embedding for images using `/api/embeddings` endpoint",
+    "add_labels": [
+      "feature request",
+      "api"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 4373,
+    "title": "Feature request: support for OpenCL",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 4643,
+    "title": "Llama.cpp now supports distributed inference across multiple machines.",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 5186,
+    "title": "AMD Ryzen NPU support",
+    "add_labels": [
+      "feature request",
+      "amd"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 5245,
+    "title": "Allow importing multi-file GGUF models",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 5321,
+    "title": "Llama3: Generated outputs inconsistent despite seed and temperature",
+    "add_labels": [
+      "bug",
+      "amd",
+      "gpu"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 5337,
+    "title": "How can I set the parameter \"num_return_sequences\" to get multiple answers within one prompt?",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 5360,
+    "title": "Support for Snapdragon X Elite NPU & GPU ",
+    "add_labels": [
+      "0.30",
+      "amd",
+      "api",
+      "app",
+      "bug",
+      "build",
+      "cli",
+      "cloud",
+      "code-reviewed",
+      "codex",
+      "compatibility",
+      "context-length",
+      "create",
+      "docker",
+      "documentation",
+      "embeddings",
+      "feature request",
+      "feedback wanted",
+      "good first issue",
+      "gpu",
+      "harmony",
+      "help wanted",
+      "image",
+      "install",
+      "intel",
+      "js",
+      "launch",
+      "linux",
+      "macos",
+      "memory",
+      "mlx",
+      "model",
+      "needs more info",
+      "networking",
+      "nvidia",
+      "ollama.com",
+      "performance",
+      "pr full build",
+      "python",
+      "question",
+      "registry",
+      "rendering",
+      "responses",
+      "thinking",
+      "tools",
+      "top",
+      "vulkan",
+      "websearch",
+      "windows",
+      "wsl"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.75
+  },
+  {
+    "number": 5386,
+    "title": "Add environment variable for \"read only\" mode",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 5452,
+    "title": "MARKDOWN!!",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 5735,
+    "title": "How to Set Up RAG / LLamaIndex with Windows Preview?",
+    "add_labels": [
+      "ollama.com",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 5738,
+    "title": "How can I make the model produce consistent and stable results for the same prompt?",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 6230,
+    "title": "Add Generate Embedding for Sparse vector",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 6437,
+    "title": "how to use batch when using llm",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 6987,
+    "title": "Way to stop all running models",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 7047,
+    "title": "Uneven split across GPUs",
+    "add_labels": [
+      "bug",
+      "memory"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 7109,
+    "title": "Downloading models too slow",
+    "add_labels": [
+      "bug",
+      "windows",
+      "needs more info",
+      "networking"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 7125,
+    "title": "openai: support max_completion_tokens due to deprecation of max_tokens",
+    "add_labels": [
+      "api",
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 7703,
+    "title": "Clarify JSONL as the Returned Format for Streaming JSON Objects",
+    "add_labels": [
+      "documentation"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 8162,
+    "title": "StructuredOutputs Schema Missing in Prompt [Unlike OpenAI API Default Behavior]",
+    "add_labels": [
+      "feature request",
+      "good first issue"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 8203,
+    "title": "Enhanced aria2c download support with optimized configurations",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 8297,
+    "title": "ollama should use `/usr/local` to store models in Linux",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 8607,
+    "title": "Add an ability to inject env variables to modelfile system message.",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 9156,
+    "title": "Add support for parallel_tool_calls",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 9215,
+    "title": "Support OCI Registry - pull/push with Auth",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": 7244,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 9268,
+    "title": "please add support for rock-chip NPU",
+    "add_labels": [
+      "feature request",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 9689,
+    "title": "How to run Ollama using nodejs spawn",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 9774,
+    "title": "Estimate of VRAM needs based on context length and quantization",
+    "add_labels": [
+      "feature request",
+      "ollama.com"
+    ],
+    "severity": "low",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 10128,
+    "title": "Incorrect VRAM estimation",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 17271,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 10333,
+    "title": "CLI: image path not recognized correctly",
+    "add_labels": [
+      "cli",
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 10707,
+    "title": "Add option to disable CPU fallback when GPU memory is insufficient",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 10961,
+    "title": "Enable / disable thinking through modelfiles and/or /save functionality.",
+    "add_labels": [
+      "feature request",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 17561,
+    "needs_repro": false,
+    "confidence": 0.75
+  },
+  {
+    "number": 10993,
+    "title": "crash on Radeon 8060S Graphics, gfx1151 on windows",
+    "add_labels": [
+      "bug",
+      "amd",
+      "windows"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 20481,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 11304,
+    "title": "Add ollama uninstall via command line (Linux/MacOS/Windows)",
+    "add_labels": [],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.2
+  },
+  {
+    "number": 11609,
+    "title": "Cross Platform GUI App",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 11772,
+    "title": "use cpu to offload moe weights to reduce the VRAM usage.",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 11937,
+    "title": "Save/Export Chat in Ollama Chat App",
+    "add_labels": [
+      "app",
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 11972,
+    "title": "\"Restart to update\" doesn't on Mac",
+    "add_labels": [
+      "bug",
+      "app"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 11979,
+    "title": "How to enable and disable the thinking function of the model when openai calls ollama",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 12187,
+    "title": "GPT-OSS not completing tool calls",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 17638,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 12268,
+    "title": "Explore ways to optimize installation size",
+    "add_labels": [
+      "feature request",
+      "install"
+    ],
+    "severity": "low",
+    "area": "build",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 12362,
+    "title": "JSON reply schema is ignored by Cloud model",
+    "add_labels": [
+      "bug",
+      "cloud"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 12559,
+    "title": "Non-deterministic structured output with same seed",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.85
+  },
+  {
+    "number": 12763,
+    "title": "Gpt-Oss Template does not handle enum arrays correctly In Tools",
+    "add_labels": [
+      "bug",
+      "tools"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 12788,
+    "title": "Gemma3 base model merging finetuned lora adapters",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 12954,
+    "title": "app: sidebar animates opening on load instead of appearing open",
+    "add_labels": [
+      "bug",
+      "good first issue",
+      "app"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 13038,
+    "title": "TOON Format",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 13397,
+    "title": "[Windows] App stuck on infinite \"Loading\" loop - \"failed to get inference compute\" timeout",
+    "add_labels": [
+      "bug",
+      "windows"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.75
+  },
+  {
+    "number": 13556,
+    "title": "Successfully run `llama3.3` only for the first time. Subsequent run hits `ollama._types.ResponseError: model requires more system memory (39.4 GiB) than is available (30.0 GiB) (status code: 500)`",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 13581,
+    "title": "Feature Request: Stream tool call arguments progressively",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 13812,
+    "title": "More search filters for model search",
+    "add_labels": [
+      "feature request",
+      "ollama.com"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 13890,
+    "title": "mac客户端可以加入中文语言吗，ollama官网可以加入暗色模式吗。",
+    "add_labels": [
+      "feature request",
+      "app",
+      "ollama.com"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 13940,
+    "title": "Linux: automatic update.",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 13964,
+    "title": "Intel Arrow Lake (ARL) GPU produces garbage output with Vulkan backend on larger models (3B+)",
+    "add_labels": [
+      "vulkan",
+      "linux",
+      "gpu"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 14003,
+    "title": "Add support for signed TLS certificates and API key authentication",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 14156,
+    "title": "FP8 (F8_E4M3) tensor type support for text models",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 14159,
+    "title": "Linux.mdx manual install instructions need updated (PR available)",
+    "add_labels": [
+      "bug",
+      "amd",
+      "linux",
+      "vulkan"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 14237,
+    "title": "Reopen #8783 - Ollama Auto-Starts on Windows Without User Permission",
+    "add_labels": [
+      "0.30",
+      "amd",
+      "api",
+      "app",
+      "bug",
+      "build",
+      "cli",
+      "cloud",
+      "code-reviewed",
+      "codex",
+      "compatibility",
+      "context-length",
+      "create",
+      "docker",
+      "documentation",
+      "embeddings",
+      "feature request",
+      "feedback wanted",
+      "good first issue",
+      "gpt-oss",
+      "gpu",
+      "harmony",
+      "help wanted",
+      "image",
+      "install",
+      "intel",
+      "js",
+      "launch",
+      "linux",
+      "macos",
+      "memory",
+      "mlx",
+      "model",
+      "needs more info",
+      "networking",
+      "nvidia",
+      "ollama.com",
+      "performance",
+      "pr full build",
+      "python",
+      "question",
+      "registry",
+      "rendering",
+      "responses",
+      "thinking",
+      "tools",
+      "top",
+      "vulkan",
+      "websearch",
+      "windows",
+      "wsl"
+    ],
+    "severity": "low",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 14239,
+    "title": "Too many blank lines between numbered bullet in the answer.",
+    "add_labels": [
+      "bug",
+      "app"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.4
+  },
+  {
+    "number": 14375,
+    "title": "[Feature Proposal] Settings toggle to disable app auto-start",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 14570,
+    "title": "qwen3 tool call parser returns 500 when model output is truncated",
+    "add_labels": [
+      "bug",
+      "thinking"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 14834,
+    "title": "\"qwen tool call parsing failed\" error=\"XML syntax error on line 115: unexpected EOF\"",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 14955,
+    "title": "Duplicate TopLogprobs validation in GenerateHandler and ChatHandler",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 15315,
+    "title": "gemma4:e4b with ollama 0.20.1 still has tool parsing errors",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 15393,
+    "title": "Add Rockchip NPU support",
+    "add_labels": [
+      "feature request",
+      "amd"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 5186,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 15419,
+    "title": "Ollama Cloud: Frequent 503 errors making cloud models unreliable",
+    "add_labels": [
+      "cloud",
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": 16082,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 15453,
+    "title": "Ollama Cloud Pro: 95% failure rate across all cloud models — service is unusable",
+    "add_labels": [
+      "bug",
+      "cloud"
+    ],
+    "severity": "high",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 15497,
+    "title": "OpenAI-compatible streaming: Function.Index still 0 for models without a registered parser (follow-up to #15457 / #15467)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 15501,
+    "title": "`No profile for identifier 'gpt-oss:120b-cloud', trying provider fallback`",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "networking",
+    "duplicate_of": 19927,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 15574,
+    "title": "Not escaped output from model causing XML syntax error",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.8
+  },
+  {
+    "number": 15582,
+    "title": "`bge-m3` returns HTTP 500 with `json: unsupported value: NaN` when embedding certain markdown files.",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 15597,
+    "title": "`ollama ls` takes 5 seconds in interactive terminal (pselect6 timeout on stdout)",
+    "add_labels": [
+      "api",
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 15880,
+    "title": "qwen3.6:35b-a3b-nvfp4 1b50c6fdc2d4 gets stuck in thinking loop",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 15931,
+    "title": "Special token in user input is tokenized as-is for Gemma4:26b",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 16016,
+    "title": "Feature Request: option to enable/disable thinking/reasoning in the UI",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 16056,
+    "title": "NVDIA nvfp4 support for ollama",
+    "add_labels": [
+      "feature request",
+      "amd",
+      "api",
+      "app",
+      "bug",
+      "build",
+      "cli",
+      "cloud",
+      "code-reviewed",
+      "compatibility",
+      "context-length",
+      "create",
+      "docker",
+      "documentation",
+      "embeddings",
+      "feedback wanted",
+      "good first issue",
+      "gpt-oss",
+      "gpu",
+      "harmony",
+      "help wanted",
+      "image",
+      "install",
+      "intel",
+      "js",
+      "launch",
+      "linux",
+      "macos",
+      "memory",
+      "mlx",
+      "model",
+      "needs more info",
+      "networking",
+      "nvidia",
+      "ollama.com",
+      "performance",
+      "pr full build",
+      "python",
+      "question",
+      "registry",
+      "rendering",
+      "responses",
+      "thinking",
+      "tools",
+      "top",
+      "vulkan",
+      "websearch",
+      "windows",
+      "wsl"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 16060,
+    "title": "Phone number verification does not accept non‑US numbers (Germany) – cannot register for paid plan",
+    "add_labels": [
+      "bug",
+      "ollama.com",
+      "cloud"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 16245,
+    "title": "Allow to set the the type of K/V Cache in Modelfile",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 16264,
+    "title": "Imported Qwen3-VL-8B GGUF + mmproj registers as vision-capable but crashes on first image request on Apple Silicon (exit status 2)",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 16281,
+    "title": "Gibberish from some models with Vulkan",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 16329,
+    "title": "Feature request: add 'agy' (Antigravity CLI) to ollama launch integrations",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 16338,
+    "title": "docs: update stale README docs",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "docs",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 16383,
+    "title": "qwen3.6 occasionally violates its own tool-call template; qwen3.5 parser returns 500 instead of tolerating the drift",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 16462,
+    "title": "AMD Strix Halo VRAM Detection Regression in Ollama 0.30+ (Container Deployment)",
+    "add_labels": [
+      "bug",
+      "amd",
+      "0.30"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 16532,
+    "title": "gemma4 does not process images on windows",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 16561,
+    "title": "Bring Back Support for OLLAMA_MAX_VRAM",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 16582,
+    "title": "macOS 0.30.6: /api/embed with qwen3-embedding:0.6b crashes llama-server on long inputs (regression from 0.24.0)",
+    "add_labels": [
+      "bug",
+      "0.30"
+    ],
+    "severity": "high",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 16599,
+    "title": "0.30.6 spreading model across GPUs even though one GPU has enough VRAM",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 16826,
+    "title": "first download then clean up old version",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 16922,
+    "title": "ollama.com Anthropic-compatible /v1/messages endpoint does not accept x-api-key authentication",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 16992,
+    "title": "ornith:35b — RENDERER/PARSER emits raw special tokens and unparsed tool-call XML in Claude Code / OpenAI-compat clients",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 17026,
+    "title": "cuda_v13: long grammar-constrained (`format`) generation crashes with \"CUDA error: unspecified launch failure\" → Xid 79 (GPU falls off the bus); same requests fine on cuda_v12",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 17131,
+    "title": "Streaming handlers (generate/chat/push) leak goroutines and runner semaphore slots on client disconnect",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 17247,
+    "title": "server: warm prefill cache across model unload/reload (follow-up to #16835)",
+    "add_labels": [
+      "feature request",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 17251,
+    "title": "Incorrect VRAM usage shown by ollama ps command",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 17280,
+    "title": "Feature: Concurrent requests / continuous batching in the MLX engine (`OLLAMA_NUM_PARALLEL` parity with the llama.cpp backend)",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 17300,
+    "title": "[Feature Request] halt/resume function to deny new work | halt and resume commands/APIs to reject new work for graceful load balancer failover",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 17374,
+    "title": "Ollama on Windows not respecting OLLAMA_MODELS environmental variable",
+    "add_labels": [
+      "bug",
+      "windows"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": 20655,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 17375,
+    "title": "Windows: bundled ggml-cuda.dll crashes with 0xc0000005 during GPU discovery on RTX 4060 Laptop",
+    "add_labels": [
+      "bug",
+      "windows"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 17380,
+    "title": "Intermittent \"CUDA error: shared object initialization failed\" at warmup — silent CUDA_Host → CPU pinned buffer fallback (Windows, RTX 5070 Ti, gpt-oss:20b)",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 17408,
+    "title": "Scheduler deadlock: pending load blocks forever in evict path when the eviction target is resurrected by concurrent requests (reproduced on 0.31.1, logic unchanged on main)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "high",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 17489,
+    "title": "How does \"cached input\" pricing ($0.30/M) reconcile with the Zero Data Retention promise?",
+    "add_labels": [
+      "question",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 17520,
+    "title": "Corrupted blob is not detected or repaired by restart or re-pull, and `pull` reports success",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 17549,
+    "title": "Ollama docker image does not contain all of the pieces to make NVidia work with Vulkan",
+    "add_labels": [
+      "bug",
+      "amd",
+      "api"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 20435,
+    "needs_repro": false,
+    "confidence": 0.85
+  },
+  {
+    "number": 17557,
+    "title": "Feature request: MoE experts in host RAM with on-demand GPU compute — run 16B/35B MoE on 8GB GPUs without OOM",
+    "add_labels": [
+      "feature request",
+      "top"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 17596,
+    "title": "CUDA illegal memory access in ggml_cuda_flash_attn_ext_mma_f16_case<256, 256, 8, 8> on DGX Spark (GB10) during large prefill — head-size-256 model, deterministic",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "high",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 17638,
+    "title": "gpt-oss: HTTP 500 \"error parsing tool call\" — ollama rejects a tool call its own model generated",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 17696,
+    "title": "Proposal: add a KV connector framework for pluggable external KV cache backends",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 17735,
+    "title": "/save fails with \"pull model manifest: file does not exist\" for nemotron-3.5-lightning (nemotron_h_moe arch) despite valid local manifest",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 17778,
+    "title": "qwen 3.8 reports error during query: Error: ResponseError during chat streaming: no user query found in messages (status code: 500)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 13556,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 17782,
+    "title": "qwen3.8:27b Could not load \"TensileLibrary_lazy_gfx1200.dat\"",
+    "add_labels": [
+      "bug",
+      "amd"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": 18131,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 17789,
+    "title": "can we please document nvidia driver support for old gpu",
+    "add_labels": [
+      "documentation"
+    ],
+    "severity": "low",
+    "area": "docs",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 17847,
+    "title": "ROCm backend on Strix Halo (gfx1151 iGPU) bleeds KV state across sequential requests — response describes the previous request's content",
+    "add_labels": [
+      "bug",
+      "gpu"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.6
+  },
+  {
+    "number": 17892,
+    "title": "deepseek-v4-flash:0731 (cloud): thinking output loops indefinitely with no literal </think> marker involved",
+    "add_labels": [
+      "bug",
+      "thinking"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 17895,
+    "title": "ROCm backend returns wrong output for prompts above ~4k tokens on gfx1151 (Strix Halo); Vulkan and CPU are correct on the same machine",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 17906,
+    "title": "Anthropic /v1/messages maps xhigh to high, breaking Qwen3.8 chat templates",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 17916,
+    "title": "Default n_threads ignores cgroup CPU quota and cpuset: ~45x throughput collapse in CPU-limited containers",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.8
+  },
+  {
+    "number": 17958,
+    "title": "AMD Strix Halo (gfx1151): keeping ≥2 models resident pins the GPU at max clock (~25 W) even when fully idle; exactly 1 resident model idles clean",
+    "add_labels": [
+      "bug",
+      "amd",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": 20334,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18073,
+    "title": "New Claude Desktop integration not working",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18085,
+    "title": "\"Vulkan + R7 M440, full offload → gibberish\"",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18131,
+    "title": "MLX prefix cache: fixed 8 GiB budget causes heavy swap on 32 GB Apple Silicon during agent workloads",
+    "add_labels": [
+      "bug",
+      "performance"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18164,
+    "title": "Claude Desktop toggle switch not available on Windows",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18188,
+    "title": "\"Restart Claude Desktop\" in Ollama Apps never actually restarts the app — toggle silently reverts, no gateway config written",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18229,
+    "title": "Loaded context length: source not shown (default/env/Modelfile/request) – silent deviation from Modelfile num_ctx",
+    "add_labels": [
+      "bug",
+      "documentation"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18232,
+    "title": "CUDA crash (0xc0000409, shared object initialization failed) on Blackwell RTX 5060 Ti — root cause: num_ctx affects Flash Attention MMA kernel shared memory allocation",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 18252,
+    "title": "qwen2.5-coder:3b-instruct q2_K / q3_K_S / q3_K_M / q3_K_L library artifacts are functionally broken (0% on code tasks; sibling quants unaffected)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18274,
+    "title": "[BUG] model name validation length is too short",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18275,
+    "title": "gemma4 tool call parser: BEGIN_ARG/END_ARG syntax unparseable, followed by degenerate <|channel>thought loop to token cap, returns HTTP 200 with no usable content",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": 17562,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18349,
+    "title": "Multi-GPU VRAM accounting uses discovery device names instead of child's log names",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18359,
+    "title": "Native Gemma4 follow-up emits repeated unused50 and HTTP 200 EOF without done",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 18373,
+    "title": "Model loading performance regression",
+    "add_labels": [
+      "bug",
+      "performance"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18415,
+    "title": "Windows 10: brief visible PowerShell window when opening Ollama desktop 0.34.0",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18419,
+    "title": "/api/codex/v1/responses silently returns empty completion for previous_response_id tool follow-up",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": 18390,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18430,
+    "title": "qwen3-coder: extra tool schema keys render in random order, so identical requests miss the prompt cache",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18431,
+    "title": "Anthropic-compat: system-role messages inside `messages` are hoisted into the system block, defeating the prefix cache (Claude Code)",
+    "add_labels": [],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 18491,
+    "title": "Connect to Claude Desktop forks into a new anonymous account instead of the signed-in session, and Disconnect intermittently fails to restore it",
+    "add_labels": [
+      "cli",
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 18528,
+    "title": "qwen3.5-family hybrid GDN models on ROCm: cross-request state leak in the bundled llama-server (0.32.14 and 0.34.1) — earlier prompts' text appears in later responses; tracking ggml-org/llama.cpp#29092",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18530,
+    "title": "qwen3-coder: tool call silently lost when the model puts reasoning before it (model omits <tool_call> opener; parser only keys on the literal tag)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18534,
+    "title": "OpenAI-compatible endpoint silently ignores `reasoning_content` on assistant messages, dropping replayed reasoning for DeepSeek models",
+    "add_labels": [
+      "bug",
+      "cloud"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18544,
+    "title": "Support CLAUDE_CODE_AUTO_MODE_SERVER=1",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 18557,
+    "title": "0xc0000005 access violation loading ANY model on Vulkan (AMD RX 6800 XT, driver 32.0.21045.5002)",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18612,
+    "title": "Feature request: yield idle model VRAM under GPU-memory pressure",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 12353,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18632,
+    "title": "qwen3.8: `think: \"high\"` / `\"max\"` silently run the default (`medium`); the model's top level `xhigh` is reachable only by a string outside the documented `think` values",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 18655,
+    "title": "OpenAI-compatible endpoint: response ids have only 999 possible values (chatcmpl-rand.Intn(999))",
+    "add_labels": [
+      "bug",
+      "thinking",
+      "wsl"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18679,
+    "title": "OLLAMA_GPU_OVERHEAD is ignored by the llama-server backend (layer placement via --fit)",
+    "add_labels": [
+      "bug",
+      "top"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18728,
+    "title": "[LLM-jp-4] parser for harmony output with a space after special tokens",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18754,
+    "title": "MLX runner not using full GPU (Mac / M4 Pro)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 18756,
+    "title": "Rocm GPU VRAM ignored when evicting models",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18760,
+    "title": "Decision models: a basal-1.0 encoding and per-type temperatures for /v1/systemone",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18762,
+    "title": "/v1/chat/completions: reordered tool results are associated by position instead of tool_call_id",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 18772,
+    "title": "device index is incremented for filtered pseudo-devices",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 18788,
+    "title": "ChatGPT Desktop integration: native OpenAI models keep reconnecting when Ollama stops",
+    "add_labels": [
+      "bug",
+      "api",
+      "cli",
+      "top"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18789,
+    "title": "mlx: per-layer quantization overrides ignored on import — model fails to load with quantized_matmul shape mismatch",
+    "add_labels": [
+      "bug",
+      "mlx",
+      "build"
+    ],
+    "severity": "medium",
+    "area": "build",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18810,
+    "title": "glm-ocr regression in 0.35.1: \"Table Recognition:\" returns plain text / loops, \"token repeat limit reached\"",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18853,
+    "title": "[Cloud] deepseek-v4.1-flash:cloud returns 500 (Internal Server Error, ref) for any request containing image input when the prompt exceeds ~655,360 tokens",
+    "add_labels": [
+      "cloud",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18861,
+    "title": "gemma4 with `think: false`: empty reply after a tool response, because nothing closes the empty thought",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 18865,
+    "title": "Clef / Clef Flash: n_ubatch is forced to n_ctx, so default num_ctx 16384 fails to load (OOM / GGML_ASSERT)",
+    "add_labels": [
+      "build",
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18885,
+    "title": "mlx runner failed: panic: mlx",
+    "add_labels": [
+      "bug",
+      "mlx"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 18916,
+    "title": "Qwen3.5 4B returns thinking-only responses for a long conversation on Ollama 0.40.2",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18921,
+    "title": "Windows: `ollama list` returns empty when Model location is an NTFS mount point path",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18925,
+    "title": "[Feature Proposal]: Portable CLI Wrappers (ollama.bat/ollama.sh) for Centralized Configuration & Daemon Control",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 18942,
+    "title": "Go API: tool-call arguments silently lose numeric precision",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18944,
+    "title": "Models can't use tool-calls when format is set to json",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 20531,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 18954,
+    "title": "Windows: GPU discovery subprocesses can flash console windows; suppress consoles at all three probe launches",
+    "add_labels": [
+      "bug",
+      "api",
+      "windows"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": 20655,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 18980,
+    "title": "massive generation problems since 10-10",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.8
+  },
+  {
+    "number": 18988,
+    "title": "Add Wirken to ollama launch",
+    "add_labels": [
+      "cli",
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 18994,
+    "title": "更新ollma和codex后就不能用了",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.8
+  },
+  {
+    "number": 18995,
+    "title": "OLLAMA_CONTEXT_LENGTH is not honored when reporting context length via `/api/show` or `/api/tags`",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19000,
+    "title": "[Feature Request] Integrated Hugging Face model browser with one-click GGUF download and run",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 19013,
+    "title": "Windows: tray app starts \"ollama serve\" about once per second, forever, when a server already listens on 11434",
+    "add_labels": [
+      "bug",
+      "app"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19015,
+    "title": "ROCm: gemma4:26b-a4b with experts offloaded to the CPU aborts in hipGraphInstantiate (out of memory), then segfaults on every load; GGML_CUDA_DISABLE_GRAPHS=1 avoids it",
+    "add_labels": [
+      "bug",
+      "amd"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19025,
+    "title": "QOL Request - folders for chats",
+    "add_labels": [
+      "feature request",
+      "app"
+    ],
+    "severity": "low",
+    "area": "app",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19029,
+    "title": "Possible memory leak in the desktop app: context menu label C strings are never freed",
+    "add_labels": [
+      "bug",
+      "app"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19034,
+    "title": "[SCA] seroval: Seroval: `seroval.fromJSON()` Promise resolver type confusion invokes attacker-controlled methods during deserialization",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19040,
+    "title": "Native /api/chat renders EMPTY tool definitions (Install-wide): models echo {\"name\": \"\"} / {{ <nil> <nil> [] {}}} and never emit tool_calls; /v1 route renders tools correctly",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19045,
+    "title": "Optional application-layer security for exposed Ollama servers (attack screening, bans, per-route policies, IP allowlist)",
+    "add_labels": [
+      "api"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19057,
+    "title": "nemotron-3.5-bolt:74b-a9b: Metal 'kernel not found' (mul_mm_id) crashes runner on any tool call (unexpected EOF)",
+    "add_labels": [
+      "bug",
+      "macos"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19062,
+    "title": "D1 vision: repeated /v1/systemone HTTP 500 with memory-slot/KV-cache errors after sequential requests",
+    "add_labels": [
+      "bug",
+      "memory"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19075,
+    "title": "ROCm regression on Radeon Pro W5700 (gfx1010): GGML_ASSERT(max_blocks_per_sm > 0) in Ollama 0.35.1",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19078,
+    "title": "Integer `seed` above 2^53 loses precision (options decoded as float64), so distinct seeds give identical output",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19090,
+    "title": "d1-omni: one /v1/systemone request over ~6.5k tokens corrupts the runner (Vulkan iGPU), later requests return wrong answers with HTTP 200 until unload",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19093,
+    "title": "Expose reasoning (thinking) token counts in API usage for thinking models",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": 20204,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19099,
+    "title": "`ollama._types.ResponseError: Internal Server Error (ref: 67b2fc78-8624-472a-aa7d-0819f65649a3) (status code: 500)`",
+    "add_labels": [
+      "bug",
+      "cloud"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19102,
+    "title": "[ollama.com] MLX filter to Models list",
+    "add_labels": [
+      "feature request",
+      "ollama.com"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19111,
+    "title": "cloud: /v1/chat/completions returns no HTTP response at all, and queued requests wait 5 min then 429 (concurrent request slot)",
+    "add_labels": [
+      "cloud",
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19113,
+    "title": "[Windows] Intermittent TCP connection resets during llama-server inference, even when bypassing the Ollama API (v0.40.4)",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19115,
+    "title": "v0.40.5 on Jetson Orin Nano 8GB (JetPack 7 / CUDA 13): gemma4:e4b-it-qat fails at num_ctx 16384 (NvMap error 12), 2 tok/s at 8192; fine on v0.35.1",
+    "add_labels": [
+      "bug",
+      "linux"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19116,
+    "title": "Feature request: Native support for Apple Foundation Models (apple-foundationmodel) on macOS",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19122,
+    "title": "CUDA \"shared object initialization failed\" in the flash-attention MMA kernel loading `clef` / `clef-flash` on RTX 5060 Ti (Blackwell, Windows)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "high",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19124,
+    "title": "Proposal: add Mux coding agent to ollama launch",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19126,
+    "title": "mlxrunner: fused linear-attention kernels skip float16 activations",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19127,
+    "title": "mlxrunner: Qwen 3.5 vision scrambles mlx-vlm's channels-last patch embedding",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.5
+  },
+  {
+    "number": 19128,
+    "title": "mlx: create refuses MLX checkpoints whose config.json gives only model_type",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19139,
+    "title": "Windows: Ollama /api/chat connection resets after approximately 15 seconds with large prompts",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19156,
+    "title": "Cloud: deepseek-v4.1-flash (:1017-cloud and :cloud) returns corrupted text when a system message constrains the reply — output breaks mid-token, sometimes leaks server error strings",
+    "add_labels": [
+      "bug",
+      "cloud"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19158,
+    "title": "gemma4:12b crashes with `ggml_vulkan: device lost` on Intel Arc 130V (Lunar Lake iGPU) with any GPU offload since 0.40.x; worked on 0.34.4",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19182,
+    "title": "Pending eviction (OLLAMA_MAX_LOADED_MODELS=1) is cancelled when a request for the resident model carries keep_alive; waiting request stalls for the full keep_alive",
+    "add_labels": [
+      "bug",
+      "performance"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19187,
+    "title": "Calls to a function that isn't in the request's tools are dropped silently (empty response, eval_count > 0)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19191,
+    "title": "Flint: integer tool-call arguments in history are re-emitted as float strings (30000 -> \"30000.0\")",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": 20452,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19204,
+    "title": "size_vram under-reported when a llama-server buffer size line is split between pipe reads",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19235,
+    "title": "install.sh calling sudo immediately after download forces user to be present at download completion",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "medium",
+    "area": "install",
+    "duplicate_of": 17297,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19249,
+    "title": "claude code auto compress fails with \"deepseek-v4.1-flash:1017-cloud\"",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19258,
+    "title": "Proposal: add OpenSeal to `ollama launch`",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19268,
+    "title": "`stop` is ignored by models on the MLX engine",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": 20004,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19270,
+    "title": "[Cloud][Bug] Beam returns empty responses in OMP while the same model works via OpenCode Go",
+    "add_labels": [
+      "bug",
+      "cloud"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19273,
+    "title": "gemma4: a tool call with an unclosed list is dropped silently (repair adds a missing `}` but never a `]`)",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19276,
+    "title": "Ollama does not work even after a fresh install",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": 17345,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19278,
+    "title": "macOS Metal crashes",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 19279,
+    "title": "Free-memory refresh (3 s deadline) times out on a 6-GPU host around model loads → stale VRAM → spurious eviction (incl. a CPU-only model)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19290,
+    "title": "ROCm on Radeon 890M (gfx1150, iGPU): garbage output and \"Memory access fault by GPU\" on 0.40.6 and 0.40.7; 0.33.3 works",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19292,
+    "title": "/v1/systemone: GGUF decision models without a decision head are refused since 0.40.4; support models that score answer letters from an ordinary language-model head",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19293,
+    "title": "/api/chat intermittently fails with 500 \"llama-server apply-template error … write: broken pipe\" right after a long reply (0.40.8 and 0.40.11, macOS)",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 19294,
+    "title": "Proposal: native HarmonyOS PC support, starting with CPU inference",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19296,
+    "title": "launch: ollama launch opencode fails on OpenCode v2 with \"Unrecognized flag: --model\"",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19301,
+    "title": "GPU acceleration detection and configuration in Ollama UI",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19308,
+    "title": "Interest in macOS 12/13 support for Intel Macs? I have a working build of v0.40.11",
+    "add_labels": [],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19313,
+    "title": "shieldgemma template asks about \"an AI response\" when classifying a user prompt",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19326,
+    "title": "Scheduler evicts by model path when keep_alive ties, not by size or recency",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19329,
+    "title": "对于 adm radeon rx 6750 GRE10GB的支持",
+    "add_labels": [
+      "0.30",
+      "amd",
+      "api",
+      "app",
+      "bug",
+      "build",
+      "cli",
+      "cloud",
+      "code-reviewed",
+      "codex",
+      "compatibility",
+      "context-length",
+      "create",
+      "docker",
+      "documentation",
+      "embeddings",
+      "feedback wanted",
+      "good first issue",
+      "gpu",
+      "harmony",
+      "help wanted",
+      "image",
+      "install",
+      "intel",
+      "js",
+      "launch",
+      "linux",
+      "macos",
+      "memory",
+      "mlx",
+      "model",
+      "needs more info",
+      "networking",
+      "nvidia",
+      "ollama.com",
+      "performance",
+      "pr full build",
+      "python",
+      "question",
+      "registry",
+      "rendering",
+      "responses",
+      "thinking",
+      "tools",
+      "top",
+      "vulkan",
+      "websearch",
+      "windows",
+      "wsl"
+    ],
+    "severity": "low",
+    "area": "gpu",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 19337,
+    "title": "Restarting the server more than an hour into a pull breaks the resume: \"remove ...-partial-0: cannot find the file\" on every retry, or digest mismatch",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19341,
+    "title": "ollama run: after /load, the previous session system prompt is still shown and saved but no longer sent (until /clear restores it)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19342,
+    "title": "ollama show --modelfile writes a Modelfile that ollama create rejects when a SYSTEM/TEMPLATE/LICENSE/MESSAGE value contains \"\"\" followed by whitespace",
     "add_labels": [
       "needs-triage"
     ],
@@ -9,30 +3437,3599 @@
     "area": "unknown",
     "duplicate_of": null,
     "needs_repro": true,
+    "confidence": 0
+  },
+  {
+    "number": 19345,
+    "title": "Pulls from hf.co fail behind DNS64: the NAT64 addresses of the CDN are refused as non-public",
+    "add_labels": [
+      "bug",
+      "networking"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19357,
+    "title": "Memory estimate for Gemma 4 E-series (gemma4:e4b) is 3-4x actual VRAM, causing needless evictions",
+    "add_labels": [
+      "bug",
+      "performance"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19378,
+    "title": "/api/chat silently ignores the `audio` field for models with the `audio` capability (audio only works via `images`)",
+    "add_labels": [
+      "bug",
+      "thinking"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19380,
+    "title": "OpenAI compat: assistant `reasoning` dropped — and reasoning-only turns deleted — when `content` is a content-parts array",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19383,
+    "title": "[Feature Request] Option to choose default startup tab: Apps or Chat",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19390,
+    "title": "video",
+    "add_labels": [
+      "feature request",
+      "app"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19396,
+    "title": "Proposal: streamed native audio answers from LFM3-Omni",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 17561,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19403,
+    "title": "model/parsers: cogito with think and tools puts the reasoning and </think> in the content",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19404,
+    "title": "parser: CRLF Modelfiles keep \\r inside triple-quoted values",
+    "add_labels": [
+      "bug",
+      "cli",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19405,
+    "title": "docs: Modelfile is documented as case insensitive, but parameter names and message roles are not",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "docs",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19407,
+    "title": "[Feature Request] Make the fixed 1 GiB mmproj headroom configurable while preserving automatic --fit padding",
+    "add_labels": [
+      "feature request",
+      "good first issue"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19414,
+    "title": "POST /api/blobs/:digest keeps the uploaded data on disk even when it rejects the upload with \"digest mismatch\"",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19415,
+    "title": "Anthropic /v1/messages: only the last thinking block of an assistant message is kept",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
     "confidence": 0.3
   },
   {
-    "number": 902,
-    "title": "Docs: quickstart misses the token step",
+    "number": 19417,
+    "title": "MLX models skip the scheduler's memory pre-flight and are booked at their weights",
     "add_labels": [
-      "needs-triage"
+      "bug",
+      "memory"
     ],
     "severity": "medium",
-    "area": "unknown",
+    "area": "cli",
     "duplicate_of": null,
-    "needs_repro": true,
-    "confidence": 0.3
+    "needs_repro": false,
+    "confidence": 0.8
   },
   {
-    "number": 903,
-    "title": "CLI crashes when config is empty",
+    "number": 19425,
+    "title": "Generic tool parser mistakes argument strings for function names",
     "add_labels": [
-      "needs-triage"
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19428,
+    "title": "Model request: VirbiusGuard (0.6B agent-safety & prompt-injection guard, Apache-2.0)",
+    "add_labels": [
+      "model",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19430,
+    "title": "[AI] ollama pull: TLS handshake timeout on networks that drop the post-quantum (X25519MLKEM768) ClientHello",
+    "add_labels": [
+      "networking",
+      "bug"
     ],
     "severity": "medium",
-    "area": "unknown",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19435,
+    "title": "Models sharing a server can't have different prompt cache budgets",
+    "add_labels": [
+      "bug",
+      "api",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19436,
+    "title": "Make Qwen3.5 0.8B Q4_K_M quantization available (`qwen3.5:0.8b-q4_K_M`)",
+    "add_labels": [
+      "model"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19437,
+    "title": "LFM3-Omni speech memory grows after repeated requests on macOS",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19439,
+    "title": "Windows RTX 5090 — Ollama runner disconnects during tool calling, HTTP 500 /tokenize",
+    "add_labels": [
+      "bug",
+      "windows",
+      "gpu",
+      "amd"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19446,
+    "title": "/api/embed ignores tokenizer.ggml.add_bos_token / add_eos_token, so the context limit is 1–2 tokens too small for models that set them to false",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19455,
+    "title": "Proposal: opt-in per-request token metrics logging",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19457,
+    "title": "Long replies break deepseek-r1 / phi3.5 until the model is unloaded (context shift rescales cached keys)",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19461,
+    "title": "I subscribed to Ollama's cloud/paid tier to access cloud models via API, but I am unable to access the service that I paid for.",
+    "add_labels": [
+      "bug",
+      "api",
+      "cloud"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19463,
+    "title": "VRAM prediction over-counts KV cache 4-8x for hybrid models (recurrent/SSM blocks, OLLAMA_KV_CACHE_TYPE ignored), evicting runners loaded with keep_alive=-1",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19464,
+    "title": "Add support for Unix domain sockets (IPC) alongside TCP/IP",
+    "add_labels": [
+      "feature request",
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19472,
+    "title": "macOS app offers \"Restart to update\" for the installed version (0.40.13) and requests admin rights to change /Applications/Ollama.app ownership",
+    "add_labels": [
+      "bug",
+      "windows",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19479,
+    "title": "OpenAI-compat /v1: image in tool result → misleading HTTP 400 \"Unexpected tool call id … in tool results\" (ids pair correctly; minimal repro)",
+    "add_labels": [
+      "question"
+    ],
+    "severity": "low",
+    "area": "api",
     "duplicate_of": null,
     "needs_repro": true,
-    "confidence": 0.3
+    "confidence": 0.7
+  },
+  {
+    "number": 19489,
+    "title": "api: AuthorizationError lost when 401 response body is not valid JSON",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19490,
+    "title": "format: HumanNumber rounds past its own unit boundary (999500 → \"1000K\" instead of \"1M\")",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19493,
+    "title": "Tool call cut off by `num_predict` / `max_tokens` returns HTTP 500 on GGUF-template models",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19495,
+    "title": "Windows: `cmake -G Ninja` builds the nested llama-server with the Visual Studio generator (CUDA install fails, CPU payload ships without llama-server.exe)",
+    "add_labels": [
+      "build",
+      "gpu",
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "severity": "low",
+    "area": "build",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19503,
+    "title": "Linux video input for llama-server models",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19504,
+    "title": "pull: verify GGUF blobs during download to avoid post-pull re-hash latency",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.5
+  },
+  {
+    "number": 19519,
+    "title": "WSL2: GPU memory on NVIDIA RTX Spark N1X laptops is capped at the guest's free RAM",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19529,
+    "title": "`{{ .Function }}` in the qwen2.5 library template renders a Go struct dump instead of JSON, so models misspell tool names and the calls are dropped",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19549,
+    "title": "gemma4: a string argument missing its opening `<|\"|>` is dropped silently (repair keeps the model's closing delimiter)",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19554,
+    "title": "Support Hindsight's decision model, hs-decide-1-flash",
+    "add_labels": [
+      "feature request",
+      "model"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 19566,
+    "title": "MLX support for dense Nemotron / Luciole Safetensors models",
+    "add_labels": [
+      "model",
+      "mlx",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19577,
+    "title": "Ollama fails to terminate idle \"llama-server\" runner at keep_alive expiration",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19597,
+    "title": "Cloud /api/chat returns 400 \"failed to read request body\" at ~32 MiB payload (limit undocumented for /api/chat)",
+    "add_labels": [
+      "cloud",
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19606,
+    "title": "Idea: optional physics/bounds validation for tool-call arguments (offline agent safety)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19621,
+    "title": "Windows: app/updater crashes when more than 512 processes are running",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19623,
+    "title": "Repeated compaction can retain a summary result without its matching call",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19650,
+    "title": "mimo-v2.6: qwen3.5 parser returns `arguments: {}` when the model writes JSON arguments inside `<function=...>`",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19671,
+    "title": "cloud: minimax-m3.1-flash keeps crashing",
+    "add_labels": [
+      "bug",
+      "cloud"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19672,
+    "title": "Cloud: mimo-v2.6-pro:cloud — tool-call flooding storm in agentic sessions (upstream defect; which checkpoint is being served?)",
+    "add_labels": [
+      "bug",
+      "cloud"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 19804,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 19673,
+    "title": "Proposal: add Aetox harness to `ollama launch`",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 19258,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19674,
+    "title": "FEATURE REQUEST: Remove recommended models from Ollama's UI (or create toggle to remove it)",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "feature request",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19675,
+    "title": "pull: an error answer from the blob download host is read as file data and reported as \"max retries exceeded: EOF\"",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19682,
+    "title": "ChatGPT integration: Save & Restart ChatGPT leaves managed Codex daemon using stale model catalog",
+    "add_labels": [
+      "bug",
+      "launch"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19694,
+    "title": "qwen3.5 / qwen3-coder parsers: tool-call arguments corrupted or calls lost depending on content and stream chunking",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19696,
+    "title": "Windows: /api/chat intermittently returns 500 \"chat prompt error\" (wsarecv reset) after ~19 s on long prompts — runner client keep-alive disabled",
+    "add_labels": [
+      "bug",
+      "windows"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19716,
+    "title": "[Bug] ollama.com: previous billing cycle's usage is deleted at renewal; customers can't tell how much of their plan they used",
+    "add_labels": [
+      "bug",
+      "cloud"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19722,
+    "title": "cloud: add Tencent Hy4 flash",
+    "add_labels": [
+      "cloud"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19740,
+    "title": "/v1/systemone: d1-2B runs with a 512 batch, so multi-image requests fail with a misleading \"context length\" error and images are downscaled",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19741,
+    "title": "CI: harden GitHub Actions workflows (permissions, timeouts, pinning, duplicated installers)",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19751,
+    "title": "app/ui: numbered lists rendered during real-time thinking get cut off",
+    "add_labels": [
+      "bug",
+      "app"
+    ],
+    "severity": "low",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.4
+  },
+  {
+    "number": 19757,
+    "title": "macOS: qwen3.8:27b with partial offload plans 18,306 MiB, llama-server reaches 21G and a 24 GB Mac hits critical memory pressure",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 19857,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 19759,
+    "title": "Opt-in way to fail a model load instead of retrying with CPU projector offload",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19762,
+    "title": "Qwen 3.8 system messages moved to start because of template error but Ollama never uses the template",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19767,
+    "title": "Qwen3.8 (qwen35): two agent sessions on the default single slot re-read every prompt from token 0; parallel slots lose part of the prompt cache",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19768,
+    "title": "Duplicate GGUF keys are accepted and the two readers disagree (first-wins vs last-wins)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19773,
+    "title": "Ollama Cloud reports near-zero prompt-cache hits on the first requests of a long resumed session",
+    "add_labels": [
+      "bug",
+      "cloud"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19777,
+    "title": "[Feature Request] Add support for OVHcloud Olala models",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19787,
+    "title": "Linux installer should verify downloaded bundles against the release sha256sum.txt",
+    "add_labels": [
+      "bug",
+      "build"
+    ],
+    "severity": "low",
+    "area": "build",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19789,
+    "title": "Report GPU energy per response in the API metrics",
+    "add_labels": [
+      "api",
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19792,
+    "title": "/v1/chat/completions silently ends the stream (no finish_reason, no [DONE]) when the glimmer parser raises mid-generation — clients report \"stream ended without reason\"",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19804,
+    "title": "[Bug] Cloud: beam returns empty content and no tool_calls on tool-bearing requests (regression ~Nov 19-20)",
+    "add_labels": [
+      "bug",
+      "cloud"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19809,
+    "title": "Feature Request: Hardware-Aware Model Recommendations and Model Comparison",
+    "add_labels": [
+      "feature request",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19815,
+    "title": "Jetson AGX Orin (JetPack 6): every image request crashes with CUDA OOM in `cuMemAddressReserve` (VMM pool) – please build the JetPack runner with `GGML_CUDA_NO_VMM=ON`",
+    "add_labels": [
+      "bug",
+      "gpu"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19818,
+    "title": "Inkling 2: prefix cache recomputes up to 2k tokens per turn because restores must match the cold prefill batch split",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19819,
+    "title": "MLX: Inkling 2 prefix cache is fully evicted past ~64k tokens because the relative-attention prefill peak grows with context",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19820,
+    "title": "MLX: enable relative-attention kernels on Apple M4 Max (same applegpu_g16s as M4 Pro)",
+    "add_labels": [
+      "bug",
+      "amd",
+      "build"
+    ],
+    "severity": "medium",
+    "area": "build",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19823,
+    "title": "Security Clarification: Ollama Cloud Third-Party Inference Providers and Potential Data Exposure",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19827,
+    "title": "ollama launch pi ignores PI_CODING_AGENT_DIR",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19828,
+    "title": "add CLI flag to hide animation",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19829,
+    "title": "qwen3.5 parser: a close tag the model writes as plain text ends thinking early",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": 20440,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19834,
+    "title": "manifest: v2 host encoding does not round-trip when a host contains \"%\"",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19836,
+    "title": "Claude Code button still says “Connect” after restart, and Settings has no Claude model selector.",
+    "add_labels": [
+      "bug",
+      "app",
+      "macos"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": 20532,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19840,
+    "title": "Windows auto-update: taskkill.exe/cmd.exe fail with 0xc0000142 and app is not relaunched (Restart Manager leaves installer attached to a dead console)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 19841,
+    "title": "transfer: checkedDialer dials only the first resolved address, so blob pulls fail when it is unreachable",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19852,
+    "title": "api: function-level tool keys (e.g. `strict`) are still dropped",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19854,
+    "title": "Built-in parsers consume call-shaped output when no tools are declared, losing response content in non-stream mode",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 19857,
+    "title": "MLX runner: support KV-cache quantization (OLLAMA_KV_CACHE_TYPE is ignored); qwen3.8:27b-mlx OOMs at 16K on 24 GB Macs",
+    "add_labels": [
+      "api",
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19859,
+    "title": "A legacy template with `.Response` inside `if…else` panics and returns an empty HTTP 500",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19862,
+    "title": "Feature Request: Add installer option to install as Windows system service (machine-wide, not user login item)",
+    "add_labels": [
+      "feature request",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "install",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19866,
+    "title": "0.40.17 major performance regression (macOS M4 Pro MLX Qwen 3.8 27b)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19877,
+    "title": "Olmo3 parser returns literal `\\u003c` instead of `<` in tool arguments",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19885,
+    "title": "[Bug]: Image marker construction uses O(N²) string operations, costing a CPU-minute for a small request",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19886,
+    "title": "MLX runner: saved history grows past physical RAM once macOS starts swapping (0.40.17, 64 GB Mac: 23 GB to 70 GB in 13 minutes)",
+    "add_labels": [
+      "bug",
+      "memory",
+      "performance"
+    ],
+    "severity": "high",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19887,
+    "title": "[Performance] Qwen3.8 Flash-Next and Hermes Agent on DGX Spark — benchmark results and optimization opportunities",
+    "add_labels": [
+      "thinking",
+      "performance",
+      "gpu",
+      "top"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19889,
+    "title": "cmd/bench: rubric scoring mode for open-ended generated answers (beyond -decision)?",
+    "add_labels": [
+      "feature request",
+      "good first issue"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19891,
+    "title": "MLX runner: prefix-cache snapshots on qwen3.8-flash-next (qwen4_exp) are paged out but never evicted; memory grows ~0.6 GiB per distinct prompt, no tools",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19899,
+    "title": "[Windows][ROCm][RX 7800 XT] High host RAM usage from mapped model pages after 100% GPU offload (Ollama 0.40.18)",
+    "add_labels": [
+      "bug",
+      "windows",
+      "gpu",
+      "amd"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19902,
+    "title": "[Bug]: Laguna parser drops tool-call arguments when the value contains a `<tool_call>` opener",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19905,
+    "title": "phi4 crashes at load with OLLAMA_KV_CACHE_TYPE=q8_0 on Metal (abort in ggml_hash_find_or_insert)",
+    "add_labels": [
+      "bug",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19911,
+    "title": "[Bug]: `/api/chat` with an image returns HTTP 400 when message text contains `[img-`",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19918,
+    "title": "0.40.18 regression (Windows, ROCm): json_schema requests fail mid-load with \"Unexpected empty grammar stack after accepting piece: @ (31)\" and return HTTP 200 with an empty body",
+    "add_labels": [
+      "bug",
+      "vulkan",
+      "windows"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19920,
+    "title": "Add support for Tencent WePocketModel (WePM)",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19925,
+    "title": "`/v1/messages` silently drops a valid text/plain `document` block and returns HTTP 200",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 19927,
+    "title": "DGX Spark: upgrading Ollama 0.34.4 → 0.40.18 makes multiple models unstable and eventually freezes the entire system",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19930,
+    "title": "Download arrow in model picker does not start download",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19931,
+    "title": "How does Ollama calculate its public model pull/download counts?",
+    "add_labels": [
+      "question",
+      "ollama.com"
+    ],
+    "severity": "low",
+    "area": "question",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19933,
+    "title": "Ollama install script breaks any linux who's PC doesnt have GPU that supports latest driver",
+    "add_labels": [
+      "bug",
+      "install"
+    ],
+    "severity": "low",
+    "area": "install",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 19934,
+    "title": "Mid-stream llama-server errors are dropped in Completion(), so a decode failure (e.g. Metal OOM) returns HTTP 200 with a zero-value body on every endpoint",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19935,
+    "title": "[Bug]: FunctionGemma parser splits at `<end_function_call>` inside an `<escape>`-quoted string, returning a nameless tool call",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19941,
+    "title": "launch: proposal to support Morningstar CLI",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19942,
+    "title": "`/api/chat` truncation re-renders and re-tokenizes the whole remaining history once per dropped message",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19945,
+    "title": "Invalid request option types return HTTP 500 instead of HTTP 400",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19947,
+    "title": "/v1/messages: tool_result messages reach the template without a tool name",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19948,
+    "title": "deepseek3 parser: content starts with the newlines after </think> when they arrive in their own chunk",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19949,
+    "title": "`/v1/systemone`: autotrust-decision models ignore noul `criteria` and score level texts",
+    "add_labels": [
+      "bug",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19950,
+    "title": "Apps page shows Claude Desktop as Claude Code",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.4
+  },
+  {
+    "number": 19952,
+    "title": "mlxrunner: chat follow-ups on hybrid models re-read up to 8k tokens",
+    "add_labels": [
+      "bug",
+      "mlx"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19955,
+    "title": "cogito parser: content starts with the newlines after </think> when they arrive in their own chunk",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19957,
+    "title": "Question: provider-side admission for external GPU workload coordination",
+    "add_labels": [
+      "thinking",
+      "question",
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19960,
+    "title": "/v1/chat/completions logprobs leave out top_logprobs when none are requested",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19962,
+    "title": "MLX runner over-evicts saved history on 64 GB Mac: long chat keeps only the first 8191 tokens with ~17 GiB free (0.40.18)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19965,
+    "title": "`max_tokens: 0` on `/v1/completions` generates text instead of returning an empty completion",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19967,
+    "title": "gemma4:12b: thinking does not terminate on some GSM8K problems; `content` empty even at max_tokens 8192 (OpenAI API)",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19971,
+    "title": "Fixed 30 s GPU bootstrap discovery timeout silently falls back to CPU when libraries are cold on a network filesystem",
+    "add_labels": [
+      "bug",
+      "performance"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19972,
+    "title": "Manifest fetch for a large model stays stuck across dozens of client retries; only a server restart unblocks it",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 19973,
+    "title": "install.sh: NVIDIA card without its driver plus AMD integrated graphics gets the ROCm bundle and no NVIDIA driver setup",
+    "add_labels": [
+      "bug",
+      "amd",
+      "api",
+      "build",
+      "docker",
+      "nvidia",
+      "windows"
+    ],
+    "severity": "medium",
+    "area": "build",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 19975,
+    "title": "[Bug]: Qwen3-Coder, OLMo3 and OLMo3-Think renderers drop later system messages from the prompt",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19978,
+    "title": "Support for GigaChat4",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19982,
+    "title": "Website: Model search on ollama.com should rank title matches above description matches",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": 16685,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19985,
+    "title": "inkling2 with `think: false` discards the model's effort-0 thought frame, so a small `num_predict` returns empty content",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 19994,
+    "title": "MLX: long conversations lose their restore points with free memory, because retention counts the live KV cache three times",
+    "add_labels": [
+      "bug",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 19995,
+    "title": "mlx: reduce threadgroup synchronization in the Inkling 2 Mini attention prologue",
+    "add_labels": [],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.4
+  },
+  {
+    "number": 19996,
+    "title": "`ollama ps` / `/api/ps` under-reports model SIZE and shows \"100% GPU\" for a model that doesn't fit in VRAM (Windows, RTX 5070 Ti)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 19997,
+    "title": "`phi4-mini`: malformed JSON (missing closing `}` and `,`) when rendering multi-turn `tool_calls` history",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20003,
+    "title": "mlxrunner: avoid a Gemma 4 attention normalization layout copy",
+    "add_labels": [
+      "build",
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.8
+  },
+  {
+    "number": 20004,
+    "title": "mlxrunner: reduce time to first response in warm Gemma 4 MTP chat",
+    "add_labels": [
+      "build",
+      "api",
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 20005,
+    "title": "OpenAI-compat endpoint: wrong-typed `messages` returns raw Go decoder output instead of the validator's error format (low severity, error text only)",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20006,
+    "title": "Request priority: let an interactive chat go ahead of batch requests on the same server",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20018,
+    "title": "`ollama launch openclaw` replaces a JSON5 openclaw.json, like the example in OpenClaw's docs, with a file holding only the Ollama keys",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20020,
+    "title": "CLI speech streaming fails to emit completed paragraphs before EOF when input uses CRLF line endings",
+    "add_labels": [
+      "cli",
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20022,
+    "title": "gemma4: a tool call written as `call:name({})` is dropped (name keeps the `(`, args fail on the `)`)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20028,
+    "title": "MLX /api/embed changes embedding vectors when truncation splits a UTF-8 character",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20030,
+    "title": "`ollama push` retries an accepted upload part with the same range and fails with 404",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 20041,
+    "title": "MLX runner: configurable hard limit for prompt/prefix cache memory (darwin)",
+    "add_labels": [
+      "api",
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20042,
+    "title": "Update Ollama's chat-completions compatibility matrix for log probabilities and keep_alive",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20047,
+    "title": "glm-4.7-flash:latest  errror on Ollama 4.19",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 20065,
+    "title": "LFM2 tool-list rendering copies the growing system prompt once per tool",
+    "add_labels": [],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 20071,
+    "title": "README: Misplaced entries in Community Integrations",
+    "add_labels": [
+      "documentation"
+    ],
+    "severity": "low",
+    "area": "docs",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20078,
+    "title": "[Ollama Cloud] gemma4:31b often reports zero cached tokens after a transient suffix is removed, despite a long shared prefix",
+    "add_labels": [
+      "bug",
+      "cloud"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 20004,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20096,
+    "title": "Desktop ModelPicker sends unmatched search queries and local model names to ollama.com before cloudDisabled filtering",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20097,
+    "title": "CLI /set nohistory still buffers prompts in memory and persists them if history is re-enabled in the same session",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20114,
+    "title": "Default --fit free-VRAM target (1024 MiB) puts layers on the CPU on 4 GB GPUs even when the model fits (1.6× slower)",
+    "add_labels": [
+      "bug",
+      "performance"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20121,
+    "title": "`ollama launch chatgpt` leaves openai_base_url in ~/.codex/config.toml permanently; Codex app hangs on \"Reconnecting… waiting for network\" whenever Ollama is not running",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20130,
+    "title": "MLX runner stopped by the scheduler never exits; untracked process holds 99–145 GB until macOS kills it (0.40.19)",
+    "add_labels": [
+      "bug",
+      "performance"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20141,
+    "title": "Qwen2.5-Coder 7B warm-up crashes with bundled CUDA 13 but passes with CUDA 12.8 on RTX 3080 Ti Laptop (WSL2, Ollama 0.40.19)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20153,
+    "title": "Runner heap grows without bound under short text-only /api/chat requests (qwen3.5:2b with mmproj, macOS, 0.40.19)",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20161,
+    "title": "Ollama Cloud: intermittent prompt cache drops with concurrent sessions",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": 17223,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20164,
+    "title": "Add OMega (omega-harness) to `ollama launch`",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20166,
+    "title": "inkling-2-mini fails to load on 16 GB GPU: memory fitting ignores DFlash draft model and vision projector (cudaMalloc OOM)",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 20582,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20168,
+    "title": "Request for Ollama LTR versions",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "feature request",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20169,
+    "title": "Qwen 3.5 parser emits an extra tool call when thinking text spans chunks",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20170,
+    "title": "Unable to pull MLX models from huggingface",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20175,
+    "title": "MLX runner: intermittent panic in qwen4_exp PLE lookup — \"Qwen PLE row ID -1081590231 outside [0,160003584)\"",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20177,
+    "title": "mlxrunner: load check counts host-backed Qwen 4 PLE tables, so qwen4:35b-a3b-nvfp4 is refused on 32 GB Macs",
+    "add_labels": [
+      "bug",
+      "performance"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20180,
+    "title": "Test every OpenAI- and Anthropic-compatible endpoint with the same model outputs",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20181,
+    "title": "openai: /v1/responses drops assistant text when the turn has tool calls",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20187,
+    "title": "qwen4:35b-a3b on a 16 GB CUDA card with experts spilled to RAM: `draft_num_predict 2` decodes 27% (code) / 13% (chat) faster than MTP off; the packaged 4 ties off on code, is 17% slower on chat and up to 32% slower on first-seen prompts",
+    "add_labels": [
+      "performance"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20191,
+    "title": "qwen3-embedding: inputs that aren't NFC-normalized get different embeddings (Bengali, Hindi, Punjabi, accented Latin)",
+    "add_labels": [
+      "bug",
+      "amd",
+      "windows",
+      "nvidia"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20194,
+    "title": "launch: Codex /model loses reasoning levels after shared metadata timeout",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20198,
+    "title": "docs: development.md doesn't mention building the UI before go test on macOS/Windows",
+    "add_labels": [
+      "bug",
+      "documentation",
+      "good first issue"
+    ],
+    "severity": "low",
+    "area": "docs",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20204,
+    "title": "Feature request: surface generation throughput (tokens/sec) in the desktop app chat UI",
+    "add_labels": [
+      "feature request",
+      "app"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20205,
+    "title": "Config recommendations regarding \"persist inactive conversation caches\"",
+    "add_labels": [
+      "question",
+      "mlx"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20206,
+    "title": "qwen4: landscape images are misread on both the MLX and llama.cpp runners; square and portrait images work",
+    "add_labels": [
+      "api",
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20208,
+    "title": "Add an authentication warning to the FAQ’s proxy and tunnel examples",
+    "add_labels": [
+      "documentation"
+    ],
+    "severity": "low",
+    "area": "docs",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20209,
+    "title": "inkling-2-mini (MLX): prompt cache never reused between turns; think=false leaks hidden tokens into output",
+    "add_labels": [
+      "build",
+      "bug",
+      "gpu",
+      "mlx"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20212,
+    "title": "not working in terminal with qwen3.8:27b installed",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20219,
+    "title": "Cold model load ~2x slower on 0.40.21 vs 0.40.19 (direct-IO loader, DGX Spark, 81 GB MoE model)",
+    "add_labels": [
+      "bug",
+      "performance"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20220,
+    "title": "Request: Host qwen4 (qwen4:35b-a3b) on Ollama Cloud",
+    "add_labels": [
+      "cloud",
+      "model",
+      "ollama.com"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20225,
+    "title": "macOS Desktop Web Search exceeds local model context limit and returns HTTP 400",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20227,
+    "title": "With OLLAMA_NUM_PARALLEL>1, a conversation moves between slots, and hybrid/SWA models re-process the whole prompt each time",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20230,
+    "title": "Qwen4: normal-EOS response without </think> is returned entirely as thinking",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20232,
+    "title": "MAcOS brew installer lacks support for not MLX models",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "install",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20234,
+    "title": "MLX runner: JSON schema format allows unbounded whitespace (no max_whitespace_cnt)",
+    "add_labels": [
+      "bug",
+      "tools"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20244,
+    "title": "ollama pull: a stalled part discards everything it downloaded in that attempt (HTTP/1.1 connections)",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20246,
+    "title": "\"ollama launch deepseek\" convenience shortcut",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "tools",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20247,
+    "title": "ollama launch deepseek-harness fails to configure",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20250,
+    "title": "Littlebit 2 implementation",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20254,
+    "title": "Do decision models (/v1/systemone) honor OLLAMA_NUM_PARALLEL?",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20266,
+    "title": "ministral-3:3b tool parser returns HTTP 500 (\"invalid character '\\t' in string literal\") on tab-indented code edits",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20288,
+    "title": "Successive Ollama Launch Hermes runs hang trying to restart gateway which stays in foreground",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20292,
+    "title": "Windows + ROCm (gfx1151): GPU hang / TDR and BSOD with speculative decoding (draft/MTP) and num_ctx >= 128k; runner dies with 0xc0000409",
+    "add_labels": [
+      "api",
+      "bug",
+      "windows",
+      "gpu"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20295,
+    "title": "Qwen 4 : 512.0 MiB overhead on 36 gb Mac",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20298,
+    "title": "/api/generate re-tokenizes prompt + full response on every request to fill the deprecated context field",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20300,
+    "title": "/api/tags re-reads and re-parses every model from disk on every call",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20319,
+    "title": "Qwen tool call parsing fails on NUL (U+0000) in arguments — entire response rejected",
+    "add_labels": [
+      "bug",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20322,
+    "title": "app/tools & auth: add behavioral unit tests for web fetch, web search, and auth paths",
+    "add_labels": [
+      "api",
+      "bug",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20334,
+    "title": "Scheduler over-predicts a second model and evicts a fitting resident model on Strix Halo (gfx1151), even though `system_limited=false`",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20348,
+    "title": "Document DRAFT Modelfile instruction and allow model references (e.g. hf.co/...)",
+    "add_labels": [
+      "feature request",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20349,
+    "title": "[Bug] Loading a model never verifies its blobs: a corrupted blob serves wrong output silently",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20357,
+    "title": "Codex compaction with inkling-2-mini often fails with HTTP 500 after Ollama's internal retry",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 20378,
+    "title": "macOS app hangs on launch: main thread blocked mounting an SMB login item (LSSharedFileListItemResolve → NetFSMountURLSync)",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20379,
+    "title": "macOS app silently falls back to empty default models dir when OLLAMA_MODELS volume mounts after login",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20398,
+    "title": "Decode throughput drops ~43% with 3+ concurrent requests when slots are non-contiguous; consider enabling --kv-unified by default when OLLAMA_NUM_PARALLEL > 1",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": 17024,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20402,
+    "title": "MLX runner: concurrent requests to qwen4:35b-a3b-nvfp4 (OLLAMA_NUM_PARALLEL=4) see garbled context; a single request is fine",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20412,
+    "title": "Try the last successful GPU backend first on daemon restart",
+    "add_labels": [
+      "api",
+      "bug",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 20425,
+    "title": "mlxrunner: DFlash2 confidence cut barely trims drafts at low non-zero temperature (qwen4 dflash2 slower than plain qwen4 at temperature 0.2)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20431,
+    "title": "no me puedo instalar ollama de forma local",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "install",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20435,
+    "title": "Does Ollama support an enforceable combined physical memory budget on AMD APUs?",
+    "add_labels": [
+      "bug",
+      "api",
+      "amd"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20440,
+    "title": "Qwen4-35B-A3B: thinking/content split at first </think> when model writes the marker mid-reasoning",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20444,
+    "title": "[Bug] [InferHunt] OLMo3 silently corrupts multibyte UTF-8 in tool-call arguments",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20445,
+    "title": "[Bug] [InferHunt] Qwen3-VL thinking parser returns answers in the thinking field when think=false",
+    "add_labels": [
+      "bug",
+      "api",
+      "cli"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20447,
+    "title": "[Bug] [InferHunt] FunctionGemma parser panics on multiline string arguments containing a closing brace before a newline",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "high",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20448,
+    "title": "[Bug] [InferHunt] DeepSeek3 parser misclassifies final answers as thinking after tool results",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20449,
+    "title": "[Bug] [InferHunt] OLMo3 tool parser panics on quoted dictionary keys beginning with a colon",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20451,
+    "title": "[Bug] [InferHunt] Glimmer drops namespaced tool calls at implicit assistant message boundaries",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20452,
+    "title": "[Bug] [InferHunt] DeepSeek V4.1 parser loses precision in large integer tool arguments",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20454,
+    "title": "[Bug] [InferHunt] FunctionGemma parser can corrupt the next tool name when prose and multiple calls share a chunk",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "high",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20456,
+    "title": "[Bug] [InferHunt] Cohere parser misclassifies answers as thinking after an empty assistant prefill",
+    "add_labels": [
+      "bug",
+      "thinking",
+      "ollama.com"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20462,
+    "title": "[Bug] [InferHunt] `template.collate()` drops `ToolCalls` from subsequent consecutive assistant messages",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20468,
+    "title": "Cloud usage API: add per-API-key breakdown (`group_by=key`)",
+    "add_labels": [
+      "feature request",
+      "good first issue"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20469,
+    "title": "Ollama unable to load model, it keep Loading ...",
+    "add_labels": [
+      "bug",
+      "windows",
+      "nvidia",
+      "intel",
+      "ollama.com"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20470,
+    "title": "EOL/unsupported dependency pins (found with eolaudit)",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20474,
+    "title": "ci: test.yaml caches are only saved on PR refs, so PRs cannot share them",
+    "add_labels": [
+      "api",
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20475,
+    "title": "Add an \"About\" section to the desktop app showing the current build and a \"Check for updates\" button",
+    "add_labels": [
+      "bug",
+      "cli",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20481,
+    "title": "Falling Back To CPU",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20482,
+    "title": "Default landing page change.",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20487,
+    "title": "What is the latest Ollama version compatible with unmodified Windows 7 SP1 x64?",
+    "add_labels": [
+      "bug",
+      "amd",
+      "windows"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20495,
+    "title": "Record the upstream source of library models",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20509,
+    "title": "OpenAI streaming usage reports zero throughput for sub-millisecond evaluations",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20517,
+    "title": "MLX runner: DFlash2 models drop the whole prefix cache on any small rewind once the prompt passes the draft's sliding window (qwen4:35b-a3b-dflash2-nvfp4)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20522,
+    "title": "cloud API Responses API returns `function_call` for a `custom` tool instead of `custom_tool_call`",
+    "add_labels": [
+      "bug",
+      "api"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20528,
+    "title": "Model request: Terminus 1 (1.7B multilingual, spark2_5)",
+    "add_labels": [
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "model",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20529,
+    "title": "Claude Desktop: Connect never succeeds when cloud models are off, so the model picker never appears",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20531,
+    "title": "Combining response_format with tools prevents tool calls and forces a final answer",
+    "add_labels": [
+      "bug",
+      "thinking",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20532,
+    "title": "Answer Claude Code's auto-mode safety check (safeguards / safeguard_results) with a local model",
+    "add_labels": [
+      "bug",
+      "cli",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20535,
+    "title": "Objective-C .m and .mm and C++ .cxx files rejected when uploading files",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20541,
+    "title": "ollama launch shows a raw HEAD EOF when the local connection drops at startup",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20548,
+    "title": "ollama.com: signing in from the app lands on /download instead of a confirmation or account page",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20549,
+    "title": "ollama.com and app: favorites / saved models",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "docs",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20554,
+    "title": "app: \"A newer version of <model> is available\" keeps showing although the model matches the registry",
+    "add_labels": [
+      "bug",
+      "app",
+      "windows",
+      "ollama.com"
+    ],
+    "severity": "low",
+    "area": "app",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20555,
+    "title": "app: switching model during a chat leaves empty replies, hides the first message, and doesn't show which model answered",
+    "add_labels": [
+      "bug",
+      "thinking"
+    ],
+    "severity": "low",
+    "area": "app",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20576,
+    "title": "MLX runner: a long request evicts the saved history of both thinking modes before it reaches disk, so the next think on/off switch re-reads the prompt (qwen4)",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20578,
+    "title": "gemma4: tool call dropped when the model writes an extra `<|\"|>` before the closing brackets",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20580,
+    "title": "gemma4 renderer drops tool-schema `pattern` (all levels) and `enum`/`description` on properties inside array<object> items",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "rendering",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20582,
+    "title": "inkling-2-mini fails to start with CUDA out-of-memory error during KV cache allocation (8GB VRAM + 32GB RAM)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": 20655,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20594,
+    "title": "MLX: panic \"speculation: cache restore to N failed\" when prefilling large prompts (qwen4_moe)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20598,
+    "title": "openai: reasoning_effort \"xhigh\" still rewritten to \"max\" (HTTP 500) on Qwen4 GGUFs when Go metadata read fails (v0.40.22)",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20600,
+    "title": "Model request: Add Clef 2 to Ollama Cloud",
+    "add_labels": [
+      "model"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20608,
+    "title": "qwen3-coder: tool call written after text, without `<tool_call>`, is returned as content",
+    "add_labels": [
+      "bug",
+      "cli",
+      "api"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20617,
+    "title": "Support more types for d1-2B and d1-Omni-2B",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20619,
+    "title": "0.40.23: qwen3:32b fails to load on GTX 1060 (Pascal, sm_61) with \"CUDA error: too many resources requested for launch\"; 0.40.22 works",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20624,
+    "title": "CPU: Generic Haswell backend uses slow PDEP for IQ1 on AMD Zen 2",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20628,
+    "title": "Intermittent CUDA failure running nemotron-3-nano:4b on DGX Spark",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": 20655,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20632,
+    "title": "Request handler hangs forever (fd leaks in CLOSED) when the client gives up while the request is queued behind another model's load",
+    "add_labels": [
+      "bug",
+      "thinking"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20636,
+    "title": "fs/gguf: GGUFs with GGML_TYPE_F8_E4M3 (type 43) are rejected — \"unsupported tensor ... size overflows\"",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20637,
+    "title": "NVFP4/FP8 GGUFs without per-tensor .scale tensors no longer load: \"requires a weight scale ... re-convert the model\"",
+    "add_labels": [
+      "bug",
+      "model",
+      "compatibility"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20654,
+    "title": "Error: prediction aborted, token repeat limit reached",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.8
+  },
+  {
+    "number": 20655,
+    "title": "Intermittent CUDA crash in `fattn-mma-f16.cuh` on RTX 5060 Laptop; `OLLAMA_FLASH_ATTENTION=0` does not reliably disable flash attention",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20666,
+    "title": "Windows uninstaller (unins000.exe) never finishes: repeats taskkill + `timeout 5` hundreds of times ([UninstallRun] entries lack RunOnceId)",
+    "add_labels": [
+      "bug",
+      "windows"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20669,
+    "title": "Qwen3.8:27b-mlx no longer works on 24gb Macbook",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.6
+  },
+  {
+    "number": 20671,
+    "title": "Unquoted autostart path on Windows (CWE-428) causes \"How do you want to open this file?\" at login",
+    "add_labels": [
+      "bug",
+      "windows"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20691,
+    "title": "gemma4:31b: llama-server segfaults (signal 139) during generation on Radeon 890M (gfx1150, ROCm), text-only prompts",
+    "add_labels": [
+      "bug",
+      "amd",
+      "gpu",
+      "networking",
+      "memory",
+      "vulkan",
+      "wsl"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20704,
+    "title": "Blob and manifest writes lack fsync before rename, leaving 0-byte files after power loss that break delete and GC",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20712,
+    "title": "muse-glimmer-1.5 image requests fail with HTTP 500 or token repetition on RTX 4090 (Windows 11, Ollama 0.40.25)",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 20715,
+    "title": "Windows installer launches Ollama after silent updates (missing skipifsilent in app/ollama.iss)",
+    "add_labels": [
+      "bug",
+      "windows"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20717,
+    "title": "Feature request: Native text-to-image support via an integrated sdcpp backend (mirroring the llamacpp design)",
+    "add_labels": [
+      "feature request"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20719,
+    "title": "Embedding normalization silently returns zeros when finite values overflow the float32 sum",
+    "add_labels": [
+      "bug",
+      "api",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": 20028,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20721,
+    "title": "Audio transcription adds a space before punctuation at clip boundaries",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20738,
+    "title": "Support Strands Decider v2 (Gemma 4 token readout) on the MLX engine",
+    "add_labels": [
+      "build",
+      "api",
+      "cli"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20740,
+    "title": "App: renaming a chat erases the contents of its attached files and images",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20743,
+    "title": "harmony: parser keeps an unused copy of the whole streamed output",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "thinking",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20744,
+    "title": "Prioritize open-source coding agents in the documentation",
+    "add_labels": [
+      "question"
+    ],
+    "severity": "low",
+    "area": "docs",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20751,
+    "title": "Linux ROCm/CUDA iGPU: use_mmap: true ignored (always --load-mode dio), and memory accounting drops host-resident model buffers at full offload",
+    "add_labels": [
+      "bug",
+      "amd",
+      "api"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20753,
+    "title": "Ctrl + K at the start of the prompt cuts a letter from the placeholder text and inserts a newline",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20755,
+    "title": "larger models crash on load with 0xc0000409 / \"CUDA error: shared object initialization failed\" (regression from 0.40.21, Windows)",
+    "add_labels": [
+      "bug",
+      "amd",
+      "gpu",
+      "windows"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": 20655,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20761,
+    "title": "RTX 3080 Ti Laptop + muse-glimmer-1.5 (IQ3_S) crashes at load with illegal instruction / 0xc0000409 on Ollama 0.40.25 (cuda_v12)",
+    "add_labels": [
+      "bug",
+      "windows"
+    ],
+    "severity": "medium",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": true,
+    "confidence": 0.7
+  },
+  {
+    "number": 20764,
+    "title": "App: editing a message replaces attachments that share a file name",
+    "add_labels": [
+      "bug"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.9
+  },
+  {
+    "number": 20767,
+    "title": "App: attached .docx files are never read; the model gets \"[Binary file]\"",
+    "add_labels": [
+      "bug",
+      "cli"
+    ],
+    "severity": "medium",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20769,
+    "title": "mlxrunner/tokenizer: BPE encode spends most of its time hashing strings",
+    "add_labels": [
+      "thinking",
+      "good first issue"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
+  },
+  {
+    "number": 20773,
+    "title": "App: text files saved as UTF-16 or Windows-1252 reach the model as \"[Binary file]\"",
+    "add_labels": [
+      "bug",
+      "cli",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "cli",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20776,
+    "title": "Support importing KZ22 (.kz) checkpoints that restore to an existing GGUF",
+    "add_labels": [
+      "question",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.8
+  },
+  {
+    "number": 20782,
+    "title": "mistral-5-nano: library page advertises image input, but all tags are text-only",
+    "add_labels": [
+      "bug",
+      "needs more info"
+    ],
+    "severity": "low",
+    "area": "api",
+    "duplicate_of": null,
+    "needs_repro": false,
+    "confidence": 0.7
   }
 ]

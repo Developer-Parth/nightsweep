@@ -1,9 +1,9 @@
 {
   "version": 1,
   "repo": "ollama/ollama",
-  "status": "running",
+  "status": "completed",
   "startedAt": "2026-12-22T00:42:53.072Z",
-  "updatedAt": "2026-12-22T06:20:36.930Z",
+  "updatedAt": "2026-12-22T06:50:36.960Z",
   "sweep": 5,
   "cursorUpdatedAt": "2026-12-22T02:23:48Z",
   "triaged": {

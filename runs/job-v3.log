@@ -17,3 +17,7 @@
 2026-12-22T12:08:36+05:30 triage failed number=18948 error=timeout_after_180000ms:_triage_#18948
 2026-12-22T12:11:36+05:30 triage failed number=13093 error=timeout_after_180000ms:_triage_#13093
 2026-12-22T12:14:36+05:30 triage failed number=18835 error=timeout_after_180000ms:_triage_#18835
+2026-12-22T12:17:36+05:30 triage failed number=18858 error=timeout_after_180000ms:_triage_#18858
+2026-12-22T12:20:36+05:30 triage failed number=14601 error=timeout_after_180000ms:_triage_#14601
+2026-12-22T12:20:36+05:30 sweep done sweep=5 triaged_this_sweep=8 total_steps=524
+2026-12-22T12:20:36+05:30 shift complete steps=524 issues=524 report=reports/morning-report.md
