@@ -35,11 +35,11 @@ const values = {
   RUN_END: `${runEnd} IST`,
   LAST_TRIAGE: `${lastTriage} IST`,
   OTHER_HONEST_GAP:
-    "The model is qwen2.5:3b on a shared 4-CPU runner, because the shift has to run free and unattended. " +
-    "It is built for a small model on a cheap box, not for the best possible verdict: a larger model would " +
-    "triage more accurately and cost more per issue. The first block of this run also went quiet after 200 " +
-    "issues, because a since-cursor on the issue list starved the backlog; that is fixed here, and the log " +
-    "now carries a sweep line every five minutes for the whole span."
+    "The model is qwen2.5:3b on a shared 4-CPU runner, chosen because the shift has to run free and " +
+    "unattended. It sorts a queue; it does not replace a maintainer's judgement. And this is the third " +
+    "block: the two before it failed, one starved by its own since-cursor and one hung inside a model " +
+    "call, and both logs are still in the repository, because a run that hides its own failures is not " +
+    "worth trusting."
 };
 
 let doc = readFileSync(DOC, "utf8");
