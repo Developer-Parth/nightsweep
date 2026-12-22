@@ -3,7 +3,7 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-22T00:42:53.072Z",
-  "updatedAt": "2026-12-22T02:49:50.691Z",
+  "updatedAt": "2026-12-22T02:57:55.530Z",
   "sweep": 2,
   "cursorUpdatedAt": "2026-12-21T23:12:29Z",
   "triaged": {
@@ -255,6 +255,29 @@
       ],
       "at": "2026-12-22T02:06:09.483Z",
       "ms": 10311
+    },
+    "7125": {
+      "number": 7125,
+      "title": "openai: support max_completion_tokens due to deprecation of max_tokens",
+      "url": "https://github.com/ollama/ollama/issues/7125",
+      "author": "codefromthecrypt",
+      "labels": [
+        "api",
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue looks like a feature request. I'll add the 'api' label. Let me know if you have more details or if you think it should be a different type of issue.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly a feature request related to the API and does not contain steps to reproduce or expected/actual behavior.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T02:56:29.701Z",
+      "ms": 18377
     },
     "8297": {
       "number": 8297,
@@ -648,6 +671,28 @@
       "at": "2026-12-22T01:17:52.051Z",
       "ms": 56674
     },
+    "13940": {
+      "number": 13940,
+      "title": "Linux: automatic update.",
+      "url": "https://github.com/ollama/ollama/issues/13940",
+      "author": "schoenid",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "tools",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue about automatic updates seems to be related to an existing request. Do you mind checking if this is a duplicate of another issue?",
+      "confidence": 0.7,
+      "reason": "The issue is about adding automatic updates, which is a common feature request and may already have been discussed in another issue.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T02:50:59.725Z",
+      "ms": 17385
+    },
     "14156": {
       "number": 14156,
       "title": "FP8 (F8_E4M3) tensor type support for text models",
@@ -1019,6 +1064,26 @@
       "at": "2026-12-22T02:40:38.932Z",
       "ms": 13785
     },
+    "16922": {
+      "number": 16922,
+      "title": "ollama.com Anthropic-compatible /v1/messages endpoint does not accept x-api-key authentication",
+      "url": "https://github.com/ollama/ollama/issues/16922",
+      "author": "natesilva",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue sounds like it's related to how the Anthropic-compatible API endpoint handles authentication. I've noted it and will review it as soon as I can. Meanwhile, if you're able to provide more details or test cases, it would help in resolving the issue more efficiently.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about authentication on the Anthropic-compatible endpoint, and the provided steps and details make it understandable and reproducible.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:51:40.495Z",
+      "ms": 17612
+    },
     "17131": {
       "number": 17131,
       "title": "Streaming handlers (generate/chat/push) leak goroutines and runner semaphore slots on client disconnect",
@@ -1296,6 +1361,26 @@
       "tools": [],
       "at": "2026-12-22T02:25:42.947Z",
       "ms": 12903
+    },
+    "18252": {
+      "number": 18252,
+      "title": "qwen2.5-coder:3b-instruct q2_K / q3_K_S / q3_K_M / q3_K_L library artifacts are functionally broken (0% on code tasks; sibling quants unaffected)",
+      "url": "https://github.com/ollama/ollama/issues/18252",
+      "author": "aditi-p31",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue involves functionality issues with a specific Qwen2.5-Coder library artifact. I’ll move your issue to be reviewed by the team. Please rest assured your feedback is valuable.",
+      "confidence": 0.8,
+      "reason": "The issue details a broken library artifact with reproducible steps and clear impact.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:51:22.882Z",
+      "ms": 23155
     },
     "18349": {
       "number": 18349,
@@ -1757,6 +1842,27 @@
       "at": "2026-12-22T01:28:44.058Z",
       "ms": 33527
     },
+    "19804": {
+      "number": 19804,
+      "title": "[Bug] Cloud: beam returns empty content and no tool_calls on tool-bearing requests (regression ~Nov 19-20)",
+      "url": "https://github.com/ollama/ollama/issues/19804",
+      "author": "jbwhaley",
+      "labels": [
+        "bug",
+        "cloud"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue might be related to a change in the `beam` model. Could you please try a minimal repro to confirm the issue? Thanks!",
+      "confidence": 0.7,
+      "reason": "The issue described seems to be a regression in the `beam` model behavior, likely related to changes behind the scenes.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:55:11.278Z",
+      "ms": 28461
+    },
     "19818": {
       "number": 19818,
       "title": "Inkling 2: prefix cache recomputes up to 2k tokens per turn because restores must match the cold prefill batch split",
@@ -1776,6 +1882,27 @@
       "tools": [],
       "at": "2026-12-22T02:48:20.151Z",
       "ms": 18873
+    },
+    "19819": {
+      "number": 19819,
+      "title": "MLX: Inkling 2 prefix cache is fully evicted past ~64k tokens because the relative-attention prefill peak grows with context",
+      "url": "https://github.com/ollama/ollama/issues/19819",
+      "author": "yagop",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "tools",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I need more details to understand this issue. Please provide steps to reproduce and the expected behavior.",
+      "confidence": 0.9,
+      "reason": "The issue description is clear and relevant, but lacks specific steps to reproduce and expected vs. actual behavior.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:57:55.530Z",
+      "ms": 19536
     },
     "19836": {
       "number": 19836,
@@ -1971,6 +2098,27 @@
       "at": "2026-12-22T02:42:16.453Z",
       "ms": 29578
     },
+    "19949": {
+      "number": 19949,
+      "title": "`/v1/systemone`: autotrust-decision models ignore noul `criteria` and score level texts",
+      "url": "https://github.com/ollama/ollama/issues/19949",
+      "author": "saveso",
+      "labels": [
+        "bug",
+        "thinking"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to how the `autotrust-decision` models handle criteria information. Please ensure your body includes the steps to reproduce, version, and expected vs. actual behavior.",
+      "confidence": 0.8,
+      "reason": "The issue appears to be related to how the AutoTrust decision models process certain parameters, and the provided steps suggest the issue can be reproduced.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:54:42.815Z",
+      "ms": 24752
+    },
     "19952": {
       "number": 19952,
       "title": "mlxrunner: chat follow-ups on hybrid models re-read up to 8k tokens",
@@ -1991,6 +2139,70 @@
       "tools": [],
       "at": "2026-12-22T02:28:26.199Z",
       "ms": 15777
+    },
+    "19957": {
+      "number": 19957,
+      "title": "Question: provider-side admission for external GPU workload coordination",
+      "url": "https://github.com/ollama/ollama/issues/19957",
+      "author": "alosistudio-one",
+      "labels": [
+        "thinking",
+        "question",
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I understand your question about coordinating external GPU workloads. Could you provide more details on your current implementation or any specific use case?",
+      "confidence": 0.8,
+      "reason": "The issue is about a feature request related to API, and the body provides context and a specific use case.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:53:47.554Z",
+      "ms": 10130
+    },
+    "19962": {
+      "number": 19962,
+      "title": "MLX runner over-evicts saved history on 64 GB Mac: long chat keeps only the first 8191 tokens with ~17 GiB free (0.40.18)",
+      "url": "https://github.com/ollama/ollama/issues/19962",
+      "author": "pstanley001",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is a bug where the cache is being evicted too aggressively. Please provide more details if you can reproduce this issue.",
+      "confidence": 0.7,
+      "reason": "The issue is clearly described and related to a bug in the cache eviction logic.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:50:26.089Z",
+      "ms": 24079
+    },
+    "19975": {
+      "number": 19975,
+      "title": "[Bug]: Qwen3-Coder, OLMo3 and OLMo3-Think renderers drop later system messages from the prompt",
+      "url": "https://github.com/ollama/ollama/issues/19975",
+      "author": "guesswhoami-ship-it",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like there might be a rendering issue. Could you please provide more details or attempt to reproduce this issue?",
+      "confidence": 0.7,
+      "reason": "The issue describes a rendering bug and provides repro steps. The labels 'bug' and 'api' are appropriate given the description.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T02:57:35.993Z",
+      "ms": 31593
     },
     "19996": {
       "number": 19996,
@@ -2032,6 +2244,238 @@
       "tools": [],
       "at": "2026-12-22T02:21:35.754Z",
       "ms": 15697
+    },
+    "20003": {
+      "number": 20003,
+      "title": "mlxrunner: avoid a Gemma 4 attention normalization layout copy",
+      "url": "https://github.com/ollama/ollama/issues/20003",
+      "author": "it0615",
+      "labels": [
+        "build",
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "This issue seems related to an MLX runtime modification. Please provide detailed steps to reproduce the issue.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly related to the MLX runtime and requires reproducible steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:57:04.399Z",
+      "ms": 34697
+    },
+    "20004": {
+      "number": 20004,
+      "title": "mlxrunner: reduce time to first response in warm Gemma 4 MTP chat",
+      "url": "https://github.com/ollama/ollama/issues/20004",
+      "author": "it0615",
+      "labels": [
+        "build",
+        "api",
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "Your issue seems related to the MLX runner in ollama/ollama. I see you're trying to measure the time it takes for the first token to be emitted. Could you provide more details on what you've tried and what didn't work?",
+      "confidence": 0.7,
+      "reason": "The issue describes a specific problem with MLX runner and mentions steps to reproduce, but the body contains no actual steps or details about what happened. It seems like a bug but requires more information to verify.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:55:44.681Z",
+      "ms": 33398
+    },
+    "20005": {
+      "number": 20005,
+      "title": "OpenAI-compat endpoint: wrong-typed `messages` returns raw Go decoder output instead of the validator's error format (low severity, error text only)",
+      "url": "https://github.com/ollama/ollama/issues/20005",
+      "author": "leenty1219",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue is quite detailed, but I need more information about the environment and how you are using the endpoint. Could you provide the exact request and response logs?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about an API endpoint, and the problem details are provided in the body.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:56:11.323Z",
+      "ms": 13545
+    },
+    "20006": {
+      "number": 20006,
+      "title": "Request priority: let an interactive chat go ahead of batch requests on the same server",
+      "url": "https://github.com/ollama/ollama/issues/20006",
+      "author": "madisonicus",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is a request for a feature. Could you provide more details or a simplified example to help with the development?",
+      "confidence": 0.8,
+      "reason": "The issue description provides a clear problem and proposed solution without requiring further context or reproduction steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:55:57.776Z",
+      "ms": 13094
+    },
+    "20018": {
+      "number": 20018,
+      "title": "`ollama launch openclaw` replaces a JSON5 openclaw.json, like the example in OpenClaw's docs, with a file holding only the Ollama keys",
+      "url": "https://github.com/ollama/ollama/issues/20018",
+      "author": "gshost1",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems like the `ollama launch openclaw` command is rewriting your config file. Could you confirm that the file has the expected content after the command runs?",
+      "confidence": 0.9,
+      "reason": "The issue is clearly about the command's behavior and has reproducible steps provided in the body.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:54:18.062Z",
+      "ms": 30506
+    },
+    "20020": {
+      "number": 20020,
+      "title": "CLI speech streaming fails to emit completed paragraphs before EOF when input uses CRLF line endings",
+      "url": "https://github.com/ollama/ollama/issues/20020",
+      "author": "dovvnloading",
+      "labels": [
+        "cli",
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're having trouble with how the CLI speech streaming handles different line endings. Please run the provided tests to reproduce the issue.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about a bug in the CLI speech streaming implementation.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:53:21.792Z",
+      "ms": 27505
+    },
+    "20022": {
+      "number": 20022,
+      "title": "gemma4: a tool call written as `call:name({})` is dropped (name keeps the `(`, args fail on the `)`)",
+      "url": "https://github.com/ollama/ollama/issues/20022",
+      "author": "bdog720",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is about a tool call parser problem in Gemma 4. Let's review the details and see if we can make any progress.",
+      "confidence": 0.8,
+      "reason": "The issue description provides a clear reproduction scenario and a proposed fix, indicating it's a low-severity bug in the CLI.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:53:37.422Z",
+      "ms": 15629
+    },
+    "20028": {
+      "number": 20028,
+      "title": "MLX /api/embed changes embedding vectors when truncation splits a UTF-8 character",
+      "url": "https://github.com/ollama/ollama/issues/20028",
+      "author": "it0615",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like your issue is about embedding vectors changing unexpectedly. Can you provide more details on the exact steps you're taking to reproduce this issue?",
+      "confidence": 0.8,
+      "reason": "The issue seems to be about embedding vector changes, which appears to be a bug. More details are needed to investigate further.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:52:54.286Z",
+      "ms": 27771
+    },
+    "20030": {
+      "number": 20030,
+      "title": "`ollama push` retries an accepted upload part with the same range and fails with 404",
+      "url": "https://github.com/ollama/ollama/issues/20030",
+      "author": "guesswhoami-ship-it",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems there might be multiple issues with similar titles. Could you please provide more details or clarify which issue you are reporting?",
+      "confidence": 0.6,
+      "reason": "The issue title is somewhat generic, and the provided body does not contain specific steps to reproduce or detailed information about the problem.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T02:52:26.513Z",
+      "ms": 46016
+    },
+    "20041": {
+      "number": 20041,
+      "title": "MLX runner: configurable hard limit for prompt/prefix cache memory (darwin)",
+      "url": "https://github.com/ollama/ollama/issues/20041",
+      "author": "gerchowl",
+      "labels": [
+        "api",
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be about configuring a memory limit for a specific feature in the MLX runner on macOS. I need more details to understand the problem better. Please provide steps to reproduce the issue or explain what you expect to happen.",
+      "confidence": 0.7,
+      "reason": "The issue is clearly about a bug in the MLX runner's prompt and prefix cache memory configuration, which is related to the API area.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T02:50:02.009Z",
+      "ms": 11316
+    },
+    "20042": {
+      "number": 20042,
+      "title": "Update Ollama's chat-completions compatibility matrix for log probabilities and keep_alive",
+      "url": "https://github.com/ollama/ollama/issues/20042",
+      "author": "Yut0Miura",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "This issue does not contain steps to reproduce or details about what you expected and what actually happened. Please provide more information so we can assist you better.",
+      "confidence": 0.7,
+      "reason": "The issue title mentions updating the compatibility matrix, but the body does not provide enough detail to reproduce or evaluate the problem.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T02:50:42.338Z",
+      "ms": 16247
     },
     "20047": {
       "number": 20047,
@@ -4968,5 +5412,5 @@
       "ms": 50388
     }
   },
-  "completedSteps": 227
+  "completedSteps": 248
 }
