@@ -45,6 +45,10 @@ It returns one JSON object: `labels`, `severity`, `area`, `duplicate_of`, `needs
 
 This is the third block. The first triaged 200 issues in 92 minutes and then went quiet, because it walked the issue list with a `since` cursor that starved the backlog after the opening sweep. The second triaged 225 issues over three and a half hours and then hung inside a single model call that never returned; the chunk holding it was killed by its own job timeout, so the last chunk and the morning report never ran. Both logs are still in the repository, `runs/night-shift-clean.log` and `runs/night-shift-v2.log`, because a run that hides its own failures is not worth trusting. Every model call now has a hard timeout, the shift process itself runs under `timeout`, and a failed commit or push fails the job. The numbers above are from the block that ran after all three fixes.
 
+## The demo
+
+The video is generated from the run's own artefacts: every frame is rendered from the log, the state file and the morning report by `scripts/make-demo-video.py`, so nothing in it is staged and the failed calls appear on screen like everything else.
+
 ## Stack
 
 - Omega (`@future-agi/omega-core`) for the agent runtime and the tool contract
