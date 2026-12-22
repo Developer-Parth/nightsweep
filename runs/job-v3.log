@@ -26,3 +26,14 @@
 2026-12-22T10:43:30+05:30 triage failed number=15453 error=timeout_after_180000ms:_triage_#15453
 2026-12-22T10:46:30+05:30 triage failed number=17696 error=timeout_after_180000ms:_triage_#17696
 2026-12-22T10:49:30+05:30 triage failed number=19113 error=timeout_after_180000ms:_triage_#19113
+2026-12-22T10:52:30+05:30 triage failed number=19099 error=timeout_after_180000ms:_triage_#19099
+2026-12-22T10:55:30+05:30 triage failed number=19204 error=timeout_after_180000ms:_triage_#19204
+2026-12-22T10:58:30+05:30 triage failed number=19116 error=timeout_after_180000ms:_triage_#19116
+2026-12-22T11:00:20+05:30 triaged sweep=4 step=468 number=786 severity=low labels=0.30,amd,api,app,bug,build,cli,cloud,code-reviewed,codex,compatibility,context-length,create,docker,documentation,embeddings,feature_request,feedback_wanted,good_first_issue,gpt-oss,gpu,harmony,help_wanted,image,install,intel,js,launch,linux,macos,memory,mlx,model,needs_more_info,networking,nvidia,ollama.com,performance,pr_full_build,python,question,registry,rendering,responses,thinking,tools,top,vulkan,websearch,windows,wsl dup=null needs_repro=false conf=0.75 tools=repo_labels ms=110908
+2026-12-22T11:00:45+05:30 triaged sweep=4 step=469 number=12187 severity=low labels=bug dup=17638 needs_repro=false conf=0.8 tools=similar_issues ms=24835
+2026-12-22T11:01:11+05:30 triaged sweep=4 step=470 number=15315 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=25879
+2026-12-22T11:02:01+05:30 triaged sweep=4 step=471 number=14570 severity=medium labels=bug,thinking dup=null needs_repro=false conf=0.8 tools=none ms=50160
+2026-12-22T11:03:14+05:30 triaged sweep=4 step=472 number=18275 severity=medium labels=bug,api dup=17562 needs_repro=false conf=0.7 tools=similar_issues ms=72522
+2026-12-22T11:03:54+05:30 triaged sweep=4 step=473 number=18612 severity=low labels=feature_request dup=12353 needs_repro=false conf=0.7 tools=similar_issues ms=40115
+2026-12-22T11:04:47+05:30 triaged sweep=4 step=474 number=19156 severity=medium labels=bug,cloud dup=null needs_repro=false conf=0.8 tools=none ms=52981
+2026-12-22T11:05:39+05:30 triaged sweep=4 step=475 number=19075 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=52007

@@ -3,7 +3,7 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-22T00:42:53.072Z",
-  "updatedAt": "2026-12-22T05:07:30.010Z",
+  "updatedAt": "2026-12-22T05:35:39.429Z",
   "sweep": 4,
   "cursorUpdatedAt": "2026-12-22T02:23:48Z",
   "triaged": {
@@ -50,6 +50,78 @@
       ],
       "at": "2026-12-22T01:28:10.527Z",
       "ms": 28487
+    },
+    "786": {
+      "number": 786,
+      "title": "Image generation models",
+      "url": "https://github.com/ollama/ollama/issues/786",
+      "author": "SabareeshGC",
+      "labels": [
+        "0.30",
+        "amd",
+        "api",
+        "app",
+        "bug",
+        "build",
+        "cli",
+        "cloud",
+        "code-reviewed",
+        "codex",
+        "compatibility",
+        "context-length",
+        "create",
+        "docker",
+        "documentation",
+        "embeddings",
+        "feature request",
+        "feedback wanted",
+        "good first issue",
+        "gpt-oss",
+        "gpu",
+        "harmony",
+        "help wanted",
+        "image",
+        "install",
+        "intel",
+        "js",
+        "launch",
+        "linux",
+        "macos",
+        "memory",
+        "mlx",
+        "model",
+        "needs more info",
+        "networking",
+        "nvidia",
+        "ollama.com",
+        "performance",
+        "pr full build",
+        "python",
+        "question",
+        "registry",
+        "rendering",
+        "responses",
+        "thinking",
+        "tools",
+        "top",
+        "vulkan",
+        "websearch",
+        "windows",
+        "wsl"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue about text to image models is interesting. Could you please provide more details or steps to reproduce?",
+      "confidence": 0.75,
+      "reason": "The issue is a feature request and doesn't contain steps to reproduce or detailed information.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T05:30:20.928Z",
+      "ms": 110905
     },
     "1016": {
       "number": 1016,
@@ -1426,6 +1498,28 @@
       "at": "2026-12-22T04:23:30.126Z",
       "ms": 26961
     },
+    "12187": {
+      "number": 12187,
+      "title": "GPT-OSS not completing tool calls",
+      "url": "https://github.com/ollama/ollama/issues/12187",
+      "author": "Roberto-Candelario",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": 17638,
+      "needs_repro": false,
+      "reply_draft": "This issue seems similar to another issue we've seen before. Have you checked if the problem persists with the latest version of ollama?",
+      "confidence": 0.8,
+      "reason": "The issue appears to be a known problem with GPT-OSS not correctly handling tool calls, indicated by the similar issue found.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:30:45.765Z",
+      "ms": 24833
+    },
     "12268": {
       "number": 12268,
       "title": "Explore ways to optimize installation size",
@@ -1905,6 +1999,27 @@
       "at": "2026-12-22T01:43:03.997Z",
       "ms": 25132
     },
+    "14570": {
+      "number": 14570,
+      "title": "qwen3 tool call parser returns 500 when model output is truncated",
+      "url": "https://github.com/ollama/ollama/issues/14570",
+      "author": "lefoulkrod",
+      "labels": [
+        "bug",
+        "thinking"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I've reviewed this issue and it seems to be about a parsing issue with incomplete JSON output. Could you please provide more details if you're still experiencing this issue?",
+      "confidence": 0.8,
+      "reason": "The issue clearly describes a bug related to JSON parsing when the output is truncated.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:32:01.804Z",
+      "ms": 50157
+    },
     "14834": {
       "number": 14834,
       "title": "\"qwen tool call parsing failed\" error=\"XML syntax error on line 115: unexpected EOF\"",
@@ -1946,6 +2061,26 @@
       ],
       "at": "2026-12-22T04:05:27.132Z",
       "ms": 11274
+    },
+    "15315": {
+      "number": 15315,
+      "title": "gemma4:e4b with ollama 0.20.1 still has tool parsing errors",
+      "url": "https://github.com/ollama/ollama/issues/15315",
+      "author": "KeuntekLee",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue with ollama 0.20.1 still showing tool parsing errors. Please make sure to provide the exact code that is causing the error and any relevant environment details.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about tool parsing errors and is specific to ollama version 0.20.1, so it is unlikely to be a duplicate.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:31:11.644Z",
+      "ms": 25877
     },
     "15393": {
       "number": 15393,
@@ -3075,6 +3210,29 @@
       "at": "2026-12-22T03:43:49.917Z",
       "ms": 13060
     },
+    "18275": {
+      "number": 18275,
+      "title": "gemma4 tool call parser: BEGIN_ARG/END_ARG syntax unparseable, followed by degenerate <|channel>thought loop to token cap, returns HTTP 200 with no usable content",
+      "url": "https://github.com/ollama/ollama/issues/18275",
+      "author": "nikhammerellis",
+      "labels": [
+        "bug",
+        "api"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": 17562,
+      "needs_repro": false,
+      "reply_draft": "This issue looks similar to another one that has already been reported. Please provide any additional information you can to help us reproduce the issue.",
+      "confidence": 0.7,
+      "reason": "The issue is about a tool call parser problem and has a clear duplicate.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:33:14.326Z",
+      "ms": 72519
+    },
     "18349": {
       "number": 18349,
       "title": "Multi-GPU VRAM accounting uses discovery device names instead of child's log names",
@@ -3285,6 +3443,28 @@
       "tools": [],
       "at": "2026-12-22T04:07:34.255Z",
       "ms": 23922
+    },
+    "18612": {
+      "number": 18612,
+      "title": "Feature request: yield idle model VRAM under GPU-memory pressure",
+      "url": "https://github.com/ollama/ollama/issues/18612",
+      "author": "Grymgrin",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": 12353,
+      "needs_repro": false,
+      "reply_draft": "I've found another issue that seems similar to your request. Would you like to check if the solution there could help?",
+      "confidence": 0.7,
+      "reason": "The provided issue is a feature request that is somewhat related and could be a duplicate",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:33:54.441Z",
+      "ms": 40112
     },
     "18632": {
       "number": 18632,
@@ -3693,6 +3873,27 @@
       "at": "2026-12-22T04:12:04.747Z",
       "ms": 9778
     },
+    "19075": {
+      "number": 19075,
+      "title": "ROCm regression on Radeon Pro W5700 (gfx1010): GGML_ASSERT(max_blocks_per_sm > 0) in Ollama 0.35.1",
+      "url": "https://github.com/ollama/ollama/issues/19075",
+      "author": "PanosPetrou",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to a known regression. Could you provide more details or test different configurations?",
+      "confidence": 0.7,
+      "reason": "The issue appears to be a regression related to a known problem, with existing similar issues reported.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:35:39.429Z",
+      "ms": 52004
+    },
     "19111": {
       "number": 19111,
       "title": "cloud: /v1/chat/completions returns no HTTP response at all, and queued requests wait 5 min then 429 (concurrent request slot)",
@@ -3754,6 +3955,27 @@
       "tools": [],
       "at": "2026-12-22T04:34:25.163Z",
       "ms": 14445
+    },
+    "19156": {
+      "number": 19156,
+      "title": "Cloud: deepseek-v4.1-flash (:1017-cloud and :cloud) returns corrupted text when a system message constrains the reply — output breaks mid-token, sometimes leaks server error strings",
+      "url": "https://github.com/ollama/ollama/issues/19156",
+      "author": "scottconverse",
+      "labels": [
+        "bug",
+        "cloud"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue with the cloud model. It seems to be a problem with the way the model processes the system message. Could you try a different system message or move the instruction to the user message?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly related to how the model handles system messages and seems to be specific to the cloud environment.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:34:47.422Z",
+      "ms": 52978
     },
     "19158": {
       "number": 19158,
@@ -10399,5 +10621,5 @@
       "ms": 47205
     }
   },
-  "completedSteps": 467
+  "completedSteps": 475
 }
