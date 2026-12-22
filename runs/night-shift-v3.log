@@ -23,3 +23,21 @@
 2026-12-22T06:26:22+05:30 triaged sweep=1 step=18 number=20738 severity=low labels=build,api,cli dup=null needs_repro=false conf=0.8 tools=none ms=50780
 2026-12-22T06:27:39+05:30 triaged sweep=1 step=19 number=20655 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=77003
 2026-12-22T06:27:51+05:30 chunk heartbeat cycle=1 pid=2763
+2026-12-22T06:28:58+05:30 triaged sweep=1 step=20 number=20721 severity=medium labels=bug dup=null needs_repro=false conf=0.9 tools=repro_signals ms=79916
+2026-12-22T06:29:46+05:30 triaged sweep=1 step=21 number=20719 severity=low labels=bug,api,needs_more_info dup=20028 needs_repro=false conf=0.7 tools=similar_issues,repo_labels ms=47302
+2026-12-22T06:31:11+05:30 triaged sweep=1 step=22 number=8297 severity=medium labels=bug dup=null needs_repro=false conf=0.9 tools=repo_labels,similar_issues,repro_signals,repo_labels ms=85392
+2026-12-22T06:31:43+05:30 triaged sweep=1 step=23 number=19439 severity=medium labels=bug,windows,gpu,amd dup=null needs_repro=false conf=0.8 tools=none ms=31683
+2026-12-22T06:32:07+05:30 triaged sweep=1 step=24 number=12268 severity=low labels=feature_request,install dup=null needs_repro=false conf=0.8 tools=repo_labels ms=23950
+2026-12-22T06:32:52+05:30 triaged sweep=1 step=25 number=20628 severity=medium labels=bug dup=20655 needs_repro=false conf=0.7 tools=similar_issues ms=45633
+2026-12-22T06:33:27+05:30 triaged sweep=1 step=26 number=20717 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=none ms=34942
+2026-12-22T06:35:22+05:30 triaged sweep=1 step=27 number=20715 severity=low labels=bug,windows dup=null needs_repro=false conf=0.7 tools=repo_labels,repro_signals,similar_issues,repo_labels ms=114408
+2026-12-22T06:37:03+05:30 dropped unknown labels number=20619 labels=needstriage
+2026-12-22T06:37:03+05:30 triaged sweep=1 step=28 number=20619 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=similar_issues,repro_signals ms=101524
+2026-12-22T06:37:47+05:30 triaged sweep=1 step=29 number=20691 severity=medium labels=bug,amd,gpu,networking,memory,vulkan,wsl dup=null needs_repro=false conf=0.8 tools=none ms=43800
+2026-12-22T06:38:16+05:30 triaged sweep=1 step=30 number=19623 severity=medium labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=29332
+2026-12-22T06:38:52+05:30 triaged sweep=1 step=31 number=20712 severity=low labels=bug dup=null needs_repro=true conf=0.7 tools=none ms=35805
+2026-12-22T06:40:06+05:30 triaged sweep=1 step=32 number=20078 severity=low labels=bug,cloud dup=20004 needs_repro=false conf=0.8 tools=similar_issues ms=73458
+2026-12-22T06:40:31+05:30 triaged sweep=1 step=33 number=20671 severity=medium labels=bug,windows dup=null needs_repro=false conf=0.9 tools=none ms=25398
+2026-12-22T06:41:31+05:30 triaged sweep=1 step=34 number=20704 severity=medium labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=60159
+2026-12-22T06:42:15+05:30 triaged sweep=1 step=35 number=17520 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=44086
+2026-12-22T06:42:53+05:30 chunk heartbeat cycle=2 pid=2763

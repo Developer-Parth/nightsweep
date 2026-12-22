@@ -3,10 +3,78 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-22T00:42:53.072Z",
-  "updatedAt": "2026-12-22T00:57:39.008Z",
+  "updatedAt": "2026-12-22T01:12:15.796Z",
   "sweep": 1,
   "cursorUpdatedAt": null,
   "triaged": {
+    "8297": {
+      "number": 8297,
+      "title": "ollama should use `/usr/local` to store models in Linux",
+      "url": "https://github.com/ollama/ollama/issues/8297",
+      "author": "renich",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue does not contain steps to reproduce or expected/actual behaviour. Please provide more details so we can help.",
+      "confidence": 0.9,
+      "reason": "The issue lacks detail to reproduce or understand the problem.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "similar_issues",
+        "repro_signals",
+        "repo_labels"
+      ],
+      "at": "2026-12-22T01:01:11.618Z",
+      "ms": 85391
+    },
+    "12268": {
+      "number": 12268,
+      "title": "Explore ways to optimize installation size",
+      "url": "https://github.com/ollama/ollama/issues/12268",
+      "author": "dhiltgen",
+      "labels": [
+        "feature request",
+        "install"
+      ],
+      "severity": "low",
+      "area": "build",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be about optimizing the installation size. It might help if you could provide more details on what you're trying to optimize and any specific components you're concerned about.",
+      "confidence": 0.8,
+      "reason": "The issue is about installation size optimization, which falls under the build area. The current labels are appropriate.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T01:02:07.251Z",
+      "ms": 23949
+    },
+    "17520": {
+      "number": 17520,
+      "title": "Corrupted blob is not detected or repaired by restart or re-pull, and `pull` reports success",
+      "url": "https://github.com/ollama/ollama/issues/17520",
+      "author": "Yeriahz",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems similar to a known bug. Please provide any additional details you have.",
+      "confidence": 0.7,
+      "reason": "The issue description and reproduction steps are clear and the problem aligns with a known bug.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T01:12:15.796Z",
+      "ms": 44080
+    },
     "17638": {
       "number": 17638,
       "title": "gpt-oss: HTTP 500 \"error parsing tool call\" — ollama rejects a tool call its own model generated",
@@ -28,6 +96,49 @@
       "at": "2026-12-22T00:48:14.057Z",
       "ms": 41006
     },
+    "19439": {
+      "number": 19439,
+      "title": "Windows RTX 5090 — Ollama runner disconnects during tool calling, HTTP 500 /tokenize",
+      "url": "https://github.com/ollama/ollama/issues/19439",
+      "author": "paulgryan52",
+      "labels": [
+        "bug",
+        "windows",
+        "gpu",
+        "amd"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is related to Windows, GPU, and AMD. Please provide any additional logs or steps to reproduce if you can.",
+      "confidence": 0.8,
+      "reason": "The issue is specific to Windows with an NVIDIA RTX 5090 and AMD CPU/GPU combinations, matching the provided environment details.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T01:01:43.301Z",
+      "ms": 31682
+    },
+    "19623": {
+      "number": 19623,
+      "title": "Repeated compaction can retain a summary result without its matching call",
+      "url": "https://github.com/ollama/ollama/issues/19623",
+      "author": "jdelcaribe",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to a problem with Ollama compaction. Please ensure you provide the steps you took to reproduce the issue, including any relevant environment details.",
+      "confidence": 0.8,
+      "reason": "The issue is related to Ollama compaction and lacks steps to reproduce but has detailed information about the problem and expected vs. actual behavior.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T01:08:16.892Z",
+      "ms": 29331
+    },
     "19891": {
       "number": 19891,
       "title": "MLX runner: prefix-cache snapshots on qwen3.8-flash-next (qwen4_exp) are paged out but never evicted; memory grows ~0.6 GiB per distinct prompt, no tools",
@@ -47,6 +158,29 @@
       "tools": [],
       "at": "2026-12-22T00:53:09.921Z",
       "ms": 76692
+    },
+    "20078": {
+      "number": 20078,
+      "title": "[Ollama Cloud] gemma4:31b often reports zero cached tokens after a transient suffix is removed, despite a long shared prefix",
+      "url": "https://github.com/ollama/ollama/issues/20078",
+      "author": "Catfish872",
+      "labels": [
+        "bug",
+        "cloud"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": 20004,
+      "needs_repro": false,
+      "reply_draft": "It seems there is a similar issue reported. Please provide more details to help us understand and resolve the problem.",
+      "confidence": 0.8,
+      "reason": "The issue is classified as a bug related to caching and reported similarity to another issue with a clear title and shared prefix.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T01:10:06.157Z",
+      "ms": 73458
     },
     "20170": {
       "number": 20170,
@@ -113,6 +247,51 @@
       "at": "2026-12-22T00:48:56.023Z",
       "ms": 41965
     },
+    "20619": {
+      "number": 20619,
+      "title": "0.40.23: qwen3:32b fails to load on GTX 1060 (Pascal, sm_61) with \"CUDA error: too many resources requested for launch\"; 0.40.22 works",
+      "url": "https://github.com/ollama/ollama/issues/20619",
+      "author": "jamesbond379",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems like there are other issues with similar problems. Could you provide more detailed information about your environment and the steps to reproduce this issue?",
+      "confidence": 0.7,
+      "reason": "The issue appears to be related to a specific version, and there are existing open issues with similar titles, suggesting this might be a known issue or a similar bug.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-22T01:07:03.760Z",
+      "ms": 101523
+    },
+    "20628": {
+      "number": 20628,
+      "title": "Intermittent CUDA failure running nemotron-3-nano:4b on DGX Spark",
+      "url": "https://github.com/ollama/ollama/issues/20628",
+      "author": "philrinaldi",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": 20655,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue is similar to another one that was already reported. Please refer to that issue for more information and updates.",
+      "confidence": 0.7,
+      "reason": "The current issue appears to be a duplicate of another one already reported, indicating the same root cause.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T01:02:52.885Z",
+      "ms": 45632
+    },
     "20655": {
       "number": 20655,
       "title": "Intermittent CUDA crash in `fattn-mma-f16.cuh` on RTX 5060 Laptop; `OLLAMA_FLASH_ATTENTION=0` does not reliably disable flash attention",
@@ -132,6 +311,186 @@
       "tools": [],
       "at": "2026-12-22T00:57:39.008Z",
       "ms": 77002
+    },
+    "20671": {
+      "number": 20671,
+      "title": "Unquoted autostart path on Windows (CWE-428) causes \"How do you want to open this file?\" at login",
+      "url": "https://github.com/ollama/ollama/issues/20671",
+      "author": "Nefahl",
+      "labels": [
+        "bug",
+        "windows"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this seems related to a known issue. Please check if disabling the autostart entry resolves the issue temporarily.",
+      "confidence": 0.9,
+      "reason": "The issue is described clearly with steps to reproduce and a known security weakness mentioned.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T01:10:31.555Z",
+      "ms": 25397
+    },
+    "20691": {
+      "number": 20691,
+      "title": "gemma4:31b: llama-server segfaults (signal 139) during generation on Radeon 890M (gfx1150, ROCm), text-only prompts",
+      "url": "https://github.com/ollama/ollama/issues/20691",
+      "author": "DFelux",
+      "labels": [
+        "bug",
+        "amd",
+        "gpu",
+        "networking",
+        "memory",
+        "vulkan",
+        "wsl"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue is related to GPU and memory usage. Could you try running with Vulkan backend or disabling CUDA graphs? If the problem persists, please let me know.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about GPU and memory usage, and mentions Vulkan and ROCm, which are relevant labels.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T01:07:47.560Z",
+      "ms": 43799
+    },
+    "20704": {
+      "number": 20704,
+      "title": "Blob and manifest writes lack fsync before rename, leaving 0-byte files after power loss that break delete and GC",
+      "url": "https://github.com/ollama/ollama/issues/20704",
+      "author": "SaiStyles",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems clear, but I need more details to act. Please provide steps to reproduce.",
+      "confidence": 0.7,
+      "reason": "The issue is clearly about a bug in the API related to blob and manifest handling.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T01:11:31.715Z",
+      "ms": 60159
+    },
+    "20712": {
+      "number": 20712,
+      "title": "muse-glimmer-1.5 image requests fail with HTTP 500 or token repetition on RTX 4090 (Windows 11, Ollama 0.40.25)",
+      "url": "https://github.com/ollama/ollama/issues/20712",
+      "author": "kfarestv",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "I see you're experiencing issues with image requests on your RTX 4090. Could you try running the provided request again and see if you get the same error? If so, please share the output for further investigation.",
+      "confidence": 0.7,
+      "reason": "The issue appears reproducible based on the provided steps, but more data is needed for a definitive diagnosis.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T01:08:52.698Z",
+      "ms": 35804
+    },
+    "20715": {
+      "number": 20715,
+      "title": "Windows installer launches Ollama after silent updates (missing skipifsilent in app/ollama.iss)",
+      "url": "https://github.com/ollama/ollama/issues/20715",
+      "author": "saintnick",
+      "labels": [
+        "bug",
+        "windows"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to how Windows updates handle Ollama. I've marked it as a low priority bug that may be caused by a similar issue in another area. Please let me know if you suspect it's related to another issue.",
+      "confidence": 0.7,
+      "reason": "The issue appears to be specific to Windows silent updates and does not resemble other identified issues.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "repro_signals",
+        "similar_issues",
+        "repo_labels"
+      ],
+      "at": "2026-12-22T01:05:22.236Z",
+      "ms": 114407
+    },
+    "20717": {
+      "number": 20717,
+      "title": "Feature request: Native text-to-image support via an integrated sdcpp backend (mirroring the llamacpp design)",
+      "url": "https://github.com/ollama/ollama/issues/20717",
+      "author": "ParisNeo",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're requesting a feature for text-to-image generation. While it's a good idea, it might be best to start with a more focused, simpler feature. Would you like to open a new issue for this?",
+      "confidence": 0.8,
+      "reason": "The issue describes a feature request for text-to-image generation but does not need further steps to reproduce or clarify.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T01:03:27.827Z",
+      "ms": 34941
+    },
+    "20719": {
+      "number": 20719,
+      "title": "Embedding normalization silently returns zeros when finite values overflow the float32 sum",
+      "url": "https://github.com/ollama/ollama/issues/20719",
+      "author": "DisturbedCrow",
+      "labels": [
+        "bug",
+        "api",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": 20028,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems similar to another one. Could you provide more details about the steps you're following to reproduce the problem?",
+      "confidence": 0.7,
+      "reason": "The body describes a known issue with the API that other issues and tools confirm.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repo_labels"
+      ],
+      "at": "2026-12-22T00:59:46.226Z",
+      "ms": 47301
+    },
+    "20721": {
+      "number": 20721,
+      "title": "Audio transcription adds a space before punctuation at clip boundaries",
+      "url": "https://github.com/ollama/ollama/issues/20721",
+      "author": "DisturbedCrow",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I was unable to reproduce the issue with the provided details. Please provide more information or steps to reproduce the problem.",
+      "confidence": 0.9,
+      "reason": "The body does not contain steps to reproduce or expected/actual behavior.",
+      "parsed": true,
+      "tools": [
+        "repro_signals"
+      ],
+      "at": "2026-12-22T00:58:58.924Z",
+      "ms": 79915
     },
     "20738": {
       "number": 20738,
@@ -413,5 +772,5 @@
       "ms": 50388
     }
   },
-  "completedSteps": 19
+  "completedSteps": 35
 }
