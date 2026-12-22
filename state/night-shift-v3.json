@@ -3,7 +3,7 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-22T00:42:53.072Z",
-  "updatedAt": "2026-12-22T05:35:39.429Z",
+  "updatedAt": "2026-12-22T05:51:19.804Z",
   "sweep": 4,
   "cursorUpdatedAt": "2026-12-22T02:23:48Z",
   "triaged": {
@@ -702,6 +702,28 @@
       "at": "2026-12-22T02:35:18.815Z",
       "ms": 9373
     },
+    "4643": {
+      "number": 4643,
+      "title": "Llama.cpp now supports distributed inference across multiple machines.",
+      "url": "https://github.com/ollama/ollama/issues/4643",
+      "author": "AncientMystic",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be more of a feature request rather than a bug. Could you provide more details or steps to reproduce if this is not a new feature?",
+      "confidence": 0.9,
+      "reason": "The issue is a feature request and the current labels and area are already set appropriately.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T05:43:55.763Z",
+      "ms": 20031
+    },
     "5186": {
       "number": 5186,
       "title": "AMD Ryzen NPU support",
@@ -1020,6 +1042,32 @@
       "at": "2026-12-22T04:04:34.746Z",
       "ms": 9255
     },
+    "7109": {
+      "number": 7109,
+      "title": "Downloading models too slow",
+      "url": "https://github.com/ollama/ollama/issues/7109",
+      "author": "rubenmejiac",
+      "labels": [
+        "bug",
+        "windows",
+        "needs more info",
+        "networking"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're having slow download issues. Could you check if your network settings or any firewall rules might be affecting the speed?",
+      "confidence": 0.7,
+      "reason": "The issue seems to match a similar issue reported in the repository, but the body does not contain steps to reproduce, version, or expected/actual behavior.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-22T05:43:12.786Z",
+      "ms": 67715
+    },
     "7125": {
       "number": 7125,
       "title": "openai: support max_completion_tokens due to deprecation of max_tokens",
@@ -1202,6 +1250,29 @@
       ],
       "at": "2026-12-22T04:42:45.942Z",
       "ms": 12133
+    },
+    "9268": {
+      "number": 9268,
+      "title": "please add support for rock-chip NPU",
+      "url": "https://github.com/ollama/ollama/issues/9268",
+      "author": "RonkyTang",
+      "labels": [
+        "feature request",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to adding support for rock-chip NPU. However, there are similar issues already filed. Please check if your issue is different and add more details if it is.",
+      "confidence": 0.6,
+      "reason": "The issue is about adding support for rock-chip NPU and similar issues already exist, so it's categorized as a feature request and marked for needing more info.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:43:35.729Z",
+      "ms": 22941
     },
     "9689": {
       "number": 9689,
@@ -2148,6 +2219,28 @@
       "tools": [],
       "at": "2026-12-22T03:47:49.741Z",
       "ms": 16945
+    },
+    "15501": {
+      "number": 15501,
+      "title": "`No profile for identifier 'gpt-oss:120b-cloud', trying provider fallback`",
+      "url": "https://github.com/ollama/ollama/issues/15501",
+      "author": "khteh",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "networking",
+      "duplicate_of": 19927,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue is similar to another one I've seen. Could you try updating to the latest version to see if that resolves the problem?",
+      "confidence": 0.7,
+      "reason": "The issue is likely related to a known incompatibility with a newer version of Ollama.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:49:10.441Z",
+      "ms": 74345
     },
     "15574": {
       "number": 15574,
@@ -3342,6 +3435,26 @@
       "at": "2026-12-22T01:22:37.998Z",
       "ms": 59502
     },
+    "18430": {
+      "number": 18430,
+      "title": "qwen3-coder: extra tool schema keys render in random order, so identical requests miss the prompt cache",
+      "url": "https://github.com/ollama/ollama/issues/18430",
+      "author": "nickchen22",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like there is an issue with how the tool schema keys are handled. Please try reproducing this issue and let me know.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly related to the tool schema keys causing prompts to be reordered, which is a bug.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:46:29.975Z",
+      "ms": 58205
+    },
     "18431": {
       "number": 18431,
       "title": "Anthropic-compat: system-role messages inside `messages` are hoisted into the system block, defeating the prefix cache (Claude Code)",
@@ -3400,6 +3513,27 @@
       "tools": [],
       "at": "2026-12-22T02:48:42.204Z",
       "ms": 22051
+    },
+    "18534": {
+      "number": 18534,
+      "title": "OpenAI-compatible endpoint silently ignores `reasoning_content` on assistant messages, dropping replayed reasoning for DeepSeek models",
+      "url": "https://github.com/ollama/ollama/issues/18534",
+      "author": "tsy0716",
+      "labels": [
+        "bug",
+        "cloud"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue has been noted. The problem you described is similar to one previously reported. Let's look into the suggested fix for clarity.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly related to an existing open issue, and the symptoms match the described problem.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:45:31.766Z",
+      "ms": 34491
     },
     "18544": {
       "number": 18544,
@@ -3570,6 +3704,27 @@
       "tools": [],
       "at": "2026-12-22T02:33:03.115Z",
       "ms": 45049
+    },
+    "18760": {
+      "number": 18760,
+      "title": "Decision models: a basal-1.0 encoding and per-type temperatures for /v1/systemone",
+      "url": "https://github.com/ollama/ollama/issues/18760",
+      "author": "pdurlej",
+      "labels": [
+        "bug",
+        "api"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is about improving the API to handle decision models like basal-1.0. I'll review your proposal and get back to you with feedback.",
+      "confidence": 0.8,
+      "reason": "The issue describes a specific problem with the API and proposes a solution in the form of a draft implementation.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:42:05.068Z",
+      "ms": 50480
     },
     "18762": {
       "number": 18762,
@@ -3873,6 +4028,70 @@
       "at": "2026-12-22T04:12:04.747Z",
       "ms": 9778
     },
+    "19029": {
+      "number": 19029,
+      "title": "Possible memory leak in the desktop app: context menu label C strings are never freed",
+      "url": "https://github.com/ollama/ollama/issues/19029",
+      "author": "OvOhao",
+      "labels": [
+        "bug",
+        "app"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to memory management in the app. Could you confirm that this is still an issue in the latest version?",
+      "confidence": 0.8,
+      "reason": "The issue is about a potential memory leak in the app, which is described in detail with code examples and measurement results.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:37:10.798Z",
+      "ms": 38625
+    },
+    "19040": {
+      "number": 19040,
+      "title": "Native /api/chat renders EMPTY tool definitions (Install-wide): models echo {\"name\": \"\"} / {{ <nil> <nil> [] {}}} and never emit tool_calls; /v1 route renders tools correctly",
+      "url": "https://github.com/ollama/ollama/issues/19040",
+      "author": "MerverliPy",
+      "labels": [
+        "bug",
+        "api"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed that the /api/chat endpoint is not rendering tool definitions correctly for some models. Could you please confirm if this is happening with a specific model version or setup?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly related to the API rendering of tool definitions, which is a bug affecting the API functionality.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T05:39:28.751Z",
+      "ms": 69402
+    },
+    "19045": {
+      "number": 19045,
+      "title": "Optional application-layer security for exposed Ollama servers (attack screening, bans, per-route policies, IP allowlist)",
+      "url": "https://github.com/ollama/ollama/issues/19045",
+      "author": "rennf93",
+      "labels": [
+        "api"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is about adding optional application-layer security to Ollama servers. Could you provide more details or steps to reproduce the problem? Thanks!",
+      "confidence": 0.7,
+      "reason": "The issue describes a security concern and proposes a solution using existing libraries, but lacks concrete details to confirm the problem and evaluate the proposed solution.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:38:19.346Z",
+      "ms": 68545
+    },
     "19075": {
       "number": 19075,
       "title": "ROCm regression on Radeon Pro W5700 (gfx1010): GGML_ASSERT(max_blocks_per_sm > 0) in Ollama 0.35.1",
@@ -3893,6 +4112,92 @@
       "tools": [],
       "at": "2026-12-22T05:35:39.429Z",
       "ms": 52004
+    },
+    "19078": {
+      "number": 19078,
+      "title": "Integer `seed` above 2^53 loses precision (options decoded as float64), so distinct seeds give identical output",
+      "url": "https://github.com/ollama/ollama/issues/19078",
+      "author": "bigblue-r4",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "This issue seems related to how options are handled. Please provide more information or steps to reproduce if possible.",
+      "confidence": 0.7,
+      "reason": "The issue appears to be related to the handling of integer options in the API.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:47:33.800Z",
+      "ms": 63822
+    },
+    "19090": {
+      "number": 19090,
+      "title": "d1-omni: one /v1/systemone request over ~6.5k tokens corrupts the runner (Vulkan iGPU), later requests return wrong answers with HTTP 200 until unload",
+      "url": "https://github.com/ollama/ollama/issues/19090",
+      "author": "adetbekov",
+      "labels": [
+        "bug",
+        "api"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue with the `/v1/systemone` endpoint seems related to the one you're describing. Please provide more details to help us understand and resolve the problem.",
+      "confidence": 0.9,
+      "reason": "The issue is clearly about the `/v1/systemone` API endpoint and has reproducible steps provided in the body.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:51:19.803Z",
+      "ms": 69066
+    },
+    "19093": {
+      "number": 19093,
+      "title": "Expose reasoning (thinking) token counts in API usage for thinking models",
+      "url": "https://github.com/ollama/ollama/issues/19093",
+      "author": "zhao33079-zhao",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": 20204,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is similar to another request for exposing generation throughput. Could you clarify if this is what you're looking for or if you need something different?",
+      "confidence": 0.8,
+      "reason": "The issue is about exposing generation throughput, which is quite similar to the similar issue 20204.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:50:10.735Z",
+      "ms": 60291
+    },
+    "19102": {
+      "number": 19102,
+      "title": "[ollama.com] MLX filter to Models list",
+      "url": "https://github.com/ollama/ollama/issues/19102",
+      "author": "rbukovansky",
+      "labels": [
+        "feature request",
+        "ollama.com"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is similar to an existing issue. Would you mind providing more details about what you are trying to achieve?",
+      "confidence": 0.7,
+      "reason": "The issue is a feature request for adding an MLX filter, which is similar to an existing feature request.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:47:56.092Z",
+      "ms": 22289
     },
     "19111": {
       "number": 19111,
@@ -3915,6 +4220,27 @@
       "at": "2026-12-22T04:37:34.059Z",
       "ms": 30306
     },
+    "19115": {
+      "number": 19115,
+      "title": "v0.40.5 on Jetson Orin Nano 8GB (JetPack 7 / CUDA 13): gemma4:e4b-it-qat fails at num_ctx 16384 (NvMap error 12), 2 tok/s at 8192; fine on v0.35.1",
+      "url": "https://github.com/ollama/ollama/issues/19115",
+      "author": "bonnds104",
+      "labels": [
+        "bug",
+        "linux"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is related to an upgrade from v0.35.1 to v0.40.5. Please provide if you have specific settings or environment details that might help us investigate further.",
+      "confidence": 0.9,
+      "reason": "The issue involves a specific model loading failure with CUDA and Linux environment, common labels and a low confidence as it's a reported bug.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:44:57.272Z",
+      "ms": 61506
+    },
     "19122": {
       "number": 19122,
       "title": "CUDA \"shared object initialization failed\" in the flash-attention MMA kernel loading `clef` / `clef-flash` on RTX 5060 Ti (Blackwell, Windows)",
@@ -3934,6 +4260,95 @@
       "tools": [],
       "at": "2026-12-22T04:39:37.632Z",
       "ms": 27089
+    },
+    "19124": {
+      "number": 19124,
+      "title": "Proposal: add Mux coding agent to ollama launch",
+      "url": "https://github.com/ollama/ollama/issues/19124",
+      "author": "jchristn",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your proposal sounds useful. Could you provide more details on the configuration needed for the existing integration?",
+      "confidence": 0.8,
+      "reason": "The issue is about proposing a feature to integrate a new tool (Mux) with Ollama and doesn't need further reproduction steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:39:52.078Z",
+      "ms": 23323
+    },
+    "19126": {
+      "number": 19126,
+      "title": "mlxrunner: fused linear-attention kernels skip float16 activations",
+      "url": "https://github.com/ollama/ollama/issues/19126",
+      "author": "javulticat",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is related to other MLX and GPU-related issues. Could you provide more details about the specific problem you're encountering?",
+      "confidence": 0.7,
+      "reason": "The issue is similar to existing open issues in the repository.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:40:31.354Z",
+      "ms": 39273
+    },
+    "19127": {
+      "number": 19127,
+      "title": "mlxrunner: Qwen 3.5 vision scrambles mlx-vlm's channels-last patch embedding",
+      "url": "https://github.com/ollama/ollama/issues/19127",
+      "author": "javulticat",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is related to issues with MLX runner and Qwen models. It might be useful to check if other issues with similar symptoms are open.",
+      "confidence": 0.5,
+      "reason": "The title and body describe an issue with MLX runner and Qwen models, suggesting it's a bug related to the API layer.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:41:14.584Z",
+      "ms": 43227
+    },
+    "19128": {
+      "number": 19128,
+      "title": "mlx: create refuses MLX checkpoints whose config.json gives only model_type",
+      "url": "https://github.com/ollama/ollama/issues/19128",
+      "author": "javulticat",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "tools",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue is related to an MLX import issue. Could you provide more information about the model configuration or how you're trying to use it?",
+      "confidence": 0.7,
+      "reason": "The issue title and body indicate an MLX import issue, which is a bug and likely a need for more information.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals",
+        "repo_labels"
+      ],
+      "at": "2026-12-22T05:36:32.170Z",
+      "ms": 52738
     },
     "19139": {
       "number": 19139,
@@ -10621,5 +11036,5 @@
       "ms": 47205
     }
   },
-  "completedSteps": 475
+  "completedSteps": 494
 }
