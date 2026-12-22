@@ -1,10 +1,10 @@
 {
   "version": 1,
   "repo": "ollama/ollama",
-  "status": "interrupted:SIGTERM",
+  "status": "running",
   "startedAt": "2026-12-22T00:42:53.072Z",
-  "updatedAt": "2026-12-22T04:50:08.551Z",
-  "sweep": 3,
+  "updatedAt": "2026-12-22T05:05:52.440Z",
+  "sweep": 4,
   "cursorUpdatedAt": "2026-12-22T02:23:48Z",
   "triaged": {
     "156": {
@@ -50,6 +50,28 @@
       ],
       "at": "2026-12-22T01:28:10.527Z",
       "ms": 28487
+    },
+    "1016": {
+      "number": 1016,
+      "title": "Support AMD GPUs on Intel Macs",
+      "url": "https://github.com/ollama/ollama/issues/1016",
+      "author": "J0hnny007",
+      "labels": [
+        "feature request",
+        "amd",
+        "macos"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue is related to GPU support on your iMac. Please provide more details on your environment and steps to reproduce the issue.",
+      "confidence": 0.8,
+      "reason": "The issue seems to be about AMD GPU compatibility with the app, which is a feature request related to the repository.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T04:59:37.722Z",
+      "ms": 30197
     },
     "1155": {
       "number": 1155,
@@ -237,6 +259,28 @@
       ],
       "at": "2026-12-22T03:56:53.819Z",
       "ms": 9233
+    },
+    "2006": {
+      "number": 2006,
+      "title": "Rate limit download speed on pulling new models",
+      "url": "https://github.com/ollama/ollama/issues/2006",
+      "author": "donuts-are-good",
+      "labels": [
+        "networking"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Hi, thanks for reaching out about improving network limitations. There are a few similar issues open. I'll close this one as a duplicate if you don't need help with this specific feature request.",
+      "confidence": 0.75,
+      "reason": "The issue is about rate limiting in the `pull` command, which is similar to other issues about network limitations and security features.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T04:54:20.639Z",
+      "ms": 25346
     },
     "2169": {
       "number": 2169,
@@ -676,6 +720,77 @@
       "at": "2026-12-22T04:21:48.314Z",
       "ms": 10044
     },
+    "5360": {
+      "number": 5360,
+      "title": "Support for Snapdragon X Elite NPU & GPU ",
+      "url": "https://github.com/ollama/ollama/issues/5360",
+      "author": "flyfox666",
+      "labels": [
+        "0.30",
+        "amd",
+        "api",
+        "app",
+        "bug",
+        "build",
+        "cli",
+        "cloud",
+        "code-reviewed",
+        "codex",
+        "compatibility",
+        "context-length",
+        "create",
+        "docker",
+        "documentation",
+        "embeddings",
+        "feature request",
+        "feedback wanted",
+        "good first issue",
+        "gpu",
+        "harmony",
+        "help wanted",
+        "image",
+        "install",
+        "intel",
+        "js",
+        "launch",
+        "linux",
+        "macos",
+        "memory",
+        "mlx",
+        "model",
+        "needs more info",
+        "networking",
+        "nvidia",
+        "ollama.com",
+        "performance",
+        "pr full build",
+        "python",
+        "question",
+        "registry",
+        "rendering",
+        "responses",
+        "thinking",
+        "tools",
+        "top",
+        "vulkan",
+        "websearch",
+        "windows",
+        "wsl"
+      ],
+      "severity": "low",
+      "area": "tools",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is requesting a feature for ARM-based systems. Let's see if there are any open issues that address similar ARM-related requests.",
+      "confidence": 0.75,
+      "reason": "The issue is requesting a feature for ARM-based systems, which aligns with the 'tools' area and the 'feature request' label.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T05:03:48.362Z",
+      "ms": 35634
+    },
     "5386": {
       "number": 5386,
       "title": "Add environment variable for \"read only\" mode",
@@ -764,6 +879,30 @@
       ],
       "at": "2026-12-22T04:22:25.560Z",
       "ms": 27311
+    },
+    "6230": {
+      "number": 6230,
+      "title": "Add Generate Embedding for Sparse vector",
+      "url": "https://github.com/ollama/ollama/issues/6230",
+      "author": "shashade2012",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be about adding a new feature. Please provide more details about the specific functionality you're interested in.",
+      "confidence": 0.8,
+      "reason": "The issue describes a feature request but does not provide steps to reproduce or a clear expected behavior.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-22T04:59:07.523Z",
+      "ms": 42676
     },
     "6437": {
       "number": 6437,
@@ -1103,6 +1242,30 @@
       "tools": [],
       "at": "2026-12-22T04:44:32.665Z",
       "ms": 11756
+    },
+    "10961": {
+      "number": 10961,
+      "title": "Enable / disable thinking through modelfiles and/or /save functionality.",
+      "url": "https://github.com/ollama/ollama/issues/10961",
+      "author": "stephensrmmartin",
+      "labels": [
+        "feature request",
+        "thinking"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": 17561,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be similar to another one. Please check if your issue is covered by it.",
+      "confidence": 0.75,
+      "reason": "The issue has steps, version, expected and actual behavior details in the title/body, making it less likely to be a new problem.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-22T05:05:52.440Z",
+      "ms": 49411
     },
     "10993": {
       "number": 10993,
@@ -1784,6 +1947,53 @@
       "at": "2026-12-22T04:05:27.132Z",
       "ms": 11274
     },
+    "15393": {
+      "number": 15393,
+      "title": "Add Rockchip NPU support",
+      "url": "https://github.com/ollama/ollama/issues/15393",
+      "author": "MattimaxForce",
+      "labels": [
+        "feature request",
+        "amd"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": 5186,
+      "needs_repro": false,
+      "reply_draft": "This issue seems related to AMD Ryzen NPU support. Please ensure your request aligns with the existing feature request and is relevant to AMD processors.",
+      "confidence": 0.8,
+      "reason": "The issue body does not contain steps to reproduce or version information, but it is a feature request that could be a duplicate of another open issue.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-22T04:53:13.767Z",
+      "ms": 84901
+    },
+    "15419": {
+      "number": 15419,
+      "title": "Ollama Cloud: Frequent 503 errors making cloud models unreliable",
+      "url": "https://github.com/ollama/ollama/issues/15419",
+      "author": "oggixx",
+      "labels": [
+        "cloud",
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": 16082,
+      "needs_repro": false,
+      "reply_draft": "It seems there are similar issues with 503 errors and cloud models. I will review the other issue #16082 to ensure we're addressing the same problem. Let me know if you need any additional information.",
+      "confidence": 0.7,
+      "reason": "The issue appears to be a duplicate of another issue with similar symptoms and a working proposed fix.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:04:33.161Z",
+      "ms": 44797
+    },
     "15497": {
       "number": 15497,
       "title": "OpenAI-compatible streaming: Function.Index still 0 for models without a registered parser (follow-up to #15457 / #15467)",
@@ -2296,6 +2506,26 @@
       ],
       "at": "2026-12-22T01:20:54.391Z",
       "ms": 82220
+    },
+    "17300": {
+      "number": 17300,
+      "title": "[Feature Request] halt/resume function to deny new work | halt and resume commands/APIs to reject new work for graceful load balancer failover",
+      "url": "https://github.com/ollama/ollama/issues/17300",
+      "author": "EndlessEden",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue provides a clear solution for graceful load balancing. Please consider adding the commands and endpoints to halt and resume the server to improve its reliability in dynamic environments.",
+      "confidence": 0.8,
+      "reason": "The issue describes a specific feature request with clear problem and solution, and no need for further investigation.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:00:07.013Z",
+      "ms": 29288
     },
     "17374": {
       "number": 17374,
@@ -2910,6 +3140,27 @@
       "at": "2026-12-22T04:24:49.070Z",
       "ms": 18832
     },
+    "18415": {
+      "number": 18415,
+      "title": "Windows 10: brief visible PowerShell window when opening Ollama desktop 0.34.0",
+      "url": "https://github.com/ollama/ollama/issues/18415",
+      "author": "Cybernickx",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It sounds like you're experiencing a temporary PowerShell window during Ollama's startup. This seems like a bug affecting the CLI. I'll add a label for 'cli' to help with categorization.",
+      "confidence": 0.8,
+      "reason": "The issue is related to the CLI component of Ollama and appears to be a bug based on the symptoms described.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T04:54:57.567Z",
+      "ms": 36925
+    },
     "18419": {
       "number": 18419,
       "title": "/api/codex/v1/responses silently returns empty completion for previous_response_id tool follow-up",
@@ -2932,6 +3183,24 @@
       ],
       "at": "2026-12-22T01:22:37.998Z",
       "ms": 59502
+    },
+    "18431": {
+      "number": 18431,
+      "title": "Anthropic-compat: system-role messages inside `messages` are hoisted into the system block, defeating the prefix cache (Claude Code)",
+      "url": "https://github.com/ollama/ollama/issues/18431",
+      "author": "iabramov",
+      "labels": [],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "Your issue seems to be about a caching problem with the Anthropic-compatible API endpoint. To better understand and address this, could you please provide steps to reproduce the issue? That way, we can look into it further.",
+      "confidence": 0.7,
+      "reason": "The issue description lacks specific steps to reproduce and detailed expected/actual behavior, which makes it unclear and thus marked as needing more information.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T04:57:58.999Z",
+      "ms": 64546
     },
     "18528": {
       "number": 18528,
@@ -3361,6 +3630,26 @@
       "at": "2026-12-22T04:12:34.971Z",
       "ms": 18235
     },
+    "18995": {
+      "number": 18995,
+      "title": "OLLAMA_CONTEXT_LENGTH is not honored when reporting context length via `/api/show` or `/api/tags`",
+      "url": "https://github.com/ollama/ollama/issues/18995",
+      "author": "FlorianFritz",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to how the context length is reported in the API. I'll review and move it to the appropriate labels if needed.",
+      "confidence": 0.9,
+      "reason": "The issue describes a specific problem with the API responses and proposes a solution, indicating a clear problem that needs attention.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:05:03.026Z",
+      "ms": 29862
+    },
     "19025": {
       "number": 19025,
       "title": "QOL Request - folders for chats",
@@ -3466,6 +3755,27 @@
       "at": "2026-12-22T04:16:38.319Z",
       "ms": 36551
     },
+    "19182": {
+      "number": 19182,
+      "title": "Pending eviction (OLLAMA_MAX_LOADED_MODELS=1) is cancelled when a request for the resident model carries keep_alive; waiting request stalls for the full keep_alive",
+      "url": "https://github.com/ollama/ollama/issues/19182",
+      "author": "cheelim1",
+      "labels": [
+        "bug",
+        "performance"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue with one of our models. I recommend investigating as it affects performance and can cause significant delays.",
+      "confidence": 0.8,
+      "reason": "The issue described is a clear performance problem in the API layer that affects model usage.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:00:53.471Z",
+      "ms": 46455
+    },
     "19187": {
       "number": 19187,
       "title": "Calls to a function that isn't in the request's tools are dropped silently (empty response, eval_count > 0)",
@@ -3485,6 +3795,52 @@
       "tools": [],
       "at": "2026-12-22T02:23:01.940Z",
       "ms": 10222
+    },
+    "19191": {
+      "number": 19191,
+      "title": "Flint: integer tool-call arguments in history are re-emitted as float strings (30000 -> \"30000.0\")",
+      "url": "https://github.com/ollama/ollama/issues/19191",
+      "author": "darron",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": 20452,
+      "needs_repro": false,
+      "reply_draft": "The behavior you're experiencing seems related to another issue. Please check if the steps to reproduce there apply to your case.",
+      "confidence": 0.7,
+      "reason": "The issue appears to be a duplicate of another one, so it's likely a CLI-related bug.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:02:23.316Z",
+      "ms": 89841
+    },
+    "19235": {
+      "number": 19235,
+      "title": "install.sh calling sudo immediately after download forces user to be present at download completion",
+      "url": "https://github.com/ollama/ollama/issues/19235",
+      "author": "dangercat-leo",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "medium",
+      "area": "install",
+      "duplicate_of": 17297,
+      "needs_repro": false,
+      "reply_draft": "This issue seems related to another one we've seen before. Please try to reproduce the issue and let us know if it still occurs.",
+      "confidence": 0.7,
+      "reason": "The issue is related to another known issue, so it's a medium severity.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-22T05:03:12.725Z",
+      "ms": 49407
     },
     "19249": {
       "number": 19249,
@@ -3508,6 +3864,114 @@
       ],
       "at": "2026-12-22T04:35:40.498Z",
       "ms": 25610
+    },
+    "19258": {
+      "number": 19258,
+      "title": "Proposal: add OpenSeal to `ollama launch`",
+      "url": "https://github.com/ollama/ollama/issues/19258",
+      "author": "atpiyushk",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your proposal for adding OpenSeal to ollama launch is related to other feature requests. Please check if your issue is distinct.",
+      "confidence": 0.8,
+      "reason": "The issue is a feature request that is similar to other open issues in the repository.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T04:58:24.845Z",
+      "ms": 25844
+    },
+    "19268": {
+      "number": 19268,
+      "title": "`stop` is ignored by models on the MLX engine",
+      "url": "https://github.com/ollama/ollama/issues/19268",
+      "author": "TeaLake1O",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": 20004,
+      "needs_repro": false,
+      "reply_draft": "This issue seems to be about a different aspect of the MLX runner. I'm not sure if this is a duplicate. Could you clarify?",
+      "confidence": 0.7,
+      "reason": "The issue title and body do not align with the provided duplicates.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T04:56:54.450Z",
+      "ms": 40239
+    },
+    "19270": {
+      "number": 19270,
+      "title": "[Cloud][Bug] Beam returns empty responses in OMP while the same model works via OpenCode Go",
+      "url": "https://github.com/ollama/ollama/issues/19270",
+      "author": "blueemptydev-tech",
+      "labels": [
+        "bug",
+        "cloud"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue and it seems like a persistent bug related to the Beam model on Ollama Cloud. Let's investigate further.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly described with steps to reproduce and detailed expected vs. actual behavior.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T04:56:14.209Z",
+      "ms": 31901
+    },
+    "19273": {
+      "number": 19273,
+      "title": "gemma4: a tool call with an unclosed list is dropped silently (repair adds a missing `}` but never a `]`)",
+      "url": "https://github.com/ollama/ollama/issues/19273",
+      "author": "Ciltress",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed your issue and I need a bit more information to investigate. Could you please provide the steps to reproduce the problem?",
+      "confidence": 0.7,
+      "reason": "The issue description provides details about the problem and its impact, but more context is needed for accurate triaging.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T04:55:42.305Z",
+      "ms": 44735
+    },
+    "19276": {
+      "number": 19276,
+      "title": "Ollama does not work even after a fresh install",
+      "url": "https://github.com/ollama/ollama/issues/19276",
+      "author": "suryapratap",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": 17345,
+      "needs_repro": false,
+      "reply_draft": "I noticed this issue is related to your issue. Please provide more details so we can investigate further.",
+      "confidence": 0.7,
+      "reason": "The issue is similar to another one marked as a duplicate, indicating a likely similar problem.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T04:53:55.289Z",
+      "ms": 41520
     },
     "19278": {
       "number": 19278,
@@ -9915,5 +10379,5 @@
       "ms": 47205
     }
   },
-  "completedSteps": 447
+  "completedSteps": 466
 }
