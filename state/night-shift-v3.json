@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "repo": "ollama/ollama",
+  "status": "running",
+  "startedAt": "2026-12-22T00:42:53.072Z",
+  "updatedAt": "2026-12-22T00:57:39.008Z",
+  "sweep": 1,
+  "cursorUpdatedAt": null,
+  "triaged": {
+    "17638": {
+      "number": 17638,
+      "title": "gpt-oss: HTTP 500 \"error parsing tool call\" — ollama rejects a tool call its own model generated",
+      "url": "https://github.com/ollama/ollama/issues/17638",
+      "author": "fabianclain",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue sounds related to a parsing problem. Can you try reproducing with a simpler setup or a different tool to see if the issue persists?",
+      "confidence": 0.7,
+      "reason": "The issue seems to be related to parsing a tool call from a generated model output, which is a common API issue.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:48:14.057Z",
+      "ms": 41006
+    },
+    "19891": {
+      "number": 19891,
+      "title": "MLX runner: prefix-cache snapshots on qwen3.8-flash-next (qwen4_exp) are paged out but never evicted; memory grows ~0.6 GiB per distinct prompt, no tools",
+      "url": "https://github.com/ollama/ollama/issues/19891",
+      "author": "KIETZMANBC",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to memory usage in the API. I'll review the logs and labels to ensure we're not missing anything. Please keep using Ollama and let us know if the issue persists.",
+      "confidence": 0.8,
+      "reason": "The issue appears to be about memory growth in API interactions, which is consistent with the provided details and logs.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:53:09.921Z",
+      "ms": 76692
+    },
+    "20170": {
+      "number": 20170,
+      "title": "Unable to pull MLX models from huggingface",
+      "url": "https://github.com/ollama/ollama/issues/20170",
+      "author": "iloving",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "tools",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like you're having trouble pulling MLX models from HuggingFace. Could you provide more details about your environment and steps to reproduce the issue?",
+      "confidence": 0.9,
+      "reason": "The issue matches the description of an MLX model pull failure and is clearly a bug related to the tool.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T00:46:23.377Z",
+      "ms": 39363
+    },
+    "20204": {
+      "number": 20204,
+      "title": "Feature request: surface generation throughput (tokens/sec) in the desktop app chat UI",
+      "url": "https://github.com/ollama/ollama/issues/20204",
+      "author": "saroshwadia",
+      "labels": [
+        "feature request",
+        "app"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're requesting a feature to display generation throughput in the desktop app chat UI. Could you provide more details about your use case?",
+      "confidence": 0.8,
+      "reason": "The issue is a feature request related to the API and app, and does not require further reproduction steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:47:33.050Z",
+      "ms": 39235
+    },
+    "20208": {
+      "number": 20208,
+      "title": "Add an authentication warning to the FAQ’s proxy and tunnel examples",
+      "url": "https://github.com/ollama/ollama/issues/20208",
+      "author": "NickWick13",
+      "labels": [
+        "documentation"
+      ],
+      "severity": "low",
+      "area": "docs",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to improving the FAQ or authentication documentation. Are you looking for a different solution or more information?",
+      "confidence": 0.9,
+      "reason": "The issue is clearly about documentation and no need for steps to reproduce.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T00:48:56.023Z",
+      "ms": 41965
+    },
+    "20655": {
+      "number": 20655,
+      "title": "Intermittent CUDA crash in `fattn-mma-f16.cuh` on RTX 5060 Laptop; `OLLAMA_FLASH_ATTENTION=0` does not reliably disable flash attention",
+      "url": "https://github.com/ollama/ollama/issues/20655",
+      "author": "longlong354",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to involve inconsistent behavior with the `OLLAMA_FLASH_ATTENTION` environment variable. Could you provide more details about your specific environment, including any recent changes or updates?",
+      "confidence": 0.7,
+      "reason": "The issue provided is reproducible with the given steps and environment details. It does not require any further investigation.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:57:39.008Z",
+      "ms": 77002
+    },
+    "20738": {
+      "number": 20738,
+      "title": "Support Strands Decider v2 (Gemma 4 token readout) on the MLX engine",
+      "url": "https://github.com/ollama/ollama/issues/20738",
+      "author": "nonatofabio",
+      "labels": [
+        "build",
+        "api",
+        "cli"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to the API for serving v2 checkpoints. I'll review it but won't be able to assign it until I see if there are any existing issues that describe the same problem.",
+      "confidence": 0.8,
+      "reason": "The issue details the API changes needed for v2 checkpoints and has reproducible steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:56:22.005Z",
+      "ms": 50779
+    },
+    "20740": {
+      "number": 20740,
+      "title": "App: renaming a chat erases the contents of its attached files and images",
+      "url": "https://github.com/ollama/ollama/issues/20740",
+      "author": "arnavsharma93",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Thank you for reporting this issue. It seems related to the renaming functionality. Could you provide more details on how to reproduce the issue?",
+      "confidence": 0.7,
+      "reason": "The issue appears to be about a specific functionality in the app, and the details provided are clear and relevant to the Ollama repository.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:55:31.225Z",
+      "ms": 34442
+    },
+    "20743": {
+      "number": 20743,
+      "title": "harmony: parser keeps an unused copy of the whole streamed output",
+      "url": "https://github.com/ollama/ollama/issues/20743",
+      "author": "romainhedouin",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "thinking",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems like there's a bug related to the memory management in the HarmonyParser. Could you check if reproducing this issue with a minimal example helps us understand the problem better?",
+      "confidence": 0.7,
+      "reason": "The issue describes a memory leak issue and provides minimal details to reproduce, making it a low-severity bug.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T00:54:56.781Z",
+      "ms": 40223
+    },
+    "20744": {
+      "number": 20744,
+      "title": "Prioritize open-source coding agents in the documentation",
+      "url": "https://github.com/ollama/ollama/issues/20744",
+      "author": "jpoehnelt-bot",
+      "labels": [
+        "question"
+      ],
+      "severity": "low",
+      "area": "docs",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Could you provide more information about the current behavior and what you expect to see? That would help in understanding the issue better.",
+      "confidence": 0.8,
+      "reason": "The issue is about the documentation and asking for a change, which is a question for the maintainers.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:54:16.558Z",
+      "ms": 17184
+    },
+    "20751": {
+      "number": 20751,
+      "title": "Linux ROCm/CUDA iGPU: use_mmap: true ignored (always --load-mode dio), and memory accounting drops host-resident model buffers at full offload",
+      "url": "https://github.com/ollama/ollama/issues/20751",
+      "author": "JoHoenk",
+      "labels": [
+        "bug",
+        "amd",
+        "api"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be related to memory management on Linux with integrated GPUs. I'm not sure how to proceed without more details about the steps to reproduce the issue.",
+      "confidence": 0.8,
+      "reason": "The issue appears to be a bug in memory management for models on Linux with integrated GPUs, and the symptoms are clear based on the log output.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:53:59.373Z",
+      "ms": 49451
+    },
+    "20753": {
+      "number": 20753,
+      "title": "Ctrl + K at the start of the prompt cuts a letter from the placeholder text and inserts a newline",
+      "url": "https://github.com/ollama/ollama/issues/20753",
+      "author": "linobollansee",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I couldn't find any issues that seem to describe your problem. Please provide more details about the steps to reproduce.",
+      "confidence": 0.7,
+      "reason": "The issue seems to be a known bug, as there are similar issues reported.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T00:51:53.228Z",
+      "ms": 43058
+    },
+    "20755": {
+      "number": 20755,
+      "title": "larger models crash on load with 0xc0000409 / \"CUDA error: shared object initialization failed\" (regression from 0.40.21, Windows)",
+      "url": "https://github.com/ollama/ollama/issues/20755",
+      "author": "HadesATLS",
+      "labels": [
+        "bug",
+        "amd",
+        "gpu",
+        "windows"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": 20655,
+      "needs_repro": false,
+      "reply_draft": "It looks like your issue is similar to another open issue. If you can provide steps to reproduce, it will help us address the problem more quickly.",
+      "confidence": 0.7,
+      "reason": "The issue seems to be related to CUDA shared memory initialization failures, which is a known issue across multiple similar reports.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T00:51:10.169Z",
+      "ms": 76367
+    },
+    "20761": {
+      "number": 20761,
+      "title": "RTX 3080 Ti Laptop + muse-glimmer-1.5 (IQ3_S) crashes at load with illegal instruction / 0xc0000409 on Ollama 0.40.25 (cuda_v12)",
+      "url": "https://github.com/ollama/ollama/issues/20761",
+      "author": "Haiwangking",
+      "labels": [
+        "bug",
+        "windows"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "I need more information to investigate this issue. Please provide the full log around the crash, driver version, ollama --version, and nvidia-smi. Let me know if this is related to other issues or if you have any other details that could help.",
+      "confidence": 0.7,
+      "reason": "The issue appears to be related to a CUDA kernel or multimodal graph bug in llama.cpp b13494, but requires further investigation with additional logs and configuration details.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:49:53.801Z",
+      "ms": 57776
+    },
+    "20764": {
+      "number": 20764,
+      "title": "App: editing a message replaces attachments that share a file name",
+      "url": "https://github.com/ollama/ollama/issues/20764",
+      "author": "arnavsharma93",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Thank you for reporting this issue. Your detailed steps have helped us understand the problem. We'll review it and get back to you soon.",
+      "confidence": 0.9,
+      "reason": "The issue is clearly described and reproducible from the given steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:46:53.814Z",
+      "ms": 30437
+    },
+    "20767": {
+      "number": 20767,
+      "title": "App: attached .docx files are never read; the model gets \"[Binary file]\"",
+      "url": "https://github.com/ollama/ollama/issues/20767",
+      "author": "arnavsharma93",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is an issue with the desktop app not handling .docx files correctly. Please provide any additional details you have.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly a bug with the desktop app handling of .docx files.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:45:44.013Z",
+      "ms": 32356
+    },
+    "20769": {
+      "number": 20769,
+      "title": "mlxrunner/tokenizer: BPE encode spends most of its time hashing strings",
+      "url": "https://github.com/ollama/ollama/issues/20769",
+      "author": "JimmyChen02",
+      "labels": [
+        "thinking",
+        "good first issue"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed you have a proposal for improving the efficiency of the BPE encoding process. It seems like a good first issue. Do you need help with writing the PR?",
+      "confidence": 0.7,
+      "reason": "The issue is a proposal for improvement with supporting code and benchmarks provided.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:45:11.656Z",
+      "ms": 23527
+    },
+    "20773": {
+      "number": 20773,
+      "title": "App: text files saved as UTF-16 or Windows-1252 reach the model as \"[Binary file]\"",
+      "url": "https://github.com/ollama/ollama/issues/20773",
+      "author": "arnavsharma93",
+      "labels": [
+        "bug",
+        "cli",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I can see this is a text file encoding issue. Could you confirm if the problem persists on other operating systems or with other input methods?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly described with steps to reproduce, expected behavior, and actual behavior. It is tagged as a CLI issue, given the context from the title and the body. The labels are from the repo_labels function, and the issue is neither duplicate nor critical.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:44:48.128Z",
+      "ms": 43739
+    },
+    "20776": {
+      "number": 20776,
+      "title": "Support importing KZ22 (.kz) checkpoints that restore to an existing GGUF",
+      "url": "https://github.com/ollama/ollama/issues/20776",
+      "author": "skidneydudz",
+      "labels": [
+        "question",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're working on importing a custom checkpoint format. I'll need more details on how this differs from the standard GGUF format and what version of Ollama you're using to reproduce the issue.",
+      "confidence": 0.8,
+      "reason": "The issue is about importing a custom checkpoint format and asking for guidance, which fits the 'question' and 'needs more info' labels.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T00:44:04.388Z",
+      "ms": 50388
+    }
+  },
+  "completedSteps": 19
+}
