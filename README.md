@@ -85,6 +85,14 @@ The log then shows `shift resumed from_step=N`, and the issues finished before t
 | `MAX_PAGES` | `25` | pages of 100 open issues loaded into the queue |
 | `CHUNK_SECONDS` | `0` | length of one chunk of a chained shift; `0` means one job |
 
+## The demo
+
+The demo video is built from the run's own artefacts rather than screen-recorded:
+`python3 scripts/make-demo-video.py` renders every frame from `runs/night-shift-v3.log`,
+`state/night-shift-v3.json` and `reports/morning-report.md`, so what is on screen is
+what the run produced, including the lines where a call failed. It is captioned, so
+it works muted.
+
 ## The six-hour run
 
 A GitHub-hosted runner stops a job at six hours, and the Night Shift event asks
