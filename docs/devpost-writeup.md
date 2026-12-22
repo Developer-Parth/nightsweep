@@ -41,6 +41,10 @@ It returns one JSON object: `labels`, `severity`, `area`, `duplicate_of`, `needs
 
 {{SWEEP_COUNT}} sweeps, {{ISSUES_TRIAGED}} issues triaged, {{DUPLICATES}} duplicate candidates, {{NEEDS_REPRO}} issues that need more information, {{LOW_CONFIDENCE}} below 50% confidence. The log covers {{RUN_START}} to {{RUN_END}}; the last issue was triaged at {{LAST_TRIAGE}}. After that the crew keeps sweeping every five minutes, which is the sweep line you can see in the log, and picks up anything new that arrives.
 
+## The blocks before this one
+
+This is the third block. The first triaged 200 issues in 92 minutes and then went quiet, because it walked the issue list with a `since` cursor that starved the backlog after the opening sweep. The second triaged 225 issues over three and a half hours and then hung inside a single model call that never returned; the chunk holding it was killed by its own job timeout, so the last chunk and the morning report never ran. Both logs are still in the repository, `runs/night-shift-clean.log` and `runs/night-shift-v2.log`, because a run that hides its own failures is not worth trusting. Every model call now has a hard timeout, the shift process itself runs under `timeout`, and a failed commit or push fails the job. The numbers above are from the block that ran after all three fixes.
+
 ## Stack
 
 - Omega (`@future-agi/omega-core`) for the agent runtime and the tool contract
