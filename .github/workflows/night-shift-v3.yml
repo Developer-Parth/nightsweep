@@ -1,0 +1,179 @@
+# Night Shift, third block. Six hours and five minutes of unattended triage,
+# run as five chained 80-minute jobs because a GitHub-hosted runner is capped at
+# six hours per job.
+#
+# What is different from the second block, and why: one triage call stalled and
+# never returned, the shift sat inside it, and the chunk was killed by its own
+# 110-minute job timeout with shift-4 and the report skipped. So now every model
+# call has a hard timeout, the shift process itself is wrapped in `timeout`, the
+# chunks are shorter than their job limit, and the report job runs even if a
+# chunk fails.
+#
+# What is different from the first block, and why:
+# 1. Supply. The first block walked the issue list with a `since` cursor, so
+#    after the opening sweep it only ever saw issues updated since the last
+#    sweep, and the queue dried up after 200. This block keeps the whole open
+#    issue list in memory (up to 25 pages, ~2500 issues) and only re-lists when
+#    fewer than 50 untriaged issues remain.
+# 2. Liveness. The shift writes a sweep line every five minutes even when a
+#    sweep triages nothing, and this workflow appends its own heartbeat line to
+#    the same log every 15 minutes, so the log proves the shift was alive across
+#    the whole span instead of stopping when the queue went quiet.
+# 3. Visibility. No `|| true` around commit and push. A failed push is retried
+#    three times and then fails the job, so a silent green chunk cannot happen
+#    again.
+name: Night Shift v3
+
+on:
+  workflow_dispatch:
+    inputs:
+      shift_seconds:
+        description: Total shift length in seconds
+        default: "21900"
+
+permissions:
+  contents: write
+  issues: read
+
+env:
+  NIGHTSWEEP_REPO: ollama/ollama
+  NIGHTSWEEP_LOG: runs/night-shift-v3.log
+  NIGHTSWEEP_STATE: state/night-shift-v3.json
+  NIGHTSWEEP_MODEL: ollama:qwen2.5:3b
+  NIGHTSWEEP_TRIAGE_TIMEOUT_MS: "180000"
+  SHIFT_SECONDS: ${{ github.event.inputs.shift_seconds || '21900' }}
+  SWEEP_SECONDS: "300"
+  CHUNK_SECONDS: "4800"
+  MAX_PER_SWEEP: "200"
+  MAX_PAGES: "25"
+
+jobs:
+  shift-1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps: &shift-steps
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.18.0"
+      - run: npm install --no-audit --no-fund
+      - name: Tests
+        run: npm test
+      - name: Cache the model
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama/models
+          key: ollama-qwen2.5-3b
+      - name: Install Ollama and serve it
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do
+            curl -sf http://localhost:11434/api/tags > /dev/null && break
+            sleep 2
+          done
+          ollama pull qwen2.5:3b
+      - name: Run the chunk and commit every 15 minutes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OLLAMA_HOST: http://localhost:11434
+        run: |
+          set +e
+          # checkout checks out the commit the workflow was dispatched from, not
+          # the branch tip. On the first block that left every later chunk
+          # rebasing against a stale base, so its commits conflicted and its
+          # push was rejected. Start every chunk on the real tip instead.
+          git fetch origin main
+          git reset --hard origin/main
+          git config user.name "nightsweep"
+          git config user.email "nightsweep@users.noreply.github.com"
+          mkdir -p runs state reports proposals replies
+          echo "chunk start $(date -u +%FT%TZ) head=$(git rev-parse --short HEAD)"
+          timeout -k 30 $((CHUNK_SECONDS + 120)) node src/shift.mjs > runs/job-v3.log 2>&1 &
+          PID=$!
+          push_retry() {
+            for t in 1 2 3; do
+              if git push; then echo "   pushed $(git rev-parse --short HEAD)"; return 0; fi
+              echo "   push attempt $t failed; rebasing and retrying"
+              git pull --rebase --autostash || echo "   rebase failed"
+              sleep 10
+            done
+            return 1
+          }
+          FAILED=0
+          for i in 1 2 3 4 5; do
+            sleep 900
+            echo "$(TZ=Asia/Kolkata date +%Y-%m-%dT%H:%M:%S%:z) chunk heartbeat cycle=$i pid=$PID" >> runs/night-shift-v3.log
+            echo "== commit cycle $i $(date -u +%FT%TZ)"
+            git add -A
+            if git diff --cached --quiet; then
+              echo "   nothing to commit"
+            else
+              if git commit -m "night shift v3: $(date -u +%FT%TZ)"; then
+                git pull --rebase --autostash || echo "   rebase failed"
+                push_retry || { echo "::error::push failed during chunk"; FAILED=1; }
+              else
+                echo "::error::commit failed during chunk"; FAILED=1
+              fi
+            fi
+            kill -0 $PID 2>/dev/null || break
+          done
+          wait $PID
+          echo "shift exit code: $?"
+          git add -A
+          if git commit -m "night shift v3 chunk end: $(date -u +%FT%TZ)"; then :; else echo "   nothing to commit at chunk end"; fi
+          git pull --rebase --autostash || echo "   rebase failed"
+          push_retry || { echo "::error::push failed at chunk end"; FAILED=1; }
+          echo "chunk finished $(date -u +%FT%TZ) head=$(git rev-parse --short HEAD)"
+          exit $FAILED
+
+  shift-2:
+    needs: shift-1
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps: *shift-steps
+
+  shift-3:
+    needs: shift-2
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps: *shift-steps
+
+  shift-4:
+    needs: shift-3
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps: *shift-steps
+
+  shift-5:
+    needs: shift-4
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps: *shift-steps
+
+  report:
+    needs: shift-5
+    if: always()
+    runs-on: ubuntu-latest
+    env:
+      NIGHTSWEEP_STATE: state/night-shift-v3.json
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.18.0"
+      - run: npm install --no-audit --no-fund
+      - run: npm run report
+      - name: Fill the writeup with the run's own numbers
+        run: node scripts/fill-writeup.mjs
+      - name: Commit the morning report
+        run: |
+          set +e
+          git config user.name "nightsweep"
+          git config user.email "nightsweep@users.noreply.github.com"
+          git add -A
+          git commit -m "morning report v3" || echo "nothing to commit"
+          for t in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 10; done
+          echo "report done $(date -u +%FT%TZ)"
