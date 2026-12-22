@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "repo": "ollama/ollama",
+  "status": "completed",
+  "startedAt": "2026-12-22T05:26:47.513Z",
+  "updatedAt": "2026-12-22T05:37:27.054Z",
+  "sweep": 2,
+  "cursorUpdatedAt": "2026-12-22T02:23:48Z",
+  "triaged": {
+    "20655": {
+      "number": 20655,
+      "title": "Intermittent CUDA crash in `fattn-mma-f16.cuh` on RTX 5060 Laptop; `OLLAMA_FLASH_ATTENTION=0` does not reliably disable flash attention",
+      "url": "https://github.com/ollama/ollama/issues/20655",
+      "author": "longlong354",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems you've provided relevant logs and details, but we still need to understand why `OLLAMA_FLASH_ATTENTION=0` doesn't work as expected. Please try reproducing the issue and let us know if it happens consistently or if there are any additional steps or configurations that help.",
+      "confidence": 0.7,
+      "reason": "The issue description and logs provide clear evidence of the problem, but more information on the environment and steps to reproduce are needed.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:31:30.607Z",
+      "ms": 108431
+    },
+    "20755": {
+      "number": 20755,
+      "title": "larger models crash on load with 0xc0000409 / \"CUDA error: shared object initialization failed\" (regression from 0.40.21, Windows)",
+      "url": "https://github.com/ollama/ollama/issues/20755",
+      "author": "HadesATLS",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is about a crash when loading larger models. Could you provide more details if possible?",
+      "confidence": 0.9,
+      "reason": "The issue is clearly related to loading larger models and a CUDA error.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:33:03.732Z",
+      "ms": 93125
+    },
+    "20767": {
+      "number": 20767,
+      "title": "App: attached .docx files are never read; the model gets \"[Binary file]\"",
+      "url": "https://github.com/ollama/ollama/issues/20767",
+      "author": "arnavsharma93",
+      "labels": [
+        "bug",
+        "api"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": 20773,
+      "needs_repro": false,
+      "reply_draft": "This issue seems related to a previous issue where text files were not being recognized. Please provide more details to help us understand the problem better.",
+      "confidence": 0.75,
+      "reason": "The issue shares a similar title and behavior with another open issue in the repository.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-22T05:37:27.052Z",
+      "ms": 129871
+    },
+    "20769": {
+      "number": 20769,
+      "title": "mlxrunner/tokenizer: BPE encode spends most of its time hashing strings",
+      "url": "https://github.com/ollama/ollama/issues/20769",
+      "author": "JimmyChen02",
+      "labels": [
+        "thinking",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed you're working on optimizing the tokenizer. It seems like a complex issue. Could you provide more details on the current state of the PR and any other relevant information?",
+      "confidence": 0.7,
+      "reason": "The issue describes a performance issue in the MLX runner's tokenizer and proposes a solution. However, it lacks detailed steps to reproduce, version information, or expected behavior.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:35:17.181Z",
+      "ms": 25363
+    },
+    "20773": {
+      "number": 20773,
+      "title": "App: text files saved as UTF-16 or Windows-1252 reach the model as \"[Binary file]\"",
+      "url": "https://github.com/ollama/ollama/issues/20773",
+      "author": "arnavsharma93",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're encountering issues with text files being sent to the model incorrectly. Could you please provide more details on your operating system and the exact steps you used to reproduce the issue?",
+      "confidence": 0.7,
+      "reason": "The issue seems to match another reported issue with similar symptoms.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:34:51.818Z",
+      "ms": 71769
+    },
+    "20776": {
+      "number": 20776,
+      "title": "Support importing KZ22 (.kz) checkpoints that restore to an existing GGUF",
+      "url": "https://github.com/ollama/ollama/issues/20776",
+      "author": "skidneydudz",
+      "labels": [],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Hi skidneydudz, I see you're looking to support importing KZ22 (.kz) checkpoints. I'd suggest we discuss this further as it's an interesting feature request. Would you like to work on this?",
+      "confidence": 0.8,
+      "reason": "The issue is about supporting a specific checkpoint format, which is a non-trivial API change and needs discussion and possibly implementation.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:33:40.048Z",
+      "ms": 36315
+    },
+    "20782": {
+      "number": 20782,
+      "title": "mistral-5-nano: library page advertises image input, but all tags are text-only",
+      "url": "https://github.com/ollama/ollama/issues/20782",
+      "author": "deep1305",
+      "labels": [
+        "feature request",
+        "good first issue"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Thank you for your issue. We appreciate you reporting this. We will review the request for adding vision support and will look into the image input capabilities of the model.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about a feature request and does not require reproducing, as the steps, version, expected/actual behavior details are present in the body.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-22T05:29:42.176Z",
+      "ms": 64586
+    }
+  },
+  "completedSteps": 7
+}

@@ -1,0 +1,16 @@
+2026-12-22T10:56:47+05:30 shift started repo=ollama/ollama model=ollama:qwen2.5:3b shift_hours=0.17 sweep_minutes=1.00
+2026-12-22T10:57:07+05:30 index loaded open_issues=2500 labels=51 untriaged=2500
+2026-12-22T10:57:07+05:30 sweep start sweep=1 candidates=2500
+2026-12-22T10:58:19+05:30 shift resumed from_step=0 sweep=1 triaged_so_far=0
+2026-12-22T10:58:37+05:30 index loaded open_issues=2500 labels=51 untriaged=2500
+2026-12-22T10:58:37+05:30 sweep start sweep=2 candidates=2500
+2026-12-22T10:59:42+05:30 triaged sweep=2 step=1 number=20782 severity=low labels=feature_request,good_first_issue dup=null needs_repro=false conf=0.8 tools=similar_issues,repro_signals ms=64586
+2026-12-22T11:01:30+05:30 triaged sweep=2 step=2 number=20655 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=108431
+2026-12-22T11:03:03+05:30 triaged sweep=2 step=3 number=20755 severity=low labels=bug dup=null needs_repro=false conf=0.9 tools=similar_issues ms=93126
+2026-12-22T11:03:40+05:30 dropped unknown labels number=20776 labels=needmoreinfo
+2026-12-22T11:03:40+05:30 triaged sweep=2 step=4 number=20776 severity=low labels=none dup=null needs_repro=false conf=0.8 tools=none ms=36315
+2026-12-22T11:04:51+05:30 triaged sweep=2 step=5 number=20773 severity=medium labels=bug dup=null needs_repro=false conf=0.7 tools=similar_issues ms=71769
+2026-12-22T11:05:17+05:30 triaged sweep=2 step=6 number=20769 severity=low labels=thinking,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=25363
+2026-12-22T11:07:27+05:30 triaged sweep=2 step=7 number=20767 severity=medium labels=bug,api dup=20773 needs_repro=false conf=0.75 tools=similar_issues,repro_signals ms=129872
+2026-12-22T11:07:27+05:30 sweep done sweep=2 triaged_this_sweep=7 total_steps=7
+2026-12-22T11:07:27+05:30 shift complete steps=7 issues=7 report=reports/morning-report.md
