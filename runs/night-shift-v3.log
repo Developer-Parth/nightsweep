@@ -598,3 +598,12 @@
 2026-12-22T11:34:13+05:30 triaged sweep=4 step=509 number=19000 severity=low labels=feature_request dup=null needs_repro=false conf=0.6 tools=none ms=53539
 2026-12-22T11:36:09+05:30 triaged sweep=4 step=510 number=13397 severity=low labels=bug,windows dup=null needs_repro=false conf=0.75 tools=none ms=115899
 2026-12-22T11:36:33+05:30 chunk heartbeat cycle=5 pid=2617
+2026-12-22T11:36:59+05:30 triaged sweep=4 step=511 number=18491 severity=medium labels=cli,bug dup=null needs_repro=false conf=0.9 tools=none ms=50139
+2026-12-22T11:38:35+05:30 triaged sweep=4 step=512 number=16056 severity=low labels=feature_request,amd,api,app,bug,build,cli,cloud,code-reviewed,compatibility,context-length,create,docker,documentation,embeddings,feedback_wanted,good_first_issue,gpt-oss,gpu,harmony,help_wanted,image,install,intel,js,launch,linux,macos,memory,mlx,model,needs_more_info,networking,nvidia,ollama.com,performance,pr_full_build,python,question,registry,rendering,responses,thinking,tools,top,vulkan,websearch,windows,wsl dup=null needs_repro=false conf=0.7 tools=repo_labels,similar_issues,repro_signals ms=95965
+2026-12-22T11:39:59+05:30 triaged sweep=4 step=513 number=18865 severity=medium labels=build,bug dup=null needs_repro=false conf=0.8 tools=none ms=83458
+2026-12-22T11:40:34+05:30 triaged sweep=4 step=514 number=2588 severity=low labels=documentation,api dup=null needs_repro=false conf=0.8 tools=similar_issues,repo_labels ms=35270
+2026-12-22T11:41:36+05:30 triaged sweep=4 step=515 number=17782 severity=medium labels=bug,amd dup=18131 needs_repro=false conf=0.8 tools=similar_issues,repro_signals ms=61500
+2026-12-22T11:42:31+05:30 dropped unknown labels number=18232 labels=cuda,needs-repro
+2026-12-22T11:42:31+05:30 triaged sweep=4 step=516 number=18232 severity=medium labels=bug dup=null needs_repro=true conf=0.7 tools=none ms=55486
+2026-12-22T11:42:31+05:30 sweep done sweep=4 triaged_this_sweep=69 total_steps=516
+2026-12-22T11:42:31+05:30 chunk complete steps=516 issues=516 next=resume_in_the_next_chunk

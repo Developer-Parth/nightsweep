@@ -1,9 +1,9 @@
 {
   "version": 1,
   "repo": "ollama/ollama",
-  "status": "running",
+  "status": "chunk-complete",
   "startedAt": "2026-12-22T00:42:53.072Z",
-  "updatedAt": "2026-12-22T06:06:09.779Z",
+  "updatedAt": "2026-12-22T06:12:31.605Z",
   "sweep": 4,
   "cursorUpdatedAt": "2026-12-22T02:23:48Z",
   "triaged": {
@@ -399,6 +399,30 @@
       ],
       "at": "2026-12-22T04:00:47.177Z",
       "ms": 29869
+    },
+    "2588": {
+      "number": 2588,
+      "title": "[Documentation request] API - <GenerateResponse> and other endpoints - options",
+      "url": "https://github.com/ollama/ollama/issues/2588",
+      "author": "JonoLF",
+      "labels": [
+        "documentation",
+        "api"
+      ],
+      "severity": "low",
+      "area": "docs",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to API documentation. Could you provide more details about what specific information you need or any specific examples you are looking for?",
+      "confidence": 0.8,
+      "reason": "The issue title and body indicate a request for documentation, and the current labels are appropriate.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repo_labels"
+      ],
+      "at": "2026-12-22T06:10:34.613Z",
+      "ms": 35268
     },
     "2819": {
       "number": 2819,
@@ -2413,6 +2437,78 @@
       "at": "2026-12-22T04:08:44.868Z",
       "ms": 35387
     },
+    "16056": {
+      "number": 16056,
+      "title": "NVDIA nvfp4 support for ollama",
+      "url": "https://github.com/ollama/ollama/issues/16056",
+      "author": "Huckies",
+      "labels": [
+        "feature request",
+        "amd",
+        "api",
+        "app",
+        "bug",
+        "build",
+        "cli",
+        "cloud",
+        "code-reviewed",
+        "compatibility",
+        "context-length",
+        "create",
+        "docker",
+        "documentation",
+        "embeddings",
+        "feedback wanted",
+        "good first issue",
+        "gpt-oss",
+        "gpu",
+        "harmony",
+        "help wanted",
+        "image",
+        "install",
+        "intel",
+        "js",
+        "launch",
+        "linux",
+        "macos",
+        "memory",
+        "mlx",
+        "model",
+        "needs more info",
+        "networking",
+        "nvidia",
+        "ollama.com",
+        "performance",
+        "pr full build",
+        "python",
+        "question",
+        "registry",
+        "rendering",
+        "responses",
+        "thinking",
+        "tools",
+        "top",
+        "vulkan",
+        "websearch",
+        "windows",
+        "wsl"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue might be related to the NVFP4 support. I've found similar issues that might be relevant. Would you mind checking if the details align with your problem?",
+      "confidence": 0.7,
+      "reason": "The issue is about missing NVFP4 support for the model and is related to API problems.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-22T06:08:35.884Z",
+      "ms": 95962
+    },
     "16060": {
       "number": 16060,
       "title": "Phone number verification does not accept non‑US numbers (Germany) – cannot register for paid plan",
@@ -3097,6 +3193,30 @@
       "at": "2026-12-22T04:41:43.058Z",
       "ms": 57829
     },
+    "17782": {
+      "number": 17782,
+      "title": "qwen3.8:27b Could not load \"TensileLibrary_lazy_gfx1200.dat\"",
+      "url": "https://github.com/ollama/ollama/issues/17782",
+      "author": "Vincenzov39010",
+      "labels": [
+        "bug",
+        "amd"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": 18131,
+      "needs_repro": false,
+      "reply_draft": "This issue seems related to a known problem with the cache issue. Could you try upgrading to the latest version to see if it resolves your issue?",
+      "confidence": 0.8,
+      "reason": "The issue is reported to be related to cache issues, which is a known problem and has been marked as a duplicate.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals"
+      ],
+      "at": "2026-12-22T06:11:36.113Z",
+      "ms": 61498
+    },
     "17789": {
       "number": 17789,
       "title": "can we please document nvidia driver support for old gpu",
@@ -3371,6 +3491,26 @@
       "at": "2026-12-22T02:25:42.947Z",
       "ms": 12903
     },
+    "18232": {
+      "number": 18232,
+      "title": "CUDA crash (0xc0000409, shared object initialization failed) on Blackwell RTX 5060 Ti — root cause: num_ctx affects Flash Attention MMA kernel shared memory allocation",
+      "url": "https://github.com/ollama/ollama/issues/18232",
+      "author": "Jasserakano",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "Hi Jasserakano, I noticed you encountered a CUDA crash on your system. While the issue seems clear, I need more details to reproduce it. Can you provide steps to reproduce, the expected behavior, and the actual behavior you observed? Thanks!",
+      "confidence": 0.7,
+      "reason": "The issue is clearly related to CUDA and GPU/CPU offloading, but lacks reproducible steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:12:31.598Z",
+      "ms": 55483
+    },
     "18252": {
       "number": 18252,
       "title": "qwen2.5-coder:3b-instruct q2_K / q3_K_S / q3_K_M / q3_K_L library artifacts are functionally broken (0% on code tasks; sibling quants unaffected)",
@@ -3581,6 +3721,27 @@
       "tools": [],
       "at": "2026-12-22T04:57:58.999Z",
       "ms": 64546
+    },
+    "18491": {
+      "number": 18491,
+      "title": "Connect to Claude Desktop forks into a new anonymous account instead of the signed-in session, and Disconnect intermittently fails to restore it",
+      "url": "https://github.com/ollama/ollama/issues/18491",
+      "author": "soulhakr",
+      "labels": [
+        "cli",
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "This issue seems to be related to the integration between Ollama and Claude Desktop. I noticed that the current integration forks a new account instead of using the existing session. Could you please confirm if this behavior is intentional?",
+      "confidence": 0.9,
+      "reason": "The issue describes a specific behavior that contradicts the documentation and previous implementations.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:06:59.919Z",
+      "ms": 50136
     },
     "18528": {
       "number": 18528,
@@ -4002,6 +4163,27 @@
       "tools": [],
       "at": "2026-12-22T04:09:59.039Z",
       "ms": 32898
+    },
+    "18865": {
+      "number": 18865,
+      "title": "Clef / Clef Flash: n_ubatch is forced to n_ctx, so default num_ctx 16384 fails to load (OOM / GGML_ASSERT)",
+      "url": "https://github.com/ollama/ollama/issues/18865",
+      "author": "Altandreas",
+      "labels": [
+        "build",
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "This issue seems related to the context length settings. Please try reducing the `num_ctx` and `n_ubatch` to see if the issue is resolved.",
+      "confidence": 0.8,
+      "reason": "The issue describes a memory allocation failure when setting `num_ctx` and `n_ubatch` to a high value, which is a clear bug in the current implementation.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:09:59.342Z",
+      "ms": 83455
     },
     "18885": {
       "number": 18885,
@@ -11381,5 +11563,5 @@
       "ms": 47205
     }
   },
-  "completedSteps": 510
+  "completedSteps": 516
 }
