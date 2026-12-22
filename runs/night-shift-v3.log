@@ -540,3 +540,9 @@
 2026-12-22T10:35:03+05:30 triaged sweep=4 step=465 number=18995 severity=medium labels=bug dup=null needs_repro=false conf=0.9 tools=none ms=29865
 2026-12-22T10:35:52+05:30 triaged sweep=4 step=466 number=10961 severity=low labels=feature_request,thinking dup=17561 needs_repro=false conf=0.75 tools=similar_issues,repro_signals ms=49414
 2026-12-22T10:36:26+05:30 chunk heartbeat cycle=1 pid=2617
+2026-12-22T10:37:30+05:30 triaged sweep=4 step=467 number=18980 severity=low labels=bug dup=null needs_repro=true conf=0.8 tools=none ms=97569
+2026-12-22T10:40:30+05:30 triage failed number=16245 error=timeout_after_180000ms:_triage_#16245
+2026-12-22T10:43:30+05:30 triage failed number=15453 error=timeout_after_180000ms:_triage_#15453
+2026-12-22T10:46:30+05:30 triage failed number=17696 error=timeout_after_180000ms:_triage_#17696
+2026-12-22T10:49:30+05:30 triage failed number=19113 error=timeout_after_180000ms:_triage_#19113
+2026-12-22T10:51:28+05:30 chunk heartbeat cycle=2 pid=2617

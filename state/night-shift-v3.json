@@ -3,7 +3,7 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-22T00:42:53.072Z",
-  "updatedAt": "2026-12-22T05:05:52.440Z",
+  "updatedAt": "2026-12-22T05:07:30.010Z",
   "sweep": 4,
   "cursorUpdatedAt": "2026-12-22T02:23:48Z",
   "triaged": {
@@ -3605,6 +3605,26 @@
       ],
       "at": "2026-12-22T01:13:42.371Z",
       "ms": 86569
+    },
+    "18980": {
+      "number": 18980,
+      "title": "massive generation problems since 10-10",
+      "url": "https://github.com/ollama/ollama/issues/18980",
+      "author": "fce2",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "thinking",
+      "duplicate_of": null,
+      "needs_repro": true,
+      "reply_draft": "It seems like you're experiencing issues with the model generation. Please provide more details such as the steps you're taking and the expected vs actual results.",
+      "confidence": 0.8,
+      "reason": "The issue doesn't contain steps to reproduce or expected vs actual details, so it's unclear how to proceed.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:07:30.010Z",
+      "ms": 97567
     },
     "18994": {
       "number": 18994,
@@ -10379,5 +10399,5 @@
       "ms": 47205
     }
   },
-  "completedSteps": 466
+  "completedSteps": 467
 }
