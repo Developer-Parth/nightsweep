@@ -68,6 +68,22 @@ jobs:
           cat state/pull-the-plug.json | head -40
           echo "----- log line count -----"
           wc -l runs/pull-the-plug.log
+      - name: Commit the evidence
+        if: always()
+        run: |
+          set +e
+          git fetch origin main
+          git reset --hard origin/main
+          git config user.name "nightsweep"
+          git config user.email "nightsweep@users.noreply.github.com"
+          mkdir -p runs state
+          cp -f runs/pull-the-plug.log runs/pull-the-plug.log 2>/dev/null
+          git add -A
+          git commit -m "pull the plug: $(date -u +%FT%TZ)" || echo "nothing to commit"
+          for t in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && { echo "pushed on attempt $t"; break; }
+            echo "push attempt $t failed"; sleep 15
+          done
       - name: Upload the evidence
         if: always()
         uses: actions/upload-artifact@v4
