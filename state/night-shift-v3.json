@@ -3,7 +3,7 @@
   "repo": "ollama/ollama",
   "status": "running",
   "startedAt": "2026-12-22T00:42:53.072Z",
-  "updatedAt": "2026-12-22T05:51:19.804Z",
+  "updatedAt": "2026-12-22T06:06:09.779Z",
   "sweep": 4,
   "cursorUpdatedAt": "2026-12-22T02:23:48Z",
   "triaged": {
@@ -1042,6 +1042,27 @@
       "at": "2026-12-22T04:04:34.746Z",
       "ms": 9255
     },
+    "7047": {
+      "number": 7047,
+      "title": "Uneven split across GPUs",
+      "url": "https://github.com/ollama/ollama/issues/7047",
+      "author": "KMouratidis",
+      "labels": [
+        "bug",
+        "memory"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like your issue is related to memory usage across GPUs. Can you provide more details or steps to reproduce this issue?",
+      "confidence": 0.9,
+      "reason": "The issue describes a memory imbalance issue and has a relatively clear and specific body.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:53:01.117Z",
+      "ms": 101311
+    },
     "7109": {
       "number": 7109,
       "title": "Downloading models too slow",
@@ -1750,6 +1771,27 @@
       "at": "2026-12-22T03:43:08.430Z",
       "ms": 7395
     },
+    "13397": {
+      "number": 13397,
+      "title": "[Windows] App stuck on infinite \"Loading\" loop - \"failed to get inference compute\" timeout",
+      "url": "https://github.com/ollama/ollama/issues/13397",
+      "author": "Azamat-Eric",
+      "labels": [
+        "bug",
+        "windows"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to be related to the app's initialization process. Could you check if the problem persists with the latest version and clear any temporary files?",
+      "confidence": 0.75,
+      "reason": "The issue is specific to the Windows app and has detailed logs indicating a failure to initialize inference compute.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:06:09.779Z",
+      "ms": 115895
+    },
     "13556": {
       "number": 13556,
       "title": "Successfully run `llama3.3` only for the first time. Subsequent run hits `ollama._types.ResponseError: model requires more system memory (39.4 GiB) than is available (30.0 GiB) (status code: 500)`",
@@ -2264,6 +2306,27 @@
       "at": "2026-12-22T01:40:00.069Z",
       "ms": 55240
     },
+    "15582": {
+      "number": 15582,
+      "title": "`bge-m3` returns HTTP 500 with `json: unsupported value: NaN` when embedding certain markdown files.",
+      "url": "https://github.com/ollama/ollama/issues/15582",
+      "author": "TadMSTR",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed you are experiencing an issue with the embedding of certain markdown files. Can you confirm if the file has any unusual characters or formatting that might be causing the error?",
+      "confidence": 0.8,
+      "reason": "The issue appears to be reproducible and clearly described, but needs more context to reproduce and diagnose accurately.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:00:59.785Z",
+      "ms": 23152
+    },
     "15597": {
       "number": 15597,
       "title": "`ollama ls` takes 5 seconds in interactive terminal (pselect6 timeout on stdout)",
@@ -2734,6 +2797,30 @@
       ],
       "at": "2026-12-22T01:20:54.391Z",
       "ms": 82220
+    },
+    "17280": {
+      "number": 17280,
+      "title": "Feature: Concurrent requests / continuous batching in the MLX engine (`OLLAMA_NUM_PARALLEL` parity with the llama.cpp backend)",
+      "url": "https://github.com/ollama/ollama/issues/17280",
+      "author": "jomei64",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is a feature request. Could you provide more details about the specific issue you're encountering?",
+      "confidence": 0.9,
+      "reason": "The issue is clearly a feature request with no steps to reproduce or detailed information about the problem.",
+      "parsed": true,
+      "tools": [
+        "similar_issues",
+        "repro_signals",
+        "repo_labels"
+      ],
+      "at": "2026-12-22T05:57:11.964Z",
+      "ms": 78691
     },
     "17300": {
       "number": 17300,
@@ -3221,6 +3308,28 @@
       "at": "2026-12-22T03:46:33.873Z",
       "ms": 21556
     },
+    "18164": {
+      "number": 18164,
+      "title": "Claude Desktop toggle switch not available on Windows",
+      "url": "https://github.com/ollama/ollama/issues/18164",
+      "author": "Pietervdw",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is related to other similar ones. Could you provide more details if you still need help?",
+      "confidence": 0.7,
+      "reason": "The issue is about a toggle switch not being available, which is similar to other open issues.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:55:53.270Z",
+      "ms": 36114
+    },
     "18188": {
       "number": 18188,
       "title": "\"Restart Claude Desktop\" in Ollama Apps never actually restarts the app — toggle silently reverts, no gateway config written",
@@ -3620,6 +3729,28 @@
       "at": "2026-12-22T01:54:25.773Z",
       "ms": 51805
     },
+    "18655": {
+      "number": 18655,
+      "title": "OpenAI-compatible endpoint: response ids have only 999 possible values (chatcmpl-rand.Intn(999))",
+      "url": "https://github.com/ollama/ollama/issues/18655",
+      "author": "stevehockey",
+      "labels": [
+        "bug",
+        "thinking",
+        "wsl"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is related to the OpenAI-compatible endpoint. It seems like a small issue with the response IDs. Would you like to submit a PR for a fix or is there anything else I can assist with?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly related to the OpenAI-compatible endpoint and has a suggested fix. It does not require reproducible steps and is low severity.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:03:20.342Z",
+      "ms": 26741
+    },
     "18679": {
       "number": 18679,
       "title": "OLLAMA_GPU_OVERHEAD is ignored by the llama-server backend (layer placement via --fit)",
@@ -3831,6 +3962,27 @@
       "at": "2026-12-22T01:14:36.709Z",
       "ms": 26574
     },
+    "18853": {
+      "number": 18853,
+      "title": "[Cloud] deepseek-v4.1-flash:cloud returns 500 (Internal Server Error, ref) for any request containing image input when the prompt exceeds ~655,360 tokens",
+      "url": "https://github.com/ollama/ollama/issues/18853",
+      "author": "Upward991",
+      "labels": [
+        "cloud",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like your issue might be related to image handling. Could you provide more details about your environment and the exact payload that reproduces this issue?",
+      "confidence": 0.7,
+      "reason": "The issue appears to be related to image input validation and handling, likely a server-side issue.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:02:53.598Z",
+      "ms": 81294
+    },
     "18861": {
       "number": 18861,
       "title": "gemma4 with `think: false`: empty reply after a tool response, because nothing closes the empty thought",
@@ -3897,6 +4049,26 @@
       "at": "2026-12-22T02:27:55.288Z",
       "ms": 29551
     },
+    "18921": {
+      "number": 18921,
+      "title": "Windows: `ollama list` returns empty when Model location is an NTFS mount point path",
+      "url": "https://github.com/ollama/ollama/issues/18921",
+      "author": "yskz",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Thank you for reporting this issue. It seems related to a known problem with model storage directories through NTFS mount points. I'll keep this issue open to track any updates from the community or maintainers.",
+      "confidence": 0.8,
+      "reason": "The issue is clearly a known problem with NTFS mount points and Ollama version 0.40.2, requiring no additional reproduction steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:55:17.153Z",
+      "ms": 42068
+    },
     "18925": {
       "number": 18925,
       "title": "[Feature Proposal]: Portable CLI Wrappers (ollama.bat/ollama.sh) for Centralized Configuration & Daemon Control",
@@ -3916,6 +4088,27 @@
       "tools": [],
       "at": "2026-12-22T04:05:02.933Z",
       "ms": 28185
+    },
+    "18942": {
+      "number": 18942,
+      "title": "Go API: tool-call arguments silently lose numeric precision",
+      "url": "https://github.com/ollama/ollama/issues/18942",
+      "author": "skosovsky",
+      "labels": [
+        "bug",
+        "api"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I've reviewed your issue. It seems to be related to numeric precision loss in Go API tool calls. Let me know if you need any further assistance.",
+      "confidence": 0.8,
+      "reason": "The issue description, minimal reproduction, and proposed fix are clear and detailed, indicating it's a known API behavior with a proposed solution.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:01:32.301Z",
+      "ms": 32508
     },
     "18954": {
       "number": 18954,
@@ -3961,6 +4154,29 @@
       "at": "2026-12-22T05:07:30.010Z",
       "ms": 97567
     },
+    "18988": {
+      "number": 18988,
+      "title": "Add Wirken to ollama launch",
+      "url": "https://github.com/ollama/ollama/issues/18988",
+      "author": "d-a-v-i--",
+      "labels": [
+        "cli",
+        "bug"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue doesn't seem to be related to the commands or issues you're encountering with the CLI. Could you provide more details about the specific problem you're facing?",
+      "confidence": 0.6,
+      "reason": "The issue titles and descriptions are not closely related to the current issue about the launcher for Ollama.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T05:59:13.651Z",
+      "ms": 42310
+    },
     "18994": {
       "number": 18994,
       "title": "更新ollma和codex后就不能用了",
@@ -4004,6 +4220,68 @@
       "tools": [],
       "at": "2026-12-22T05:05:03.026Z",
       "ms": 29862
+    },
+    "19000": {
+      "number": 19000,
+      "title": "[Feature Request] Integrated Hugging Face model browser with one-click GGUF download and run",
+      "url": "https://github.com/ollama/ollama/issues/19000",
+      "author": "mixxermannipro",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It looks like your issue is related to integrating a model browser for Hugging Face. We may have a feature request for this already. Could you please check #11743 and see if it addresses your needs?",
+      "confidence": 0.6,
+      "reason": "The issue is about a feature request for integrating a model browser with Hugging Face, which is a common request in the repository.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:04:13.881Z",
+      "ms": 53536
+    },
+    "19013": {
+      "number": 19013,
+      "title": "Windows: tray app starts \"ollama serve\" about once per second, forever, when a server already listens on 11434",
+      "url": "https://github.com/ollama/ollama/issues/19013",
+      "author": "danielsimonjr",
+      "labels": [
+        "bug",
+        "app"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue sounds like a known issue with the tray app starting multiple servers. Please check if the steps in this related issue help: #14761",
+      "confidence": 0.9,
+      "reason": "The issue is clearly about the app restarting a server that is already running on a different port, which matches #14761.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:59:57.432Z",
+      "ms": 43778
+    },
+    "19015": {
+      "number": 19015,
+      "title": "ROCm: gemma4:26b-a4b with experts offloaded to the CPU aborts in hipGraphInstantiate (out of memory), then segfaults on every load; GGML_CUDA_DISABLE_GRAPHS=1 avoids it",
+      "url": "https://github.com/ollama/ollama/issues/19015",
+      "author": "dspl1236",
+      "labels": [
+        "bug",
+        "amd"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue with your model. Can you try the workaround provided and let me know if it resolves the problem?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly about GPU memory usage and Ollama version 0.40.3, and the logs provide enough details for triage.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:00:36.630Z",
+      "ms": 39196
     },
     "19025": {
       "number": 19025,
@@ -4049,6 +4327,31 @@
       "at": "2026-12-22T05:37:10.798Z",
       "ms": 38625
     },
+    "19034": {
+      "number": 19034,
+      "title": "[SCA] seroval: Seroval: `seroval.fromJSON()` Promise resolver type confusion invokes attacker-controlled methods during deserialization",
+      "url": "https://github.com/ollama/ollama/issues/19034",
+      "author": "prsniffer[bot]",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "It seems your issue might be related to a known problem. Have you checked if upgrading to a newer version resolves the issue?",
+      "confidence": 0.7,
+      "reason": "The issue mentions a known problem with a fix available in a later version, suggesting it's a bug.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "similar_issues",
+        "repro_signals",
+        "repo_labels"
+      ],
+      "at": "2026-12-22T05:58:31.339Z",
+      "ms": 79371
+    },
     "19040": {
       "number": 19040,
       "title": "Native /api/chat renders EMPTY tool definitions (Install-wide): models echo {\"name\": \"\"} / {{ <nil> <nil> [] {}}} and never emit tool_calls; /v1 route renders tools correctly",
@@ -4091,6 +4394,48 @@
       "tools": [],
       "at": "2026-12-22T05:38:19.346Z",
       "ms": 68545
+    },
+    "19057": {
+      "number": 19057,
+      "title": "nemotron-3.5-bolt:74b-a9b: Metal 'kernel not found' (mul_mm_id) crashes runner on any tool call (unexpected EOF)",
+      "url": "https://github.com/ollama/ollama/issues/19057",
+      "author": "allanon2",
+      "labels": [
+        "bug",
+        "macos"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Thanks for reaching out. We've noted your issue and will look into it. Let us know if you need any further assistance.",
+      "confidence": 0.9,
+      "reason": "The issue is clearly a crash related to a missing kernel and can be reproduced with provided minimal steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:54:35.082Z",
+      "ms": 34749
+    },
+    "19062": {
+      "number": 19062,
+      "title": "D1 vision: repeated /v1/systemone HTTP 500 with memory-slot/KV-cache errors after sequential requests",
+      "url": "https://github.com/ollama/ollama/issues/19062",
+      "author": "Sambhav242005",
+      "labels": [
+        "bug",
+        "memory"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I'm having trouble with a similar issue with my app. Can you provide more details or a minimal reproduction? I suspect it might be related to cache slot issues.",
+      "confidence": 0.8,
+      "reason": "The issue seems to be related to cache slots and memory handling in the API, which is a known problem.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T05:54:00.330Z",
+      "ms": 59210
     },
     "19075": {
       "number": 19075,
@@ -11036,5 +11381,5 @@
       "ms": 47205
     }
   },
-  "completedSteps": 494
+  "completedSteps": 510
 }
