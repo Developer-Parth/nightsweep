@@ -1,10 +1,10 @@
 {
   "version": 1,
   "repo": "ollama/ollama",
-  "status": "chunk-complete",
+  "status": "running",
   "startedAt": "2026-12-22T00:42:53.072Z",
-  "updatedAt": "2026-12-22T06:12:31.605Z",
-  "sweep": 4,
+  "updatedAt": "2026-12-22T06:20:36.930Z",
+  "sweep": 5,
   "cursorUpdatedAt": "2026-12-22T02:23:48Z",
   "triaged": {
     "156": {
@@ -2266,6 +2266,27 @@
       "at": "2026-12-22T05:04:33.161Z",
       "ms": 44797
     },
+    "15453": {
+      "number": 15453,
+      "title": "Ollama Cloud Pro: 95% failure rate across all cloud models — service is unusable",
+      "url": "https://github.com/ollama/ollama/issues/15453",
+      "author": "KUANKEI21",
+      "labels": [
+        "bug",
+        "cloud"
+      ],
+      "severity": "high",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're experiencing issues with the Ollama Cloud service. Please provide more details about the specific API endpoints you're using and any other relevant information to help us investigate further.",
+      "confidence": 0.8,
+      "reason": "The issue seems clear and reproducible, focusing on the API endpoints and the subscription failure.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:16:51.316Z",
+      "ms": 29109
+    },
     "15497": {
       "number": 15497,
       "title": "OpenAI-compatible streaming: Function.Index still 0 for models without a registered parser (follow-up to #15457 / #15467)",
@@ -2530,6 +2551,29 @@
       "tools": [],
       "at": "2026-12-22T02:20:21.636Z",
       "ms": 10274
+    },
+    "16245": {
+      "number": 16245,
+      "title": "Allow to set the the type of K/V Cache in Modelfile",
+      "url": "https://github.com/ollama/ollama/issues/16245",
+      "author": "lukaz17",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see you're suggesting an option to set the K/V Cache type in the Modelfile. Let's look into this and see if we can add such functionality.",
+      "confidence": 0.8,
+      "reason": "The issue details provided are coherent and suggest a feature request, no need for further investigation.",
+      "parsed": true,
+      "tools": [
+        "repo_labels",
+        "repro_signals"
+      ],
+      "at": "2026-12-22T06:16:22.204Z",
+      "ms": 59909
     },
     "16264": {
       "number": 16264,
@@ -3150,6 +3194,26 @@
       "tools": [],
       "at": "2026-12-22T00:48:14.057Z",
       "ms": 41006
+    },
+    "17696": {
+      "number": 17696,
+      "title": "Proposal: add a KV connector framework for pluggable external KV cache backends",
+      "url": "https://github.com/ollama/ollama/issues/17696",
+      "author": "maobaolong",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Hi, your proposal for a new KV connector framework is interesting. Let's discuss it further to see how we can incorporate it.",
+      "confidence": 0.8,
+      "reason": "The issue is a feature request related to API design and integration, which is common in the repository.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:17:28.524Z",
+      "ms": 37205
     },
     "17735": {
       "number": 17735,
@@ -4292,6 +4356,28 @@
       "at": "2026-12-22T06:01:32.301Z",
       "ms": 32508
     },
+    "18944": {
+      "number": 18944,
+      "title": "Models can't use tool-calls when format is set to json",
+      "url": "https://github.com/ollama/ollama/issues/18944",
+      "author": "Jegorex",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": 20531,
+      "needs_repro": false,
+      "reply_draft": "This issue seems related to another one that has been reported. Let me know if you need to provide more details.",
+      "confidence": 0.8,
+      "reason": "The current issue is similar to a previously reported bug about combining response_format with tools.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T06:20:36.930Z",
+      "ms": 49399
+    },
     "18954": {
       "number": 18954,
       "title": "Windows: GPU discovery subprocesses can flash console windows; suppress consoles at all three probe launches",
@@ -4703,6 +4789,29 @@
       "at": "2026-12-22T05:50:10.735Z",
       "ms": 60291
     },
+    "19099": {
+      "number": 19099,
+      "title": "`ollama._types.ResponseError: Internal Server Error (ref: 67b2fc78-8624-472a-aa7d-0819f65649a3) (status code: 500)`",
+      "url": "https://github.com/ollama/ollama/issues/19099",
+      "author": "khteh",
+      "labels": [
+        "bug",
+        "cloud"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to a Cloud-based API crash. Could you please provide more details about your setup and the steps to reproduce the issue?",
+      "confidence": 0.7,
+      "reason": "The issue is clearly about a crash in a Cloud-based API, indicating a bug related to the Cloud deployment.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T06:19:08.737Z",
+      "ms": 58922
+    },
     "19102": {
       "number": 19102,
       "title": "[ollama.com] MLX filter to Models list",
@@ -4747,6 +4856,27 @@
       "at": "2026-12-22T04:37:34.059Z",
       "ms": 30306
     },
+    "19113": {
+      "number": 19113,
+      "title": "[Windows] Intermittent TCP connection resets during llama-server inference, even when bypassing the Ollama API (v0.40.4)",
+      "url": "https://github.com/ollama/ollama/issues/19113",
+      "author": "luciamcode",
+      "labels": [
+        "bug",
+        "needs more info"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems to describe intermittent connection resets when using the Ollama API. I'll review it and get back to you with more information.",
+      "confidence": 0.8,
+      "reason": "The issue has detailed steps to reproduce and environment information, matching known issues with llama-server.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:18:09.812Z",
+      "ms": 41285
+    },
     "19115": {
       "number": 19115,
       "title": "v0.40.5 on Jetson Orin Nano 8GB (JetPack 7 / CUDA 13): gemma4:e4b-it-qat fails at num_ctx 16384 (NvMap error 12), 2 tok/s at 8192; fine on v0.35.1",
@@ -4767,6 +4897,26 @@
       "tools": [],
       "at": "2026-12-22T05:44:57.272Z",
       "ms": 61506
+    },
+    "19116": {
+      "number": 19116,
+      "title": "Feature request: Native support for Apple Foundation Models (apple-foundationmodel) on macOS",
+      "url": "https://github.com/ollama/ollama/issues/19116",
+      "author": "doggy8088",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your feature request has been noted. We will review it and consider it for future development.",
+      "confidence": 0.9,
+      "reason": "The issue describes a proposed feature and includes proposed technical details and expected usage.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:19:47.528Z",
+      "ms": 17219
     },
     "19122": {
       "number": 19122,
@@ -5001,6 +5151,26 @@
       ],
       "at": "2026-12-22T05:02:23.316Z",
       "ms": 89841
+    },
+    "19204": {
+      "number": 19204,
+      "title": "size_vram under-reported when a llama-server buffer size line is split between pipe reads",
+      "url": "https://github.com/ollama/ollama/issues/19204",
+      "author": "dsmith111",
+      "labels": [
+        "bug"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your issue seems related to how the server parses memory buffer sizes. I'll review this and see if there are any immediate steps we can take.",
+      "confidence": 0.9,
+      "reason": "The issue is clearly a bug in the memory parsing logic, and the symptoms are specific to how the code handles split lines in the log.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T06:19:30.306Z",
+      "ms": 21566
     },
     "19235": {
       "number": 19235,
@@ -11563,5 +11733,5 @@
       "ms": 47205
     }
   },
-  "completedSteps": 516
+  "completedSteps": 524
 }

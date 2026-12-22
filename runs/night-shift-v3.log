@@ -607,3 +607,18 @@
 2026-12-22T11:42:31+05:30 triaged sweep=4 step=516 number=18232 severity=medium labels=bug dup=null needs_repro=true conf=0.7 tools=none ms=55486
 2026-12-22T11:42:31+05:30 sweep done sweep=4 triaged_this_sweep=69 total_steps=516
 2026-12-22T11:42:31+05:30 chunk complete steps=516 issues=516 next=resume_in_the_next_chunk
+2026-12-22T11:45:01+05:30 shift resumed from_step=516 sweep=4 triaged_so_far=516
+2026-12-22T11:45:22+05:30 index loaded open_issues=2500 labels=51 untriaged=1984
+2026-12-22T11:45:22+05:30 sweep start sweep=5 candidates=1984
+2026-12-22T11:46:22+05:30 triaged sweep=5 step=517 number=16245 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=repo_labels,repro_signals ms=59911
+2026-12-22T11:46:51+05:30 triaged sweep=5 step=518 number=15453 severity=high labels=bug,cloud dup=null needs_repro=false conf=0.8 tools=none ms=29112
+2026-12-22T11:47:28+05:30 triaged sweep=5 step=519 number=17696 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=none ms=37208
+2026-12-22T11:48:09+05:30 triaged sweep=5 step=520 number=19113 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=41288
+2026-12-22T11:49:08+05:30 triaged sweep=5 step=521 number=19099 severity=low labels=bug,cloud dup=null needs_repro=false conf=0.7 tools=repo_labels ms=58924
+2026-12-22T11:49:30+05:30 triaged sweep=5 step=522 number=19204 severity=low labels=bug dup=null needs_repro=false conf=0.9 tools=none ms=21569
+2026-12-22T11:49:47+05:30 triaged sweep=5 step=523 number=19116 severity=low labels=feature_request dup=null needs_repro=false conf=0.9 tools=none ms=17222
+2026-12-22T11:50:36+05:30 triaged sweep=5 step=524 number=18944 severity=low labels=bug dup=20531 needs_repro=false conf=0.8 tools=similar_issues ms=49402
+2026-12-22T11:53:36+05:30 triage failed number=18966 error=timeout_after_180000ms:_triage_#18966
+2026-12-22T11:56:36+05:30 triage failed number=18952 error=timeout_after_180000ms:_triage_#18952
+2026-12-22T11:59:36+05:30 triage failed number=18421 error=timeout_after_180000ms:_triage_#18421
+2026-12-22T12:00:00+05:30 chunk heartbeat cycle=1 pid=2573
