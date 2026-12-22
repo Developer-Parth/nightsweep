@@ -503,3 +503,16 @@
 2026-12-22T10:12:45+05:30 triaged sweep=3 step=437 number=9215 severity=low labels=feature_request dup=7244 needs_repro=false conf=0.8 tools=similar_issues ms=12135
 2026-12-22T10:13:05+05:30 triaged sweep=3 step=438 number=19278 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.6 tools=similar_issues ms=19403
 2026-12-22T10:13:15+05:30 chunk heartbeat cycle=5 pid=2417
+2026-12-22T10:13:23+05:30 triaged sweep=3 step=439 number=19329 severity=low labels=0.30,amd,api,app,bug,build,cli,cloud,code-reviewed,codex,compatibility,context-length,create,docker,documentation,embeddings,feedback_wanted,good_first_issue,gpu,harmony,help_wanted,image,install,intel,js,launch,linux,macos,memory,mlx,model,needs_more_info,networking,nvidia,ollama.com,performance,pr_full_build,python,question,registry,rendering,responses,thinking,tools,top,vulkan,websearch,windows,wsl dup=null needs_repro=false conf=0.6 tools=repo_labels ms=18438
+2026-12-22T10:13:41+05:30 triaged sweep=3 step=440 number=19326 severity=low labels=bug,cli dup=null needs_repro=false conf=0.8 tools=none ms=17401
+2026-12-22T10:13:56+05:30 triaged sweep=3 step=441 number=19292 severity=medium labels=bug,cli dup=null needs_repro=false conf=0.8 tools=none ms=15485
+2026-12-22T10:14:20+05:30 triaged sweep=3 step=442 number=17958 severity=medium labels=bug,amd,api dup=20334 needs_repro=false conf=0.7 tools=similar_issues ms=24237
+2026-12-22T10:14:32+05:30 triaged sweep=3 step=443 number=10707 severity=low labels=feature_request dup=null needs_repro=false conf=0.9 tools=none ms=11759
+2026-12-22T10:14:48+05:30 triaged sweep=3 step=444 number=19296 severity=medium labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=16077
+2026-12-22T10:15:09+05:30 triaged sweep=3 step=445 number=19294 severity=low labels=feature_request dup=null needs_repro=false conf=0.9 tools=none ms=20481
+2026-12-22T10:15:19+05:30 triaged sweep=3 step=446 number=8203 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=repo_labels ms=10150
+2026-12-22T10:15:57+05:30 triaged sweep=3 step=447 number=19290 severity=medium labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=38516
+2026-12-22T10:18:57+05:30 triage failed number=19276 error=timeout_after_180000ms:_triage_#19276
+2026-12-22T10:18:57+05:30 sweep done sweep=3 triaged_this_sweep=199 total_steps=447
+2026-12-22T10:18:57+05:30 chunk complete steps=447 issues=447 next=resume_in_the_next_chunk
+2026-12-22T10:20:08+05:30 shift interrupted signal=SIGTERM step=447

@@ -1,11 +1,11 @@
 {
   "version": 1,
   "repo": "ollama/ollama",
-  "status": "running",
+  "status": "interrupted:SIGTERM",
   "startedAt": "2026-12-22T00:42:53.072Z",
-  "updatedAt": "2026-12-22T04:43:05.344Z",
+  "updatedAt": "2026-12-22T04:50:08.551Z",
   "sweep": 3,
-  "cursorUpdatedAt": "2026-12-21T23:12:29Z",
+  "cursorUpdatedAt": "2026-12-22T02:23:48Z",
   "triaged": {
     "156": {
       "number": 156,
@@ -875,6 +875,28 @@
       "at": "2026-12-22T04:10:40.454Z",
       "ms": 25417
     },
+    "8203": {
+      "number": 8203,
+      "title": "Enhanced aria2c download support with optimized configurations",
+      "url": "https://github.com/ollama/ollama/issues/8203",
+      "author": "A-Akhil",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "tools",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this issue is requesting enhanced aria2c support. Could you provide more details on the specific configurations and examples of how they improve reliability and performance?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly a feature request for enhanced aria2c support, and there are no clear reproducible steps or version information.",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T04:45:19.374Z",
+      "ms": 10148
+    },
     "8297": {
       "number": 8297,
       "title": "ollama should use `/usr/local` to store models in Linux",
@@ -1061,6 +1083,26 @@
       ],
       "at": "2026-12-22T02:23:30.498Z",
       "ms": 19349
+    },
+    "10707": {
+      "number": 10707,
+      "title": "Add option to disable CPU fallback when GPU memory is insufficient",
+      "url": "https://github.com/ollama/ollama/issues/10707",
+      "author": "seanthegeek",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is a feature request for adding an option to disable CPU fallback when GPU memory is insufficient. Could you provide more details on your use case and how this feature would benefit your environment?",
+      "confidence": 0.9,
+      "reason": "The issue is clearly a feature request related to the API, and the body provides a detailed explanation of the problem and desired behavior.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T04:44:32.665Z",
+      "ms": 11756
     },
     "10993": {
       "number": 10993,
@@ -2635,6 +2677,30 @@
       "at": "2026-12-22T03:33:53.951Z",
       "ms": 18822
     },
+    "17958": {
+      "number": 17958,
+      "title": "AMD Strix Halo (gfx1151): keeping ≥2 models resident pins the GPU at max clock (~25 W) even when fully idle; exactly 1 resident model idles clean",
+      "url": "https://github.com/ollama/ollama/issues/17958",
+      "author": "nipunnairmusic-afk",
+      "labels": [
+        "bug",
+        "amd",
+        "api"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": 20334,
+      "needs_repro": false,
+      "reply_draft": "I'm triaging this issue. It looks similar to another one I found. You might want to check the solution there first. If the problem persists, please provide more details.",
+      "confidence": 0.7,
+      "reason": "The issue is about a similar problem on AMD Strix Halo and has been marked as a duplicate.",
+      "parsed": true,
+      "tools": [
+        "similar_issues"
+      ],
+      "at": "2026-12-22T04:44:20.907Z",
+      "ms": 24235
+    },
     "18073": {
       "number": 18073,
       "title": "New Claude Desktop integration not working",
@@ -3486,6 +3552,47 @@
       "at": "2026-12-22T02:49:16.391Z",
       "ms": 15467
     },
+    "19290": {
+      "number": 19290,
+      "title": "ROCm on Radeon 890M (gfx1150, iGPU): garbage output and \"Memory access fault by GPU\" on 0.40.6 and 0.40.7; 0.33.3 works",
+      "url": "https://github.com/ollama/ollama/issues/19290",
+      "author": "tonyfarson",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I noticed that your issue has some similar symptoms to other issues. It seems related to the API behavior in version 0.40.6 and 0.40.7. Could you please provide more details or steps to reproduce the problem?",
+      "confidence": 0.7,
+      "reason": "The issue appears to be related to API behavior in version 0.40.6 and 0.40.7, and it has some symptoms similar to other similar issues.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T04:45:57.890Z",
+      "ms": 38514
+    },
+    "19292": {
+      "number": 19292,
+      "title": "/v1/systemone: GGUF decision models without a decision head are refused since 0.40.4; support models that score answer letters from an ordinary language-model head",
+      "url": "https://github.com/ollama/ollama/issues/19292",
+      "author": "aminry",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "medium",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "I see this is a problem with a specific GGUF model's format. Could you check if this also happens with other models?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly a format problem with GGUF models and does not require any reproduction steps.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T04:43:56.670Z",
+      "ms": 15483
+    },
     "19293": {
       "number": 19293,
       "title": "/api/chat intermittently fails with 500 \"llama-server apply-template error … write: broken pipe\" right after a long reply (0.40.8 and 0.40.11, macOS)",
@@ -3508,6 +3615,46 @@
       ],
       "at": "2026-12-22T04:15:26.816Z",
       "ms": 44232
+    },
+    "19294": {
+      "number": 19294,
+      "title": "Proposal: native HarmonyOS PC support, starting with CPU inference",
+      "url": "https://github.com/ollama/ollama/issues/19294",
+      "author": "deanjiang",
+      "labels": [
+        "feature request"
+      ],
+      "severity": "low",
+      "area": "tools",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Your proposal for native HarmonyOS PC support is interesting. I'll review it in detail and get back to you. For now, I'm moving it to the appropriate area.",
+      "confidence": 0.9,
+      "reason": "The issue is clearly about requesting a feature to support HarmonyOS PC, with details about the proposed implementation and validation plan.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T04:45:09.223Z",
+      "ms": 20478
+    },
+    "19296": {
+      "number": 19296,
+      "title": "launch: ollama launch opencode fails on OpenCode v2 with \"Unrecognized flag: --model\"",
+      "url": "https://github.com/ollama/ollama/issues/19296",
+      "author": "eslevitt",
+      "labels": [
+        "bug"
+      ],
+      "severity": "medium",
+      "area": "cli",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Thanks for reporting this issue. It sounds like a regression. Could you please try with a different model to see if it makes a difference?",
+      "confidence": 0.8,
+      "reason": "The issue is clearly a bug related to the launcher not handling the `--model` flag correctly in OpenCode v2.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T04:44:48.743Z",
+      "ms": 16075
     },
     "19301": {
       "number": 19301,
@@ -3566,6 +3713,97 @@
       "tools": [],
       "at": "2026-12-22T04:40:12.551Z",
       "ms": 10388
+    },
+    "19326": {
+      "number": 19326,
+      "title": "Scheduler evicts by model path when keep_alive ties, not by size or recency",
+      "url": "https://github.com/ollama/ollama/issues/19326",
+      "author": "nikolowry",
+      "labels": [
+        "bug",
+        "cli"
+      ],
+      "severity": "low",
+      "area": "api",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "Hi there, your issue sounds interesting. I'll need some more details about your setup and the steps you took to reproduce the problem. Could you provide more context?",
+      "confidence": 0.8,
+      "reason": "The issue describes a memory management problem in the Ollama API. It lacks reproducible steps but seems significant enough to warrant triage.",
+      "parsed": true,
+      "tools": [],
+      "at": "2026-12-22T04:43:41.185Z",
+      "ms": 17399
+    },
+    "19329": {
+      "number": 19329,
+      "title": "对于 adm radeon rx 6750 GRE10GB的支持",
+      "url": "https://github.com/ollama/ollama/issues/19329",
+      "author": "ouerliuxin-creator",
+      "labels": [
+        "0.30",
+        "amd",
+        "api",
+        "app",
+        "bug",
+        "build",
+        "cli",
+        "cloud",
+        "code-reviewed",
+        "codex",
+        "compatibility",
+        "context-length",
+        "create",
+        "docker",
+        "documentation",
+        "embeddings",
+        "feedback wanted",
+        "good first issue",
+        "gpu",
+        "harmony",
+        "help wanted",
+        "image",
+        "install",
+        "intel",
+        "js",
+        "launch",
+        "linux",
+        "macos",
+        "memory",
+        "mlx",
+        "model",
+        "needs more info",
+        "networking",
+        "nvidia",
+        "ollama.com",
+        "performance",
+        "pr full build",
+        "python",
+        "question",
+        "registry",
+        "rendering",
+        "responses",
+        "thinking",
+        "tools",
+        "top",
+        "vulkan",
+        "websearch",
+        "windows",
+        "wsl"
+      ],
+      "severity": "low",
+      "area": "gpu",
+      "duplicate_of": null,
+      "needs_repro": false,
+      "reply_draft": "为了更好地帮助您，我们需要更多关于您遇到的问题和可能的解决步骤的信息。能否提供更多细节？",
+      "confidence": 0.6,
+      "reason": "问题描述主要集中在请求添加对特定显卡的支持，没有提供足够的信息来判断是否存在其他已知的类似问题或直接解决策略。",
+      "parsed": true,
+      "tools": [
+        "repo_labels"
+      ],
+      "at": "2026-12-22T04:43:23.783Z",
+      "ms": 18436
     },
     "19337": {
       "number": 19337,
@@ -9677,5 +9915,5 @@
       "ms": 47205
     }
   },
-  "completedSteps": 438
+  "completedSteps": 447
 }
