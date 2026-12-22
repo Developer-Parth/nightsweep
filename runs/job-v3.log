@@ -1,114 +1,45 @@
-2026-12-22T06:12:53+05:30 shift started repo=ollama/ollama model=ollama:qwen2.5:3b shift_hours=6.08 sweep_minutes=5.00
-2026-12-22T06:13:13+05:30 index loaded open_issues=2500 labels=51 untriaged=2500
-2026-12-22T06:13:14+05:30 sweep start sweep=1 candidates=2500
-2026-12-22T06:14:04+05:30 triaged sweep=1 step=1 number=20776 severity=low labels=question,needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=50389
-2026-12-22T06:14:48+05:30 triaged sweep=1 step=2 number=20773 severity=low labels=bug,cli,needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=43739
-2026-12-22T06:15:11+05:30 triaged sweep=1 step=3 number=20769 severity=low labels=thinking,good_first_issue dup=null needs_repro=false conf=0.7 tools=none ms=23528
-2026-12-22T06:15:44+05:30 triaged sweep=1 step=4 number=20767 severity=medium labels=bug,cli dup=null needs_repro=false conf=0.8 tools=none ms=32357
-2026-12-22T06:16:23+05:30 triaged sweep=1 step=5 number=20170 severity=low labels=bug dup=null needs_repro=false conf=0.9 tools=repo_labels ms=39363
-2026-12-22T06:16:53+05:30 triaged sweep=1 step=6 number=20764 severity=low labels=bug dup=null needs_repro=false conf=0.9 tools=none ms=30437
-2026-12-22T06:17:33+05:30 triaged sweep=1 step=7 number=20204 severity=low labels=feature_request,app dup=null needs_repro=false conf=0.8 tools=none ms=39236
-2026-12-22T06:18:14+05:30 triaged sweep=1 step=8 number=17638 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=41007
-2026-12-22T06:18:56+05:30 triaged sweep=1 step=9 number=20208 severity=low labels=documentation dup=null needs_repro=false conf=0.9 tools=similar_issues ms=41967
-2026-12-22T06:19:53+05:30 dropped unknown labels number=20761 labels=cuda
-2026-12-22T06:19:53+05:30 triaged sweep=1 step=10 number=20761 severity=medium labels=bug,windows dup=null needs_repro=true conf=0.7 tools=none ms=57777
-2026-12-22T06:21:10+05:30 triaged sweep=1 step=11 number=20755 severity=medium labels=bug,amd,gpu,windows dup=20655 needs_repro=false conf=0.7 tools=similar_issues ms=76368
-2026-12-22T06:21:53+05:30 triaged sweep=1 step=12 number=20753 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=similar_issues ms=43059
-2026-12-22T06:23:09+05:30 triaged sweep=1 step=13 number=19891 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=76693
-2026-12-22T06:23:59+05:30 triaged sweep=1 step=14 number=20751 severity=medium labels=bug,amd,api dup=null needs_repro=false conf=0.8 tools=none ms=49451
-2026-12-22T06:24:16+05:30 triaged sweep=1 step=15 number=20744 severity=low labels=question dup=null needs_repro=false conf=0.8 tools=none ms=17185
-2026-12-22T06:24:56+05:30 triaged sweep=1 step=16 number=20743 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=repo_labels ms=40223
-2026-12-22T06:25:31+05:30 triaged sweep=1 step=17 number=20740 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=34443
-2026-12-22T06:26:22+05:30 dropped unknown labels number=20738 labels=docs
-2026-12-22T06:26:22+05:30 triaged sweep=1 step=18 number=20738 severity=low labels=build,api,cli dup=null needs_repro=false conf=0.8 tools=none ms=50780
-2026-12-22T06:27:39+05:30 triaged sweep=1 step=19 number=20655 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=77003
-2026-12-22T06:28:58+05:30 triaged sweep=1 step=20 number=20721 severity=medium labels=bug dup=null needs_repro=false conf=0.9 tools=repro_signals ms=79916
-2026-12-22T06:29:46+05:30 triaged sweep=1 step=21 number=20719 severity=low labels=bug,api,needs_more_info dup=20028 needs_repro=false conf=0.7 tools=similar_issues,repo_labels ms=47302
-2026-12-22T06:31:11+05:30 triaged sweep=1 step=22 number=8297 severity=medium labels=bug dup=null needs_repro=false conf=0.9 tools=repo_labels,similar_issues,repro_signals,repo_labels ms=85392
-2026-12-22T06:31:43+05:30 triaged sweep=1 step=23 number=19439 severity=medium labels=bug,windows,gpu,amd dup=null needs_repro=false conf=0.8 tools=none ms=31683
-2026-12-22T06:32:07+05:30 triaged sweep=1 step=24 number=12268 severity=low labels=feature_request,install dup=null needs_repro=false conf=0.8 tools=repo_labels ms=23950
-2026-12-22T06:32:52+05:30 triaged sweep=1 step=25 number=20628 severity=medium labels=bug dup=20655 needs_repro=false conf=0.7 tools=similar_issues ms=45633
-2026-12-22T06:33:27+05:30 triaged sweep=1 step=26 number=20717 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=none ms=34942
-2026-12-22T06:35:22+05:30 triaged sweep=1 step=27 number=20715 severity=low labels=bug,windows dup=null needs_repro=false conf=0.7 tools=repo_labels,repro_signals,similar_issues,repo_labels ms=114408
-2026-12-22T06:37:03+05:30 dropped unknown labels number=20619 labels=needstriage
-2026-12-22T06:37:03+05:30 triaged sweep=1 step=28 number=20619 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=similar_issues,repro_signals ms=101524
-2026-12-22T06:37:47+05:30 triaged sweep=1 step=29 number=20691 severity=medium labels=bug,amd,gpu,networking,memory,vulkan,wsl dup=null needs_repro=false conf=0.8 tools=none ms=43800
-2026-12-22T06:38:16+05:30 triaged sweep=1 step=30 number=19623 severity=medium labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=29332
-2026-12-22T06:38:52+05:30 triaged sweep=1 step=31 number=20712 severity=low labels=bug dup=null needs_repro=true conf=0.7 tools=none ms=35805
-2026-12-22T06:40:06+05:30 triaged sweep=1 step=32 number=20078 severity=low labels=bug,cloud dup=20004 needs_repro=false conf=0.8 tools=similar_issues ms=73458
-2026-12-22T06:40:31+05:30 triaged sweep=1 step=33 number=20671 severity=medium labels=bug,windows dup=null needs_repro=false conf=0.9 tools=none ms=25398
-2026-12-22T06:41:31+05:30 triaged sweep=1 step=34 number=20704 severity=medium labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=60159
-2026-12-22T06:42:15+05:30 triaged sweep=1 step=35 number=17520 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=44086
-2026-12-22T06:43:42+05:30 triaged sweep=1 step=36 number=18954 severity=medium labels=bug,api,windows dup=20655 needs_repro=false conf=0.7 tools=similar_issues ms=86570
-2026-12-22T06:44:10+05:30 triaged sweep=1 step=37 number=20528 severity=low labels=needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=27763
-2026-12-22T06:44:36+05:30 triaged sweep=1 step=38 number=18810 severity=medium labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=26575
-2026-12-22T06:45:01+05:30 triaged sweep=1 step=39 number=19455 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=none ms=25216
-2026-12-22T06:45:31+05:30 triaged sweep=1 step=40 number=20435 severity=low labels=bug,api,amd dup=null needs_repro=false conf=0.7 tools=none ms=29905
-2026-12-22T06:46:09+05:30 triaged sweep=1 step=41 number=20219 severity=medium labels=bug,performance dup=null needs_repro=false conf=0.7 tools=none ms=37438
-2026-12-22T06:46:55+05:30 triaged sweep=1 step=42 number=20669 severity=medium labels=bug dup=null needs_repro=false conf=0.6 tools=similar_issues ms=46107
-2026-12-22T06:47:52+05:30 triaged sweep=1 step=43 number=13890 severity=low labels=feature_request,app,ollama.com dup=null needs_repro=false conf=0.7 tools=repo_labels,similar_issues,repro_signals ms=56675
-2026-12-22T06:48:17+05:30 triaged sweep=1 step=44 number=20549 severity=low labels=feature_request dup=null needs_repro=false conf=0.9 tools=repo_labels ms=25138
-2026-12-22T06:48:43+05:30 triaged sweep=1 step=45 number=20600 severity=low labels=model dup=null needs_repro=false conf=0.9 tools=repo_labels ms=26757
-2026-12-22T06:49:32+05:30 triaged sweep=1 step=46 number=20666 severity=medium labels=bug,windows dup=null needs_repro=false conf=0.9 tools=none ms=48223
-2026-12-22T06:50:54+05:30 triaged sweep=1 step=47 number=17251 severity=low labels=bug,api dup=null needs_repro=false conf=0.7 tools=similar_issues,repo_labels ms=82221
-2026-12-22T06:51:38+05:30 triaged sweep=1 step=48 number=20654 severity=low labels=bug dup=null needs_repro=true conf=0.8 tools=repo_labels ms=44103
-2026-12-22T06:52:37+05:30 triaged sweep=1 step=49 number=18419 severity=medium labels=bug,api dup=18390 needs_repro=false conf=0.7 tools=similar_issues ms=59503
-2026-12-22T06:53:25+05:30 triaged sweep=1 step=50 number=20535 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=similar_issues ms=47227
-2026-12-22T06:54:34+05:30 triaged sweep=1 step=51 number=19886 severity=high labels=bug,memory,performance dup=null needs_repro=false conf=0.8 tools=none ms=69497
-2026-12-22T06:55:12+05:30 triaged sweep=1 step=52 number=20637 severity=low labels=bug,model,compatibility dup=null needs_repro=false conf=0.8 tools=none ms=37857
-2026-12-22T06:55:49+05:30 triaged sweep=1 step=53 number=20636 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=37354
-2026-12-22T06:56:20+05:30 triaged sweep=1 step=54 number=20632 severity=medium labels=bug,thinking dup=null needs_repro=false conf=0.8 tools=none ms=30240
-2026-12-22T06:56:45+05:30 triaged sweep=1 step=55 number=20624 severity=medium labels=bug dup=null needs_repro=false conf=0.8 tools=repo_labels ms=25807
-2026-12-22T06:57:10+05:30 triaged sweep=1 step=56 number=20617 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=repo_labels ms=24634
-2026-12-22T06:57:42+05:30 triaged sweep=1 step=57 number=20594 severity=low labels=bug dup=null needs_repro=false conf=0.9 tools=none ms=31424
-2026-12-22T06:58:10+05:30 triaged sweep=1 step=58 number=162 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=similar_issues ms=28491
-2026-12-22T06:58:44+05:30 triaged sweep=1 step=59 number=19767 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=33528
-2026-12-22T06:59:40+05:30 triaged sweep=1 step=60 number=20582 severity=medium labels=bug dup=20655 needs_repro=false conf=0.7 tools=similar_issues ms=56421
-2026-12-22T07:00:18+05:30 triaged sweep=1 step=61 number=20608 severity=low labels=bug,cli,api dup=null needs_repro=false conf=0.7 tools=none ms=38420
-2026-12-22T07:00:45+05:30 triaged sweep=1 step=62 number=20469 severity=medium labels=bug,windows,nvidia,intel,ollama.com dup=null needs_repro=false conf=0.9 tools=none ms=26877
-2026-12-22T07:01:25+05:30 triaged sweep=1 step=63 number=20598 severity=medium labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=40019
-2026-12-22T07:02:24+05:30 triaged sweep=1 step=64 number=12362 severity=medium labels=bug,cloud dup=null needs_repro=false conf=0.7 tools=repro_signals,similar_issues,repo_labels ms=58207
-2026-12-22T07:03:10+05:30 triaged sweep=1 step=65 number=20580 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=46376
-2026-12-22T07:03:57+05:30 triaged sweep=1 step=66 number=19857 severity=low labels=api,bug dup=null needs_repro=false conf=0.8 tools=none ms=47309
-2026-12-22T07:04:26+05:30 triaged sweep=1 step=67 number=20578 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=28685
-2026-12-22T07:05:20+05:30 triaged sweep=1 step=68 number=20576 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=54065
-2026-12-22T07:05:44+05:30 triaged sweep=1 step=69 number=11937 severity=low labels=app,feature_request dup=null needs_repro=false conf=0.7 tools=similar_issues ms=23932
-2026-12-22T07:07:39+05:30 triaged sweep=1 step=70 number=16281 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=repo_labels,similar_issues,repro_signals ms=115605
-2026-12-22T07:07:58+05:30 triaged sweep=1 step=71 number=20555 severity=low labels=bug,thinking dup=null needs_repro=false conf=0.8 tools=none ms=18455
-2026-12-22T07:08:42+05:30 triaged sweep=1 step=72 number=20554 severity=low labels=bug,app,windows,ollama.com dup=null needs_repro=false conf=0.8 tools=repo_labels ms=43630
-2026-12-22T07:09:04+05:30 triaged sweep=1 step=73 number=18085 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=22767
-2026-12-22T07:10:00+05:30 triaged sweep=1 step=74 number=15574 severity=low labels=bug dup=null needs_repro=true conf=0.8 tools=repo_labels ms=55242
-2026-12-22T07:10:44+05:30 triaged sweep=1 step=75 number=16383 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=44320
-2026-12-22T07:11:09+05:30 triaged sweep=1 step=76 number=9774 severity=low labels=feature_request,ollama.com dup=null needs_repro=false conf=0.8 tools=repo_labels ms=25080
-2026-12-22T07:11:36+05:30 triaged sweep=1 step=77 number=13812 severity=low labels=feature_request,ollama.com dup=null needs_repro=false conf=0.8 tools=repo_labels ms=26639
-2026-12-22T07:12:00+05:30 triaged sweep=1 step=78 number=2819 severity=low labels=feature_request,ollama.com dup=null needs_repro=false conf=0.7 tools=repo_labels ms=24528
-2026-12-22T07:12:38+05:30 triaged sweep=1 step=79 number=20548 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=repo_labels ms=38226
-2026-12-22T07:13:03+05:30 triaged sweep=1 step=80 number=14375 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=none ms=25134
-2026-12-22T07:13:50+05:30 triaged sweep=1 step=81 number=14237 severity=low labels=0.30,amd,api,app,bug,build,cli,cloud,code-reviewed,codex,compatibility,context-length,create,docker,documentation,embeddings,feature_request,feedback_wanted,good_first_issue,gpt-oss,gpu,harmony,help_wanted,image,install,intel,js,launch,linux,macos,memory,mlx,model,needs_more_info,networking,nvidia,ollama.com,performance,pr_full_build,python,question,registry,rendering,responses,thinking,tools,top,vulkan,websearch,windows,wsl dup=null needs_repro=false conf=0.8 tools=repo_labels ms=46562
-2026-12-22T07:14:56+05:30 triaged sweep=1 step=82 number=17374 severity=medium labels=bug,windows dup=20655 needs_repro=false conf=0.7 tools=similar_issues ms=66086
-2026-12-22T07:15:32+05:30 triaged sweep=1 step=83 number=20532 severity=low labels=bug,cli,needs_more_info dup=null needs_repro=false conf=0.9 tools=none ms=35761
-2026-12-22T07:16:02+05:30 triaged sweep=1 step=84 number=20319 severity=low labels=bug,thinking dup=null needs_repro=false conf=0.8 tools=none ms=30583
-2026-12-22T07:17:05+05:30 triaged sweep=1 step=85 number=20541 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=repro_signals ms=62274
-2026-12-22T07:18:05+05:30 triaged sweep=1 step=86 number=20531 severity=low labels=bug,thinking,cli dup=null needs_repro=false conf=0.9 tools=none ms=59913
-2026-12-22T07:19:12+05:30 triaged sweep=1 step=87 number=19463 severity=medium labels=bug,api dup=null needs_repro=false conf=0.8 tools=none ms=67642
-2026-12-22T07:20:00+05:30 triaged sweep=1 step=88 number=20529 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=similar_issues ms=47284
-2026-12-22T07:20:28+05:30 triaged sweep=1 step=89 number=20177 severity=medium labels=bug,performance dup=null needs_repro=false conf=0.7 tools=none ms=28043
-2026-12-22T07:21:11+05:30 triaged sweep=1 step=90 number=17557 severity=medium labels=feature_request,top dup=null needs_repro=false conf=0.8 tools=none ms=43720
-2026-12-22T07:21:34+05:30 triaged sweep=1 step=91 number=11772 severity=low labels=feature_request dup=null needs_repro=false conf=0.9 tools=repo_labels ms=22784
-2026-12-22T07:22:08+05:30 triaged sweep=1 step=92 number=20522 severity=low labels=bug,api dup=null needs_repro=false conf=0.8 tools=none ms=33682
-2026-12-22T07:23:03+05:30 triaged sweep=1 step=93 number=20517 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=55480
-2026-12-22T07:23:33+05:30 triaged sweep=1 step=94 number=20509 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=30149
-2026-12-22T07:24:25+05:30 triaged sweep=1 step=95 number=18632 severity=low labels=bug dup=null needs_repro=false conf=0.6 tools=none ms=51807
-2026-12-22T07:25:38+05:30 triaged sweep=1 step=96 number=20487 severity=low labels=bug,amd,windows dup=null needs_repro=false conf=0.7 tools=repo_labels,similar_issues,repro_signals ms=72828
-2026-12-22T07:26:04+05:30 dropped unknown labels number=20495 labels=needmoreinfo
-2026-12-22T07:26:04+05:30 triaged sweep=1 step=97 number=20495 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=26241
-2026-12-22T07:27:26+05:30 triaged sweep=1 step=98 number=20481 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=81191
-2026-12-22T07:27:46+05:30 triaged sweep=1 step=99 number=20482 severity=low labels=feature_request dup=null needs_repro=false conf=0.8 tools=repo_labels ms=20020
-2026-12-22T07:30:10+05:30 triaged sweep=1 step=100 number=10993 severity=low labels=bug,amd,windows dup=20481 needs_repro=false conf=0.7 tools=similar_issues,repro_signals ms=143974
-2026-12-22T07:31:29+05:30 triaged sweep=1 step=101 number=20475 severity=low labels=bug,cli,thinking dup=null needs_repro=false conf=0.8 tools=repo_labels,similar_issues,repro_signals ms=79252
-2026-12-22T07:31:56+05:30 triaged sweep=1 step=102 number=20474 severity=medium labels=api,bug dup=null needs_repro=false conf=0.7 tools=none ms=27399
-2026-12-22T07:32:20+05:30 triaged sweep=1 step=103 number=20212 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.8 tools=repo_labels ms=24251
-2026-12-22T07:32:56+05:30 triaged sweep=1 step=104 number=17131 severity=medium labels=bug,api dup=null needs_repro=false conf=0.8 tools=none ms=35871
-2026-12-22T07:33:33+05:30 triaged sweep=1 step=105 number=20349 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.9 tools=none ms=36744
-2026-12-22T07:33:33+05:30 sweep done sweep=1 triaged_this_sweep=105 total_steps=105
-2026-12-22T07:33:33+05:30 chunk complete steps=105 issues=105 next=resume_in_the_next_chunk
+2026-12-22T07:34:54+05:30 shift resumed from_step=105 sweep=1 triaged_so_far=105
+2026-12-22T07:35:15+05:30 index loaded open_issues=2500 labels=51 untriaged=2395
+2026-12-22T07:35:15+05:30 sweep start sweep=2 candidates=2395
+2026-12-22T07:35:38+05:30 triaged sweep=2 step=106 number=20470 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=23111
+2026-12-22T07:35:59+05:30 triaged sweep=2 step=107 number=20468 severity=low labels=feature_request,good_first_issue dup=null needs_repro=false conf=0.8 tools=none ms=20637
+2026-12-22T07:36:09+05:30 triaged sweep=2 step=108 number=5386 severity=low labels=feature_request dup=null needs_repro=false conf=0.9 tools=repo_labels ms=10312
+2026-12-22T07:36:19+05:30 triaged sweep=2 step=109 number=20431 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=9972
+2026-12-22T07:36:30+05:30 triaged sweep=2 step=110 number=5245 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=repo_labels ms=11341
+2026-12-22T07:36:47+05:30 triaged sweep=2 step=111 number=20462 severity=medium labels=bug,api dup=null needs_repro=false conf=0.8 tools=none ms=17114
+2026-12-22T07:37:07+05:30 dropped unknown labels number=20456 labels=cohere
+2026-12-22T07:37:07+05:30 triaged sweep=2 step=112 number=20456 severity=medium labels=bug,thinking,ollama.com dup=null needs_repro=false conf=0.8 tools=none ms=19146
+2026-12-22T07:37:25+05:30 triaged sweep=2 step=113 number=20454 severity=high labels=bug,api dup=null needs_repro=false conf=0.8 tools=none ms=18858
+2026-12-22T07:37:47+05:30 triaged sweep=2 step=114 number=20452 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.7 tools=none ms=22031
+2026-12-22T07:38:03+05:30 triaged sweep=2 step=115 number=20451 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.8 tools=none ms=15576
+2026-12-22T07:38:25+05:30 triaged sweep=2 step=116 number=20449 severity=low labels=bug,needs_more_info dup=null needs_repro=false conf=0.9 tools=none ms=21573
+2026-12-22T07:38:43+05:30 triaged sweep=2 step=117 number=20448 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=18127
+2026-12-22T07:39:01+05:30 triaged sweep=2 step=118 number=20447 severity=high labels=bug,api dup=null needs_repro=false conf=0.9 tools=none ms=18359
+2026-12-22T07:39:25+05:30 triaged sweep=2 step=119 number=20445 severity=medium labels=bug,api,cli dup=null needs_repro=false conf=0.9 tools=none ms=23617
+2026-12-22T07:39:45+05:30 triaged sweep=2 step=120 number=20444 severity=low labels=bug,cli dup=null needs_repro=false conf=0.7 tools=none ms=20471
+2026-12-22T07:40:07+05:30 triaged sweep=2 step=121 number=20440 severity=medium labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=21968
+2026-12-22T07:40:21+05:30 triaged sweep=2 step=122 number=20425 severity=low labels=bug dup=null needs_repro=false conf=0.7 tools=none ms=14089
+2026-12-22T07:40:31+05:30 triaged sweep=2 step=123 number=20412 severity=low labels=api,bug,thinking dup=null needs_repro=false conf=0.6 tools=none ms=9975
+2026-12-22T07:41:03+05:30 triaged sweep=2 step=124 number=19840 severity=low labels=bug dup=null needs_repro=true conf=0.7 tools=none ms=31986
+2026-12-22T07:41:24+05:30 triaged sweep=2 step=125 number=20402 severity=medium labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=20765
+2026-12-22T07:41:54+05:30 triaged sweep=2 step=126 number=18772 severity=medium labels=bug dup=null needs_repro=false conf=0.9 tools=none ms=29789
+2026-12-22T07:42:29+05:30 triaged sweep=2 step=127 number=20398 severity=medium labels=bug dup=17024 needs_repro=false conf=0.7 tools=similar_issues ms=35207
+2026-12-22T07:42:45+05:30 triaged sweep=2 step=128 number=18544 severity=low labels=feature_request dup=null needs_repro=false conf=0.9 tools=repo_labels ms=16464
+2026-12-22T07:43:00+05:30 triaged sweep=2 step=129 number=20379 severity=medium labels=bug,cli dup=null needs_repro=false conf=0.8 tools=none ms=14377
+2026-12-22T07:43:15+05:30 triaged sweep=2 step=130 number=20378 severity=low labels=bug,cli dup=null needs_repro=false conf=0.7 tools=none ms=15059
+2026-12-22T07:43:38+05:30 triaged sweep=2 step=131 number=20209 severity=medium labels=build,bug,gpu,mlx dup=null needs_repro=false conf=0.9 tools=none ms=23421
+2026-12-22T07:44:08+05:30 dropped unknown labels number=20357 labels=needs-repro
+2026-12-22T07:44:08+05:30 triaged sweep=2 step=132 number=20357 severity=low labels=bug dup=null needs_repro=true conf=0.7 tools=none ms=29332
+2026-12-22T07:44:33+05:30 triaged sweep=2 step=133 number=20292 severity=medium labels=api,bug,windows,gpu dup=null needs_repro=false conf=0.8 tools=none ms=25383
+2026-12-22T07:45:04+05:30 dropped unknown labels number=20187 labels=needstriage
+2026-12-22T07:45:04+05:30 triaged sweep=2 step=134 number=20187 severity=low labels=performance dup=null needs_repro=false conf=0.7 tools=none ms=31050
+2026-12-22T07:45:28+05:30 triaged sweep=2 step=135 number=20114 severity=medium labels=bug,performance dup=null needs_repro=false conf=0.8 tools=none ms=24194
+2026-12-22T07:45:56+05:30 triaged sweep=2 step=136 number=20227 severity=low labels=bug,cli dup=null needs_repro=false conf=0.8 tools=none ms=28000
+2026-12-22T07:46:08+05:30 triaged sweep=2 step=137 number=20322 severity=low labels=api,bug,thinking dup=null needs_repro=false conf=0.8 tools=none ms=11402
+2026-12-22T07:46:20+05:30 triaged sweep=2 step=138 number=15880 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=12258
+2026-12-22T07:47:16+05:30 triaged sweep=2 step=139 number=20348 severity=low labels=feature_request,needs_more_info dup=null needs_repro=false conf=0.7 tools=similar_issues,repro_signals ms=56233
+2026-12-22T07:47:43+05:30 triaged sweep=2 step=140 number=20334 severity=medium labels=bug,api dup=null needs_repro=false conf=0.7 tools=none ms=26892
+2026-12-22T07:48:07+05:30 triaged sweep=2 step=141 number=20266 severity=medium labels=bug,api dup=null needs_repro=false conf=0.7 tools=none ms=23841
+2026-12-22T07:48:41+05:30 triaged sweep=2 step=142 number=19836 severity=low labels=bug,app,macos dup=20532 needs_repro=false conf=0.8 tools=similar_issues,repro_signals ms=34285
+2026-12-22T07:49:15+05:30 triaged sweep=2 step=143 number=20295 severity=low labels=feature_request dup=null needs_repro=false conf=0.7 tools=repo_labels,similar_issues,repro_signals,repo_labels ms=33950
+2026-12-22T07:49:40+05:30 triaged sweep=2 step=144 number=20288 severity=low labels=bug dup=null needs_repro=false conf=0.8 tools=none ms=24923
