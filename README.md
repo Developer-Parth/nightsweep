@@ -103,6 +103,8 @@ so the chunk boundaries are also a live test of crash safety. The job appends a
 heartbeat line to the same log every 15 minutes, and a failed commit or push
 fails the job instead of disappearing.
 
+You can track your heartbeats
+
 ## Licence
 
 MIT
